@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff3d1">
+<meta name="description" content="急单就该排第一？给六家小店排订单，看看只换一次顺序，能不能让每箱玩具准时出厂。">
+<title>猫爪玩具厂</title>
+<link rel="icon" href="data:,">
+<style>*{box-sizing:border-box} :root{--ink:#163f46;--soft:#426365;--cream:#fff9e9;--white:#fffdf3;--sun:#ffd050;--aqua:#53c7ab;--tangerine:#fc714e;--red:#bc402c;--green:#08765e;--gap:20px;--edge:2.5px solid var(--ink);--lift:0 5px 0 var(--ink);--round:20px;color-scheme:light}
+body{margin:0;background:#f7efd9;color:var(--ink);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;font-weight:550;line-height:1.5;-webkit-tap-highlight-color:transparent;background-image:radial-gradient(#aa875428 1px,transparent 1.35px);background-size:15px 15px;overscroll-behavior-y:none}
+body:before,body:after{content:"";position:fixed;z-index:-1;width:45vmax;height:45vmax;top:-31vmax;left:-19vmax;border-radius:50%;border:4vmax solid #f3d78a5c;box-shadow:0 0 0 2vmax #f8eac2,0 0 0 5vmax #edc97724;pointer-events:none}
+body:after{inset:auto -25vmax -38vmax auto;border-color:#d8ddaf66;box-shadow:0 0 0 2vmax #e7e4c8,0 0 0 5vmax #c2d4af4a}
+button{cursor:pointer;color:inherit;font:inherit;font-weight:800;background:none;border:0;padding:0;touch-action:manipulation;user-select:none;line-height:1.2;transition:transform .14s,filter .14s,background-color .14s,box-shadow .14s}button:disabled{cursor:default;opacity:.4}button:focus-visible,[tabindex]:focus-visible{outline:3px solid #116fc5;outline-offset:3px}button:not(:disabled):active{transform:translateY(2px)}
+i,svg{display:inline-block;vertical-align:middle;flex-shrink:0}i{display:inline-flex;align-items:center;justify-content:center;font-style:normal}p,h1,h2,h3,h4{margin:0}h1,h2,h3,h4,strong,b{font-weight:900}h1,h2,h3{line-height:1.22}p{line-height:1.58}button svg{pointer-events:none}time,.number,.due,.bar,.tabular{font-variant-numeric:tabular-nums}.live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.app{width:min(1136px,94vw);margin:0 auto;padding:clamp(14px,2.8vh,35px) 0 max(18px,env(safe-area-inset-bottom));position:relative}
+.brandbar,.brand,nav,.pill,.floorHead,.notice,.clock,.chartHead,.chartHead h3,.headTitle,.headTitle h2,.tools,.mainBtn,.minor,.recTitle,.smallBtn,.bar,.timelineLabel,.ticket,.ticketInfo,.ticketId,.jobs,.jobs span,.details,.cardTime,.rowEnd,.levelLink,.dlgHead,.keyItem,.legends,.footerName{display:flex;align-items:center}
+.brandbar,.chartHead,.headTitle,.dlgHead,.levelLink,.details,.recTitle{justify-content:space-between}
+.brandbar{margin-bottom:clamp(14px,2.3vh,23px);gap:8px}.brand{gap:8px}#logo{width:62px;display:grid;place-items:center;transform:rotate(-9deg);margin-right:1px}#logo svg{width:100%;filter:drop-shadow(0 2px 0 #173f45)}h1{font-weight:1000;letter-spacing:-1.6px;font-size:38px;transform:skew(-5deg);-webkit-text-stroke:.8px;text-shadow:0 3px #efbe54;white-space:nowrap}h1 span{color:#b94323;-webkit-text-stroke:.85px #b94323;text-shadow:0 3px #ffbf5a}.subtitle{margin:6px 0 0 5px;letter-spacing:2px;font-weight:800;font-size:14px;color:var(--soft);border-left:2px solid #b8b9a4;padding-left:17px}
+nav{gap:12px}.pill,.minor,.smallBtn,.resetBtn{border:2.2px solid var(--ink);background:var(--white);border-radius:14px;min-height:41px;padding:0 15px;justify-content:center;gap:7px;box-shadow:0 3px 0 var(--ink);font-size:15px}.pill.square{min-width:44px;padding:0 10px}.levels span{font-size:14px;color:#196454;font-weight:900;background:#c4eed7;padding:3px 7px;border-radius:8px}.how{min-width:44px}.pill[aria-pressed=true]{background:#a8ebcd}
+.board{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(358px,1fr);gap:var(--gap);align-items:stretch}.left{display:flex;flex-direction:column;gap:var(--gap);min-width:0}.panel{border:var(--edge);border-radius:var(--round);background:var(--cream);box-shadow:var(--lift);position:relative}.floor{overflow:hidden}.floorHead{min-height:57px;background:var(--ink);padding:0 19px;gap:13px;color:#fffdf1}.levelno{font-size:14px;line-height:1.35;border-radius:7px;font-weight:850;background:var(--sun);color:var(--ink);padding:4px 10px;white-space:nowrap}.floor h2{font-size:21px;letter-spacing:.35px}.clock{margin-left:auto;gap:7px;color:#ffe08b;font-weight:900}.clock time{font-family:Consolas,'Courier New',monospace;font-size:25px;font-weight:900;line-height:1;letter-spacing:.6px}.clock i svg{width:21px;height:21px}.drawing{overflow:hidden;position:relative;background:#99d5c5}.drawing>svg{display:block;width:100%;height:auto}.factory text{font-family:inherit}.factory .signal{fill:#fb7d5c}.factory .active .signal{fill:#74fa9c}.factory .waiting .signal{fill:#ffe061}.factory .sparks{opacity:0}.factory .active .sparks{animation:pulse .58s steps(2,end) infinite}.factory .active .piston{animation:press .58s ease-in-out infinite alternate}.factory .rollers{transform:translateX(-5px)}.rolling .rollers{animation:roll .56s linear infinite}.paused *{animation-play-state:paused!important}
+@keyframes pulse{0%,50%{opacity:0}60%,100%{opacity:1}}@keyframes press{from{transform:translateY(-10px)}to{transform:translateY(0)}}@keyframes roll{from{transform:translateX(-10px)}to{transform:translateX(20px)}}
+.notice{min-height:82px;padding:10px 20px 10px 14px;gap:14px;border-top:var(--edge);background:#fff7dc}.notice p{font-size:16px;font-weight:700;color:#27484a}.notice strong{font-weight:850;color:#b33d24}#cat{width:63px;flex:none;position:relative;line-height:1}#cat svg{width:100%;display:block}#cat:after{content:"";position:absolute;right:-6px;top:14%;width:8px;height:9px;clip-path:polygon(0 50%,100% 0,100% 100%);background:var(--ink)}
+.chart{padding:16px 20px 18px;flex:1;display:flex;flex-direction:column;justify-content:center;background:#fffcef}.chartHead{margin-bottom:11px;gap:8px;flex-wrap:wrap}.chartHead h3{font-size:17px;gap:6px;white-space:nowrap}.chartHead h3 svg{color:#367e72}.chartHead #key{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:9px;flex-wrap:wrap;line-height:1.3}.keyItem{gap:4px}.keyItem i{display:block;width:15px;height:12px;border-radius:3px;border:1.4px solid #395757}.axis-wrap{margin-left:51px;position:relative}.axis{height:21px;position:relative;margin-right:2px}.axis span{position:absolute;font:bold 12.5px Consolas,monospace;transform:translateX(-50%);color:var(--soft)}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}.lane{width:100%;height:31px;position:relative;background-color:#f0eddb;border-radius:7px;box-shadow:inset 0 0 0 1px #d9dac6}.lane+.lane{margin-top:6px}.timelineLabel{position:absolute;right:calc(100% + 13px);font-size:14px;font-weight:800;line-height:1;top:0;height:100%;white-space:nowrap}.bar{position:absolute;top:0;height:100%;justify-content:center;white-space:nowrap;overflow:hidden;font-size:13px;font-weight:800;border-radius:6px;border:1.7px solid var(--ink);padding:0;background:var(--job);box-shadow:inset 0 -3px #173e451a;color:#153b42;transition:left .24s ease,width .24s ease}.bar.done{filter:saturate(.75)}.bar.workNow{outline:2px solid var(--ink);z-index:1}.bar.bad{box-shadow:inset 0 -4px #cc382c}.gridlines{position:absolute;inset:0;pointer-events:none}.gridlines i{position:absolute;top:0;height:100%;border-left:1px dashed #8c9e9375}.bar.pause,.stopKey{background:repeating-linear-gradient(-45deg,#ffe1c5,#ffe1c5 5px,#e7a380 5px,#e7a380 9px);color:#6f3028}.bar.swap,.swapKey{background:repeating-linear-gradient(-45deg,#e8e7d8,#e8e7d8 5px,#b5c0b5 5px,#b5c0b5 9px)}.headLine{position:absolute;height:calc(100% - 14px);top:19px;width:3px;background:#b33021;box-shadow:0 0 0 1px #fff9dc;z-index:3;pointer-events:none}.headLine:before{content:"";top:-4px;left:-4px;position:absolute;border-style:solid;border-color:#b33021 transparent transparent transparent;border-width:7px 5.5px 0}
+.bottomNote{text-align:center;color:#56706b;font-size:13px;margin-top:19px;font-weight:650}.bottomNote svg{margin:-3px 5px 0 0}
+.desk{padding:20px;background:#fff7dc;display:flex;flex-direction:column;position:relative;gap:15px;min-width:0}.desk:before{content:"";height:8px;border-bottom:2px solid var(--ink);border-radius:16px 16px 0 0;margin:-20px -20px 0;background:var(--sun)}
+.headTitle h2{font-size:23px;gap:8px}.headTitle h2 svg{width:24px;height:24px}.headTitle .count{color:#45605b;font-size:15px;letter-spacing:.3px;font-weight:800}.headSub{font-size:14px;color:var(--soft);margin-top:6px;font-weight:600;display:flex;align-items:center;gap:4px}.headSub svg{margin-right:3px}.resetBtn{min-height:32px;display:flex;align-items:center;justify-content:center;gap:5px;font-size:14px;padding:5px 9px;border-radius:11px;border-width:1.85px;box-shadow:0 2px 0 var(--ink)}
+#ticketBody{display:flex;flex-direction:column;gap:13px;flex:1;justify-content:center}.ticket{position:relative;gap:12px;min-height:91px;flex:1;max-height:116px;padding:11px 11px 11px 12px;background:var(--white);border-radius:15px;border:2.1px solid var(--ink);box-shadow:0 3px 0 #a39f7d;isolation:isolate}.ticket:not(.fixed){cursor:grab;user-select:none;touch-action:none}.ticket.hot{background:#fff0e5}.ticket:first-child .ticketId{background:var(--ink);color:#fff8df}.ticketId{position:absolute;top:-7px;left:-6px;width:26px;height:26px;border:2px solid var(--ink);background:#fffbe8;border-radius:50%;justify-content:center;font-size:14px;font-weight:900;z-index:2}.ticket .art{height:auto;width:21%;max-width:76px;aspect-ratio:1;border-radius:13px;display:grid;place-items:center;flex-shrink:0;border:1.5px solid #153e461c;background-color:var(--light)}.art svg{width:87%;height:87%;filter:drop-shadow(0 3px 0 #264f5419)}.ticketInfo{flex:1;align-items:flex-start;flex-direction:column;gap:5px;min-width:0}.name{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:18px;font-weight:900;line-height:1.24}.tag{font-size:12px;padding:2px 6px;font-weight:800;border-radius:6px;color:var(--ink);background:#dcefe9;line-height:1.4;display:inline-flex;align-items:center;gap:2px;white-space:nowrap}.tag.urgent{background:#c7402e;color:white;transform:rotate(-3deg)}.tag.arrival{background:#d0efe7}.tag.mold{background:var(--light);border:1px solid #163f4640}.due{font-weight:750;font-size:14px;color:#25494b;line-height:1.3}.due b{font-size:16px;margin-right:4px}.jobs{color:#465e5c;gap:11px;font-size:13px;white-space:nowrap;line-height:1.2;font-weight:650}.jobs span{gap:3px}.jobs b{color:var(--green)}.move{width:40px;display:grid;gap:5px;margin-left:auto}.move button{display:grid;place-items:center;width:100%;height:34px;border-radius:9px;border:1.8px solid #34585b;background:#fff4cb;box-shadow:0 2px 0 #294e51}.move button svg{width:25px;height:25px;stroke-width:3}.move button:disabled{background:#e7e8da;border-color:#98a29a;box-shadow:none}.ticket.dragging{z-index:8;cursor:grabbing;box-shadow:0 8px 14px #163f4633;opacity:.98}.ticket.dropAbove:before,.ticket.dropBelow:after{content:"";position:absolute;left:0;right:0;height:5px;border-radius:5px;background:#e36b39;top:-10px}.ticket.dropBelow:after{bottom:-10px;top:auto}.ticket.moving{animation:settle .3s ease-out}@keyframes settle{0%{background:#ffe487;transform:scale(1.025)}100%{transform:scale(1)}}
+#actions{margin-top:auto}.mainBtn,.minor,.smallBtn{gap:8px;align-items:center;justify-content:center;min-height:48px}.mainBtn{width:100%;height:56px;font-size:20px;border:var(--edge);background:#ffca3e;color:var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink),inset 0 3px #ffe589,inset 0 -4px #eb992d;font-weight:900;letter-spacing:.3px}.mainBtn:active{box-shadow:0 1px 0 var(--ink),inset 0 -2px #eb992d}.mainBtn.safe{background:#70dfb8;box-shadow:0 4px 0 var(--ink),inset 0 3px #aeffcf,inset 0 -4px #2eba89}.tools{gap:9px}.tools .mainBtn{flex:1;font-size:17px;height:48px}.minor{font-size:15px;padding:0 12px;border-radius:12px}.smallBtn{font-size:14px;border-radius:11px;min-height:36px;box-shadow:0 2px var(--ink);padding:0 10px}.tools>*{white-space:nowrap}.support{display:flex;align-items:center;justify-content:center;gap:4px;flex-direction:column;border:1.6px dashed #5f8880;background:#ecf4e2;font-size:12px;padding:5px 6px;min-width:42px;min-height:45px;border-radius:10px}.support[aria-pressed=true]{color:#fff;background:var(--green);border:1.6px solid var(--ink)}.ticket.assisted{box-shadow:0 3px 0 var(--green),inset 0 0 0 2px #75ceab}.desk.many{gap:11px}.many #ticketBody{gap:10px}.many .ticket{min-height:76px;padding:7px 9px 7px 12px;gap:10px}.many .art{max-width:57px}.many .ticketInfo{gap:3px}.many .name{font-size:17px}.many .move{width:35px}.many .move button{height:29px}.many .jobs{font-size:12px;gap:7px}.many .due,.many .due b{font-size:14px}.many .mainBtn{height:50px;font-size:18px}.desk.five{padding:16px}.desk.five:before{margin:-16px -16px 0}.five .art{max-width:50px}.five .ticket{min-height:71px;gap:7px}.five .headSub{margin-top:4px}.five .name{font-size:16px}.five .ticketId{width:22px;height:22px;font-size:12px;top:-5px;left:-6px}
+.runState{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:14px;color:var(--soft);font-weight:800}.runState b{font-size:17px}.runState.good,.good{color:var(--green)}.runState.bad,.badText{color:var(--red)}.runState.busy{color:#146687}.track{position:absolute;bottom:0;height:5px;left:11px;right:11px;overflow:hidden}.track>i{display:block;width:100%;height:100%;border-radius:6px;background:var(--bg);transform-origin:left center}.fixed .jobs{white-space:normal}.summary{display:flex;flex-direction:column;gap:9px}.recTitle h2{font-size:25px;line-height:1.3}.recTitle .stamp{border:3px double currentColor;transform:rotate(-6deg);font-weight:950;font-size:17px;letter-spacing:1px;border-radius:7px;padding:2px 8px;white-space:nowrap;text-align:center;background-color:#fffdf4}.recMetrics{font-weight:700;font-size:15px;line-height:1.65}.slip{background:#fffef5;border:2px solid var(--ink);border-radius:13px;overflow:hidden}.slipHead,.slipLine{display:grid;align-items:center;grid-template-columns:minmax(105px,1.45fr) .8fr .8fr 1fr;text-align:center;font-size:14px;column-gap:3px;padding:6px 10px;min-height:45px}.slipLine:not(:last-child){border-bottom:1.5px dashed #d3d4bd}.slipHead{background:#e3eada;color:var(--soft);font-weight:750;font-size:13px;min-height:32px}.slipHead span:first-child{text-align:left;padding-left:10px}.slipLine .footerName{font-weight:850;gap:4px}.footerName svg{width:33px;height:33px}.slipLine .good,.slipLine .badText{font-size:13px;font-weight:850}.slipLine time{font-family:Consolas,monospace;font-weight:700;font-size:15px}.receipt #ticketBody{gap:12px;justify-content:space-evenly}.receipt #actions{display:flex;flex-direction:column;gap:10px}.receipt.five #ticketBody{gap:8px}.review{font-size:14px;line-height:1.65;background:#e1f1df;border-radius:12px;padding:12px 14px;color:#214844}.review strong{display:block;margin-bottom:4px}.review button{color:#075d5b;border-bottom:1px solid;padding:5px 0}.review.hint{background:#ffedc8}.linkBtn{font-size:14px;line-height:1.5;padding:2px 5px;display:inline-flex;justify-content:center;align-items:center;gap:5px}.receipt .linkBtn{color:#335555}.sideLinks{display:flex;justify-content:space-between;gap:7px;align-items:center}.comparison{font-size:13px;font-weight:700;color:#416363}.receipt .mainBtn{margin-bottom:2px}.trophy{display:flex;align-items:center;justify-content:center;gap:5px}.trophy svg{color:#ffb52f;stroke:var(--ink);stroke-width:1.8}.trophy .empty{color:#eae8d5}.trophy .empty svg{color:#eae8d5;stroke:#8e9b91}
+#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:22}#confetti i{position:absolute;width:10px;height:16px;top:-21px;animation:fall 2s ease-in both;transform-origin:center}@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--turn))}}
+dialog{background:var(--cream);color:var(--ink);padding:0;border:var(--edge);border-radius:24px;width:min(458px,94vw);max-height:90vh;max-height:90dvh;box-shadow:0 7px var(--ink),0 20px 100px #08272566;overscroll-behavior:contain}dialog[open]{animation:appear .16s ease-out}dialog::backdrop{background-color:#275955;background-image:radial-gradient(ellipse at 8% 4%,#ffffff0e 0 17%,transparent 17.1%),radial-gradient(ellipse at 98% 99%,#ffffff0c 0 25%,transparent 25.1%),radial-gradient(#c4ebce24 1px,transparent 1.5px);background-size:auto,auto,20px 20px}@keyframes appear{from{opacity:.4;transform:translateY(10px)}}.dialogInside{padding:22px 23px 26px}.dlgHead{gap:14px;margin-bottom:18px}.dlgHead h2{font-size:23px}.close{height:36px;width:36px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--ink);flex-shrink:0;background:#fffaf0}.dialogInside p{font-size:15px;line-height:1.7;margin:11px 0}.dialogInside .mainBtn{margin-top:18px;font-size:18px;min-height:45px;height:48px}.dialogInside ol{padding-left:22px;margin:10px auto 14px;line-height:1.65;font-size:15px}.dialogInside li+li{margin-top:9px}.dialogInside .tiny{font-size:13px;color:var(--soft);line-height:1.6;text-align:center;margin-bottom:0}.levelList{display:grid;gap:10px}.levelLink{border:2px solid var(--ink);background:#fffdf2;border-radius:13px;gap:10px;text-align:left;padding:11px 12px;font-size:16px;box-shadow:0 2px #183d43}.levelLink.current{background:#ffebad}.levelLink .no{background:var(--ink);color:#fff9de;font-weight:900;border-radius:8px;width:35px;min-height:35px;display:grid;place-items:center}.levelLink .desc{margin-right:auto}.levelLink small{display:block;margin-top:3px;color:#466060;font-size:12px}.levelLink svg{flex:none}.levelLink .won{background:#ace9ca;color:#095744}.guideRule{background:#fae8b8;border-radius:10px;padding:11px 13px;font-size:14px;line-height:1.75}.allWon{display:flex;align-items:center;flex-direction:column;text-align:center}.allWon>svg{width:103px;height:93px}.allWon h3{font-size:23px;margin-top:10px}.allWon .trophy{margin-top:10px}.allWon .linkBtn{margin-top:12px}.savePic{display:block;width:100%;max-height:54vh;object-fit:contain;border-radius:14px}.download{display:flex;justify-content:center;align-items:center;margin-top:14px;color:var(--ink);text-decoration:none;font-weight:850}.saveNote{font-size:13px;margin:4px auto 0;text-align:center}
+@media(hover:hover){button:enabled:hover{filter:brightness(.975);transform:translateY(-1px)}.mainBtn:enabled:hover{filter:saturate(1.15);transform:translateY(-2px)}.pill:hover,.move button:enabled:hover,.resetBtn:enabled:hover,.minor:enabled:hover{background:#ffdf78}.ticket:not(.fixed):hover{box-shadow:0 3px 0 #71837a}.linkBtn:hover{text-decoration:underline}.levelLink:enabled:hover{background:#ffedb9}}
+@media(min-width:941px) and (max-height:785px){:root{--gap:16px}.app{width:min(1110px,94vw);padding-top:12px;padding-bottom:12px}.brandbar{margin-bottom:14px}#logo{width:55px}h1{font-size:34px}.floorHead{min-height:51px}.notice{min-height:71px;padding:8px 17px 8px 11px;gap:12px}#cat{width:54px}.notice p{font-size:15px}.chart{padding:11px 18px 13px}.chartHead{margin-bottom:8px}.lane{height:29px}.bottomNote{margin-top:14px}.desk{gap:12px;padding:17px}.desk:before{margin:-17px -17px 0}.many .ticket{min-height:71px}.five .ticket{min-height:66px;padding-top:5px;padding-bottom:5px}.five #ticketBody{gap:8px}.desk.five{gap:9px;padding:14px}.desk.five:before{margin:-14px -14px 0}.receipt .slipLine{min-height:38px;padding-top:4px;padding-bottom:4px}.receipt .review{padding:9px 11px}.five .review{font-size:13px}.five .headTitle h2{font-size:20px}.headSub{margin-top:4px}}
+@media(min-width:861px) and (max-width:1050px){:root{--gap:14px}.app{width:96vw}.board{grid-template-columns:minmax(0,1.48fr) minmax(347px,1fr)}.floorHead{padding:0 13px;gap:9px}.floor h2{font-size:19px}.clock time{font-size:22px}.notice{padding:10px 12px;gap:12px}#cat{width:50px}.notice p{font-size:15px}.desk{padding:15px;gap:11px}.desk:before{margin:-15px -15px 0}.ticket{gap:9px}.headTitle h2{font-size:20px}.desk.five{padding:12px}.desk.five:before{margin:-12px -12px 0}.five .art{max-width:44px}.five .jobs{gap:6px}.many .name{font-size:16px}.many .support{min-width:37px;padding:5px}.five .move{width:32px}.five .ticket{padding-left:11px;gap:6px}.chart{padding:13px}.chartHead #key{font-size:12px}.axis-wrap{margin-left:46px}.slipLine,.slipHead{padding:5px 7px;font-size:13px}.slipLine .footerName{gap:2px}.slipLine time{font-size:14px}.receipt .review{font-size:13px}}
+@media(max-width:860px){:root{--gap:13px;--round:16px;--edge:2px solid var(--ink);--lift:0 3px 0 var(--ink)}body{background-size:12px 12px}.app{width:min(600px,calc(100% - 24px));padding:10px 0 max(22px,env(safe-area-inset-bottom))}.board{display:flex;flex-direction:column;gap:var(--gap)}.left{display:contents}.floor{order:1}.desk{order:2}.chart{order:3}.brandbar{margin:0 0 11px}.brand{gap:4px}#logo{width:45px;margin-right:0}h1{font-size:clamp(21px,6.9vw,28px);letter-spacing:-1.4px;-webkit-text-stroke:.45px;text-shadow:0 2px #edba55}.subtitle,nav .how span{display:none}nav{gap:8px}.pill,.pill.square{min-height:35px;gap:4px;font-size:14px;padding:0 9px;min-width:36px;border-width:2px;border-radius:11px;box-shadow:0 2px var(--ink)}.pill.square{padding:0 6px}.pill svg{width:18px;height:18px}.levels span{padding:3px;font-size:13px}.floorHead{min-height:40px;gap:8px;padding:0 12px}.levelno{font-size:12px;padding:3px 7px}.floor h2{font-size:17px}.clock{gap:4px}.clock time{font-size:19px;letter-spacing:-.3px}.clock i svg{width:16px;height:16px}.notice{min-height:58px;padding:8px 11px 8px 9px;gap:12px}#cat{width:46px}.notice p{font-size:14px;line-height:1.5}.desk,.desk.five{padding:13px 14px 15px;gap:10px}.desk:before,.desk.five:before{margin:-13px -14px 0;border-radius:13px 13px 0 0;height:6px}.headTitle h2,.five .headTitle h2{font-size:18px;gap:6px}.headTitle h2 svg{width:21px;height:21px}.headSub{font-size:13px;margin-top:3px;line-height:1.4}.headSub svg{display:none}.resetBtn{min-height:28px;font-size:13px;gap:3px;padding:3px 7px;border-radius:9px;box-shadow:0 1.5px var(--ink)}#ticketBody,.many #ticketBody,.five #ticketBody{gap:9px}.desk.many{gap:10px}.ticket,.many .ticket,.five .ticket{min-height:73px;gap:10px;padding:5px 9px 5px 12px;border-radius:12px;box-shadow:0 2px #a39f7d;max-height:none;flex:auto}.ticket .art,.many .art{max-width:57px;width:18%;border-radius:9px}.ticketId,.five .ticketId{width:22px;height:22px;font-size:12px;left:-5px;top:-4px}.ticketInfo,.many .ticketInfo{gap:3px}.name,.many .name,.five .name{font-size:16px;gap:5px}.tag{font-size:11px;padding:2px 5px}.jobs,.many .jobs{font-size:12px;gap:8px}.due,.due b,.many .due,.many .due b{font-size:14px}.move,.many .move,.five .move{width:41px;gap:4px}.move button,.many .move button{height:29px;border-radius:8px}.move button svg{width:22px}.mainBtn,.many .mainBtn{height:48px;font-size:18px;min-height:46px;border-radius:13px}.desk #actions{margin-top:1px}.chart{padding:12px 13px 15px}.chartHead{margin-bottom:9px}.chartHead h3{font-size:16px}.chartHead #key{font-size:12px;gap:5px}.chartHead h3 svg{width:18px}.axis span{font-size:11px}.bar{font-size:12px;border-radius:5px}.timelineLabel{font-size:13px;right:calc(100% + 7px)}.axis-wrap{margin-left:36px}.lane{height:27px}.bottomNote{font-size:12px;padding:0 6px;margin-top:14px}.five .ticket{gap:6px}.five .art{width:15%;max-width:50px}.five .move{width:35px}.five .support{min-width:37px;font-size:12px;padding:5px}.five .jobs{gap:6px}.five .name{gap:3px}.recTitle h2{font-size:21px}.recMetrics,.review{font-size:14px}.summary{gap:6px}.recTitle .stamp{font-size:15px}.receipt #ticketBody{gap:10px}.slipLine,.slipHead{padding:3px 6px;min-height:38px;font-size:13px;grid-template-columns:minmax(90px,1.4fr) .85fr .85fr 1fr}.slipHead{min-height:29px;font-size:12px}.slipLine time{font-size:14px}.slipLine .footerName{gap:2px}.slipLine .footerName svg{width:30px;height:30px}.slipLine .badText,.slipLine .good{font-size:12px}.review{padding:9px 12px}.receipt .linkBtn{font-size:13px}.runState{font-size:13px}.runState b{font-size:15px}.drawing{max-height:244px}.tools .minor{padding:0 9px}.tools .mainBtn{font-size:16px}.dialogInside{padding:19px 17px 22px}.dlgHead{margin-bottom:12px}.dlgHead h2{font-size:20px}.levelLink{padding:9px 10px;font-size:15px}.dialogInside p,.dialogInside ol{font-size:14px}.dialogInside .tiny{font-size:12px}}
+@media(max-width:420px){.app{width:calc(100% - 20px)}.levels>i{display:none}.many .jobs,.five .jobs{gap:5px}.desk.five .ticket{padding-left:9px;gap:5px}.floor h2{font-size:16px}.chartHead #key{gap:6px;font-size:11.5px}.mainBtn{letter-spacing:0}.five .move{width:34px}}
+@media(max-width:365px){#logo{width:35px}h1{font-size:23px}.brand{gap:3px}nav{gap:5px}.pill,.pill.square{min-height:33px;min-width:33px}.pill{font-size:12px}.pill.square{padding:0 4px}.floorHead{gap:6px;padding:0 9px}.floor h2{font-size:14px}.clock time{font-size:17px}.clock i{display:none}.levelno{font-size:11px;padding:3px 5px}.notice p{font-size:13px}#cat{width:38px}.desk,.desk.five{padding:11px 11px 15px}.desk:before,.desk.five:before{margin:-11px -11px 0}.ticket .art{width:16%}.five .art{width:12%}.ticket,.many .ticket{gap:7px}.five .ticket .art{display:none}.five .ticket:not(.fixed){padding-left:20px}.name,.many .name,.five .name{font-size:15px}.tag{padding:1px 3px}.slipLine,.slipHead{padding:4px;grid-template-columns:1.25fr .8fr .8fr 1fr;font-size:12px}.slipLine .footerName svg{width:21px;height:21px}.slipLine time{font-size:13px}.headSub{font-size:12px}.receipt .linkBtn{font-size:12px}.tools{gap:6px}.tools .minor{font-size:13px}.tools .mainBtn{font-size:14px}.chartHead #key{font-size:11px}.chart{padding:10px}.axis-wrap{margin-left:33px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#confetti{display:none}}
+@media(max-width:860px){.app{width:min(600px,calc(100% - 22px))}.ticket:not(.fixed){touch-action:pan-y}.ticket:not(.fixed) .art,.ticket:not(.fixed) .ticketId{touch-action:none;cursor:grab}.floorHead{padding:0 10px}.notice{min-height:60px}.chartHead #key{flex-wrap:wrap}.bar{border-width:1px}.brandbar{flex-wrap:wrap}.ticket .art svg{pointer-events:none}.ticket:not(.fixed) .move{touch-action:manipulation}}
+@media(max-width:365px){.five .ticket .art{display:grid;width:12%}.five .ticket:not(.fixed){padding-left:9px}.five .ticket .name{font-size:14px}.five .jobs{font-size:11px}.five .move{width:29px}.five .support{min-width:31px;padding:3px}.five .tag{font-size:10px}.pill.levels span{display:none}.floor h2{letter-spacing:0}.desk .tag.arrival{font-size:10px}.ticket .art{width:15%}.slipLine .footerName{gap:1px}.slipLine .footerName svg:last-child:not(:first-child){width:10px}}
+.compare{color:#066451;font-size:13px;margin-left:4px;border-bottom:1.5px solid currentColor;padding:2px 0 3px}.rounds p{font-size:14px;line-height:1.6}.rounds{margin-bottom:14px}.rounds b{color:#126751}.comparison{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between}.slipHead span:last-child{white-space:nowrap}
+@media(max-width:860px){.many .support{touch-action:manipulation}.desk .ticket .move button{touch-action:manipulation}}
+@media(max-width:365px){.comparison,.compare{font-size:12px}.dialogInside .slipHead{font-size:11px}.dialogInside .slipLine time{font-size:12px}.dialogInside .slipLine .footerName svg{display:none}.rounds p{font-size:13px}}
+
+/* 时间表和检修说明 */
+.chartHead{justify-content:flex-start;gap:10px}
+.chartHead #key{margin-left:auto;gap:9px}
+.detailBtn{display:flex;align-items:center;gap:4px;min-height:30px;padding:4px 9px;color:#105952;border:1.5px solid #72a293;background:#e2f3e4;border-radius:9px;font-size:13px;white-space:nowrap}
+.detailBtn svg{width:15px;height:15px}
+.detailBtn:focus-visible,.detailBtn:hover{background:#c0efdc}
+.bar.blocked{background-color:#f9e8a2;background-image:radial-gradient(#b7944c 1px,transparent 1px);background-size:6px 6px;border:1.5px dashed #997235;color:#574313;box-shadow:none}
+.chartNote:not([hidden]){display:flex;gap:4px 9px;align-items:baseline;flex-wrap:wrap;margin-top:10px;font-size:13px;font-weight:650;color:#345457;line-height:1.45}
+.chartNote b{color:#943b24;font-size:13px;line-height:1.5;white-space:nowrap}
+.bottomNote{color:#385857;font-size:14px;line-height:1.6}.bottomNote strong{color:#174e4e;white-space:nowrap}
+.ticket.hintedRow,.many .ticket.hintedRow{border-color:#9f5c09;background:#fff2ba;box-shadow:0 2px 0 #a7782e,inset 0 0 0 2px #f6c34c}
+.shortest{color:#5b6d6a;background:none;border:1px solid #d2d8c8;padding:2px;font-size:11px;cursor:default;white-space:nowrap}
+.jobList{margin-top:9px}.jobDetail{padding:11px 0 10px}.jobDetail+.jobDetail{border-top:1.5px dashed #b6c8b9}
+.jobDetail h3{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:16px}
+.jobDetail svg{width:30px;height:30px}.detailDue,.detailEnd{font-size:14px;font-weight:700;white-space:nowrap}.detailDue{color:#466862;margin-left:auto}
+.detailEnd{min-width:118px;text-align:right}.jobTimes{margin:5px 0 0;display:flex;justify-content:space-between;gap:3px 12px;flex-wrap:wrap;font-size:14px}
+.jobTimes time{font-weight:800;font-variant-numeric:tabular-nums}.dialogInside .jobDetail p{color:#78552b;background:#ffefc9;font-size:13px;margin:6px 0 0;padding:5px 9px;line-height:1.6;border-radius:8px}
+.jobList+.mainBtn{margin-top:9px}
+@media(max-width:1050px){.chartHead{gap:7px}.chartHead #key{gap:6px}.detailBtn{font-size:12px;padding:3px 7px}.chartNote:not([hidden]){font-size:12px;margin-top:7px}}
+@media(max-width:860px){.chartHead{justify-content:space-between}.chartHead #key{margin-left:0}.detailBtn{min-height:30px}.detailBtn svg{width:13px;height:13px}.chartNote b{font-size:12px}.bottomNote{font-size:13px}.jobDetail h3{font-size:15px}.detailDue,.detailEnd,.jobTimes{font-size:13px}.detailEnd{min-width:auto;margin-left:6px}.notice strong{white-space:nowrap}.dialogInside .jobDetail p{font-size:13px}}
+@media(max-width:480px){.chartHead #key{order:3;width:100%;font-size:12px;gap:10px}.chartHead #key span:last-child{margin-left:auto}.chartHead{row-gap:5px}.chartNote:not([hidden]){display:block;line-height:1.6}.chartNote b{display:block}.axis{height:19px}.chartHead h3{font-size:16px}.jobDetail h3{gap:4px}.jobDetail svg{width:26px;height:26px}.jobTimes{gap:2px 8px}.shortest{font-size:11px}.dialogInside .slipLine span:last-child{font-size:12px;white-space:nowrap}}
+@media(max-width:365px){.jobDetail h3{font-size:14px}.jobDetail svg{width:21px;height:21px}.jobTimes,.detailEnd,.detailDue{font-size:12px}.jobTimes{gap:5px}.detailEnd{margin-left:0}.dialogInside .slipLine span:last-child{font-size:11px}.five .shortest{font-size:10px;min-width:32px;padding:2px}}
+@media(min-width:861px) and (max-height:785px){.chart:has(.chartNote:not([hidden])){padding-top:9px;padding-bottom:10px}.chart:has(.chartNote:not([hidden])) .chartHead{margin-bottom:5px}.chartNote:not([hidden]){margin-top:7px}.bottomNote{margin-top:13px}}
+
+.desk.guided .headSub{color:#78480d;font-weight:800}.desk.guided .headSub svg{display:inline-block}.detailEnd{font-variant-numeric:tabular-nums}.bar.blocked{background-color:#ffedac}.shortest{line-height:1.4} .notice p{overflow-wrap:anywhere}
+.bar>svg{display:block;width:min(24px,100%);height:94%;overflow:visible;pointer-events:none}.bar:has(svg){box-shadow:inset 0 -2px #173e4514}.bar.bad:has(svg){box-shadow:inset 0 -4px #cc382c}
+@media(max-width:860px){.bar>svg{width:min(22px,100%)}}
+.aidGuide{margin:12px 0;padding:12px 14px;background:#e0f3df;border:1.5px solid #79b99a;border-radius:12px;color:#164b42}
+.aidGuide h3{display:flex;align-items:center;gap:6px;font-size:16px}.aidGuide h3 svg{color:#08765e}
+.dialogInside .aidGuide p{margin:6px 0 0;font-size:14px;line-height:1.55}
+.dialogInside .aidGuide .aidExample{color:#185c50;font-weight:750}
+
+@media(max-width:425px){.brand{gap:4px}.brand h1 span{-webkit-text-stroke:.4px;text-shadow:0 2px #ffbf5a}.brand h1{font-size:clamp(20px,6.5vw,27px)}.brandbar{column-gap:4px}.brand #logo{width:clamp(33px,10.7vw,43px)}nav{gap:6px}.pill.levels{padding:0 7px}}
+@media(max-width:359px){.brand h1{font-size:clamp(18px,6.4vw,22px)}.brand #logo{width:33px}nav{gap:5px}}
+
+.dispatch{min-width:0;display:flex}
+.street{width:100%;display:flex;align-items:center;gap:12px;background:#17434a;border:2px solid #143b41;border-radius:16px;padding:9px 15px;color:#ffefc5;box-shadow:0 3px #0b3038;overflow:hidden;position:relative}
+.street:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 80% 150%,#73e4b52b,transparent 45%)}
+.district{text-align:left;margin-right:auto;flex:none}.district b,.district small{display:block}.district b{color:#ffda6b;font-size:16px;margin-bottom:4px}.district small{font-size:13px;font-weight:650;color:#f5f6e4}
+.windows{display:flex;flex:1;justify-content:flex-end;gap:clamp(3px,.8vw,12px);max-width:70%}
+.shop{width:min(14%,54px);position:relative;aspect-ratio:1;background:#2a585c;border:1px solid #68938c;box-shadow:0 2px #102e33;border-radius:45% 45% 5px 5px;padding:3px 1px 0;display:flex;justify-content:center;align-items:end}
+.shop>svg:first-child{opacity:.44;filter:grayscale(.9);width:92%;height:96%}.shop.lit,.shop.current{background:#fff0bc;border-color:var(--paint);box-shadow:0 2px #7a591d,0 0 10px #ffe07059}
+.shop.lit>svg:first-child,.shop.current>svg:first-child{filter:none;opacity:1}.shop.current:not(.lit){background:#d6ede0;box-shadow:none}.shop.current:before{content:"";position:absolute;bottom:-5px;width:100%;height:3px;background:var(--paint);border-radius:4px}
+.shop>svg+svg{position:absolute;top:-3px;right:-3px;color:#ffd141;stroke:#78451f}
+.ticket .art{position:relative}.ticket .art:before{content:"";width:60%;height:7px;position:absolute;bottom:1px;left:20%;border-radius:50%;background:#143b410c}
+.bar[data-toy]{cursor:pointer}.bar[aria-pressed=true]{z-index:2;outline:2px solid #144243;outline-offset:1px;filter:brightness(1.08)}
+#inspector{font-size:13px;color:var(--green);margin-top:8px;line-height:1.4}
+.app.cleared #truck{animation:departure 1.8s ease-out .25s both}.app.cleared #factory{background:#ffdd83}
+@keyframes departure{0%,10%{transform:translate(611px,0)}13%{transform:translate(606px,-2px)}45%,55%{transform:translate(780px,0);opacity:1}56%{opacity:0}65%{opacity:0;transform:translate(548px,0)}100%{transform:translate(611px,0);opacity:1}}
+.review .quizLink{display:inline-flex;align-items:center;gap:3px;margin-left:6px;padding:0 2px 2px;line-height:1.25;font-weight:850;color:#135548;white-space:nowrap}
+.replayBtn{background:#dbefe2;border-radius:8px;border:1px solid #75a996;color:#105952!important;padding:5px 8px}.receipt .sideLinks{gap:3px;white-space:nowrap}
+.slipLine .footerName svg+svg{width:14px;height:16px;color:#a45403}.slipLine .footerName svg:not(:first-child){width:13px;height:15px;color:#a45403}
+.dlgHead{position:sticky;top:0;background:var(--cream);z-index:5;padding:5px 0 8px;margin-top:-5px;margin-bottom:8px}.dlgHead:before{content:"";position:absolute;inset:-25px 0 100%;background:inherit}
+.dialogInside{padding-top:16px}.dialogInside .close{width:34px;height:34px}
+dialog:has(.report),dialog:has(#duel){width:min(580px,95vw);max-height:94dvh}
+.reportLink,.backReport{display:flex;align-items:center;justify-content:center;gap:6px;font-size:15px;color:#116555;padding:11px;background:#dff1da;border-radius:10px;margin:3px 0 13px;width:100%}.backReport{margin:10px 0 0}
+.shiftScore,.quizIntro,.shopLink,.reportActions,.answers,.exampleJobs,.transport,.timelineControl,.duelTitle,.rivals{display:flex;gap:9px;align-items:center}
+.shiftScore{background:var(--ink);color:#fff4ce;padding:10px 16px;border-radius:15px;gap:16px}.shiftScore svg{width:68px;height:61px}.shiftScore h3{font-size:22px;color:#ffda65;margin-bottom:5px}.shiftScore strong{font-size:15px;font-variant-numeric:tabular-nums}
+.report p{font-size:14px;line-height:1.55}.shopGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.shopCard{text-align:left;display:grid;grid-template-columns:42px 1fr;gap:4px 9px;align-items:center;border:1.6px solid #8e9e95;border-radius:12px;padding:9px;background:#ececde;box-shadow:0 2px #9baf9a;color:#375755}
+.shopCard.lit{border-color:#4f8c7b;background:#fffdf2}.shopCard.sealed{background:#e1f2db}.shopCard .shelf{grid-row:1/3;width:42px;height:47px;display:grid;place-items:center;background:var(--paint);border-radius:24px 24px 5px 5px;border-bottom:3px solid #b28454}.shelf svg{width:40px;height:40px}.shopCard:not(.lit) .shelf{filter:grayscale(1);opacity:.6}.shopCard b{font-size:15px;color:var(--ink)}.shopCard small{font-size:12px;line-height:1.4;font-weight:550}.shopLink{grid-column:1/-1;justify-content:space-between;font-size:12px;margin-top:2px;color:var(--green)}.shopLink .trophy{gap:1px}.shopLink svg{height:15px;width:15px}.shopCard.sealed .shopLink>span:last-child{color:#a14726}
+.reportActions{margin-top:15px}.reportActions .mainBtn{flex:1;margin:0}.reportActions .minor{min-width:85px}
+.quizIntro{align-items:flex-start}.quizIntro>span{flex:none;width:55px;border-radius:12px;padding:3px}.quizIntro svg{width:100%}.quizIntro b{color:#116257;font-size:13px}.quizIntro h3{font-size:18px;line-height:1.48;margin-top:3px}.dialogInside p.quizNote{font-size:13px;line-height:1.5;color:var(--soft)}
+.answer{flex:1;background:#fffdfa;padding:12px 3px;border:2px solid var(--ink);border-radius:11px;font-weight:850;box-shadow:0 3px var(--ink);font-size:16px}.answer[aria-pressed=true]{background:#ffd370}.answer.correct{background:#76e1b6}
+.finding{margin-top:14px;background:#ffebbe;border-radius:12px;padding:12px}.finding.solved{background:#ddefd9}.finding h4{font-size:16px}.finding p{margin:6px 0 0;font-size:14px;line-height:1.55}.finding>small{font-size:12px}
+.exampleJobs{justify-content:space-around;background:#fffdf2;padding:8px 3px;border-radius:10px;margin-top:9px;gap:2px}.exampleJob{text-align:center;font-size:12px;line-height:1.5}.exampleJob>*{display:block;margin:auto}.exampleJob svg{width:32px;height:32px}.exampleJob time{font-weight:800}.exampleJob small{font-size:11px}
+.rivals{gap:5px}.rivals button,.transport button{background:#fffdf4;border:1.6px solid #67988c;border-radius:9px;font-weight:800;font-size:14px;padding:7px 8px;line-height:1.2;min-height:34px;white-space:nowrap}
+.rivals button{flex:1}.rivals [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff4ce}.dialogInside #rivalRule{font-size:13px;line-height:1.45;margin:7px 1px;color:var(--soft)}
+#courts{display:grid;gap:9px}.contender{background:#e0f1df;border:1.5px solid #8cbaa3;padding:9px 12px 7px;border-radius:13px;min-width:0}.contender.theirs{background:#ffedcc;border-color:#cfac73}.duelTitle{font-size:15px;gap:7px;line-height:1.25}.duelTitle small{font-size:12px;font-weight:650;color:#42605e}.duelTitle span{margin-left:auto;color:#25524e;font-size:13px;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.reels{margin:8px 0 6px 36px;position:relative}.reel{position:relative;height:24px;background:#fffdf1;border-radius:5px;box-shadow:inset 0 0 0 1px #24484326}.reel+.reel{margin-top:4px}.reel b{position:absolute;left:-35px;top:50%;transform:translateY(-50%);font-size:12px}
+.strip{position:absolute;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;background:var(--fill);border:1px solid var(--ink);border-radius:5px;font-size:11px}.strip svg{width:min(23px,98%);height:96%}.strip.focusJob{border-width:2px}.strip.missed{box-shadow:inset 0 -4px #ac3225}.strip.wait{background:#f5db76;border:1px dashed #995f0d}.strip.pause{background:repeating-linear-gradient(-45deg,#ffe1c5,#ffe1c5 4px,#eaac82 4px,#eaac82 7px)}.strip.swap{background:repeating-linear-gradient(-45deg,#e2e4d8,#e2e4d8 4px,#b4c2b7 4px,#b4c2b7 7px)}
+.needle{position:absolute;top:-4px;bottom:-4px;left:var(--needle);width:2px;background:#ae2c23;box-shadow:0 0 0 1px #fff2cf;pointer-events:none}.needle:before{content:"";position:absolute;top:-2px;left:-4px;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #ac3225}
+.nowPlaying{font-size:13px;color:#274545;line-height:1.4;font-weight:650}.timelineControl{margin:6px 0;gap:14px}.timelineControl output{font:bold 21px Consolas,monospace;color:#ac4324}.timelineControl input{accent-color:#156458;min-width:0;flex:1;height:30px;cursor:pointer;margin:0;touch-action:pan-y}.transport{justify-content:space-between;gap:5px}.transport button{display:grid;place-items:center;flex:1;padding:5px 9px}.transport [data-seek=play]{background:#ffd358;border-color:#966d2e;min-width:85px}.transport [data-seek=next] svg{transform:rotate(180deg)}.transport [data-seek=pivot]{color:#146451;background:#e1f2df;flex:2}
+#verdict{padding:10px 12px;border-radius:10px;font-size:14px;line-height:1.5;background:#ffefbf;color:#704114;margin:11px 0 0}#verdict strong{display:block;color:var(--ink);font-size:15px}
+@media(max-width:480px){
+  .dialogInside:has(.report),.dialogInside:has(#duel),.dialogInside:has(.puzzle){padding:12px 12px 17px}
+  .shopGrid{gap:8px}.shopCard{grid-template-columns:1fr;justify-items:center;gap:4px;padding:7px;text-align:center}.shopCard .shelf{grid-row:auto;height:39px}.shelf svg{height:35px;width:35px}.shopCard b{font-size:14px}.shopCard small{min-height:34px}.shopLink{font-size:11px;gap:4px;width:100%}.shopLink svg{width:13px;height:13px}
+  .shiftScore{padding:9px 10px;gap:8px}.shiftScore svg{width:45px;height:43px}.shiftScore h3{font-size:18px}.shiftScore strong{font-size:13px}.report p{font-size:13px}.reportActions .mainBtn{font-size:16px}
+  .quizIntro h3{font-size:16px}.quizIntro>span{width:44px}.answer{font-size:14px}.finding{padding:9px}.finding p{font-size:13px}.exampleJob{font-size:11px}.exampleJob svg{height:26px;width:26px}
+  .rivals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.rivals button,.transport button{font-size:13px;padding:5px 3px}.transport [data-seek=play]{min-width:64px}.contender{padding:8px 7px}.duelTitle{font-size:14px;flex-wrap:wrap;gap:3px 6px}.duelTitle span{font-size:12px}.duelTitle small{font-size:11px}.nowPlaying{font-size:12px;letter-spacing:-.3px}.reel{height:23px}.reels{margin-left:32px}.reel b{left:-31px}.timelineControl output{font-size:18px}#verdict{font-size:13px}.dialogInside .dlgHead h2{font-size:19px}
+}
+@media(max-height:620px){
+  .dialogInside{padding:11px 15px 16px}.dialogInside .dlgHead{padding:1px 0 4px;margin:0 0 5px}.dlgHead h2{font-size:19px}.dlgHead .close{height:31px;width:31px}
+  dialog:has(#duel),dialog:has(.report){max-height:95dvh}.contender{padding:6px 9px}.reel{height:21px}.reels{margin-top:6px;margin-bottom:4px}#courts{gap:6px}.timelineControl{margin:4px 0}.transport button{min-height:31px}.dialogInside #rivalRule{margin:5px 0}.duelTitle{font-size:14px}#verdict{margin-top:7px;padding:7px 10px;font-size:13px}
+  .shiftScore svg{width:47px;height:45px}.shiftScore h3{font-size:18px}.shiftScore strong{font-size:14px}.shiftScore{padding:7px 13px}.report p{margin:7px 0;font-size:13px}.reportActions{margin-top:10px}.reportActions .mainBtn,.reportActions .minor{height:40px;min-height:40px}.shopCard{padding:6px 9px;gap:3px 6px}.shopGrid{gap:7px}
+}
+
+@media(min-width:941px){
+  :root{--gap:16px}.app{padding-top:clamp(12px,2.1vh,30px)}.brandbar{margin-bottom:clamp(12px,2vh,22px)}.bottomNote{margin-top:16px}
+  .chart{padding:13px 18px 15px}.desk .ticket{max-height:135px}.desk.five .ticket{max-height:101px}
+  .desk:not(.many):not(.receipt) .ticketInfo{gap:8px}.desk:not(.many):not(.receipt) .art{max-width:84px;width:23%}
+  .desk.many:not(.five) .move button{height:33px}.five .move button{min-height:30px}.desk.five .ticket .art{max-width:58px}.desk.five .support{min-height:52px}
+}
+@media(min-width:941px) and (max-height:785px){
+  :root{--gap:12px}.app{padding-top:9px;padding-bottom:8px;width:min(1070px,96vw)}.brandbar{margin-bottom:12px}#logo{width:48px}.floorHead{min-height:43px}.floor h2{font-size:19px}.notice{min-height:60px;padding:6px 12px}.notice p{font-size:14px}#cat{width:48px}
+  .chart{padding:8px 14px 10px}.lane{height:25px}.chartHead{margin-bottom:6px}.street{padding:6px 11px}.shop{max-width:42px}.district b{font-size:15px}.district small{font-size:12px}.bottomNote{margin-top:12px;font-size:13px}.desk.five .ticket{padding-top:4px;padding-bottom:4px}.desk.five .support{min-height:43px}.five .move button{min-height:28px}
+}
+@media(min-width:600px) and (max-width:940px), (min-width:941px) and (max-height:664px){
+  :root{--gap:11px;--round:15px;--edge:2px solid var(--ink);--lift:0 3px 0 var(--ink)}
+  .app{width:min(918px,calc(100% - 22px));padding:10px 0 12px}.brandbar{margin-bottom:10px;flex-wrap:nowrap}.brand{gap:6px}.brand h1{font-size:26px;letter-spacing:-1.1px}.brand #logo{width:42px}.brand .subtitle{display:none}
+  nav{gap:8px}nav .how span{display:inline}.pill,.pill.square{min-height:34px;gap:4px;font-size:13px;padding:0 10px;min-width:36px;border-width:1.8px;border-radius:11px;box-shadow:0 2px var(--ink)}.pill svg{width:18px;height:18px}.levels span{font-size:12px;padding:2px 5px}
+  .board{display:grid;grid-template-columns:minmax(0,1.24fr) minmax(295px,1fr);align-items:stretch}.left{display:flex;flex-direction:column;gap:var(--gap)}.left .floor,.left .chart,.board .desk{order:0}.floorHead{min-height:38px;padding:0 9px;gap:7px}.floor h2{font-size:16px;letter-spacing:0}.levelno{font-size:11px;padding:4px 6px}.clock{gap:4px}.clock i{display:none}.clock time{font-size:18px;letter-spacing:0}.notice{padding:7px 9px;min-height:62px;gap:10px}.notice p{font-size:14px;line-height:1.5}#cat{width:39px}.notice strong{white-space:normal}.drawing>svg{max-height:212px}
+  .chart{padding:9px 10px 11px}.chartHead{row-gap:5px;margin-bottom:6px;justify-content:space-between}.chartHead h3{font-size:15px;gap:4px}.chartHead h3 svg{width:16px}.chartHead #key{font-size:12px;gap:8px;margin:0}.chartNote:not([hidden]){display:block;font-size:12px;line-height:1.44;margin-top:6px}.chartNote b{font-size:12px;margin-right:5px}.axis-wrap{margin-left:34px}.axis{height:18px}.axis span{font-size:11px}.lane{height:25px}.lane+.lane{margin-top:5px}.timelineLabel{font-size:13px;right:calc(100% + 6px)}.bar{font-size:12px;border-radius:4px}.detailBtn{min-height:28px;padding:3px 6px}.keyItem i{width:11px;height:10px}
+  .street{border-radius:13px;padding:9px 10px;gap:5px}.street>svg{display:none}.district b{font-size:14px}.district small{font-size:11px}.windows{gap:5px}.shop{width:15%;max-width:42px;height:auto;flex:1}
+  .desk,.desk.many,.desk.five{padding:11px 12px 13px;gap:10px}.desk:before,.desk.five:before{margin:-11px -12px 0;height:6px;border-radius:13px 13px 0 0}.headTitle h2,.five .headTitle h2{font-size:18px;gap:6px}.headTitle h2 svg{width:20px;height:20px}.headSub,.five .headSub{font-size:13px;line-height:1.4;margin-top:4px}.headSub svg{display:none}.resetBtn{font-size:13px;min-height:27px;padding:3px 7px}
+  #ticketBody,.many #ticketBody,.five #ticketBody{gap:9px}.desk .ticket{min-height:76px;max-height:128px;flex:1;gap:8px;padding:5px 7px 5px 10px;border-radius:12px}.ticketId,.five .ticketId{width:21px;height:21px;font-size:12px;top:-4px;left:-6px}.ticket .art,.many .ticket .art{max-width:61px;width:19%;border-radius:9px}.ticketInfo,.many .ticketInfo{gap:4px}.name,.many .name,.five .name{font-size:16px;gap:4px}.due,.due b,.many .due,.many .due b{font-size:14px}.jobs,.many .jobs{font-size:12px;gap:7px}.tag{font-size:11px;padding:1px 4px}.move,.many .move,.five .move{width:36px;gap:4px}.desk .move button{height:30px;border-radius:8px}.desk .move button svg{height:22px;width:22px}.desk .mainBtn{min-height:42px;height:46px;font-size:17px}.desk .tools{gap:6px}.tools .minor{font-size:14px;padding:0 9px;min-height:43px}.desk .tools .mainBtn{font-size:15px;padding:0 7px;gap:4px}
+  .desk.five .ticket{gap:5px;min-height:67px;padding:4px 7px 4px 10px}.five .ticket .art{width:15%;max-width:47px}.five .ticketInfo{gap:2px}.five .name{font-size:15px}.five .support{font-size:11px;min-width:34px;padding:3px;min-height:42px}.five .move button{height:27px}.five .move{width:32px}
+  .summary{gap:5px}.summary .recTitle h2{font-size:21px}.recMetrics{font-size:14px;line-height:1.35}.slipHead,.slipLine{padding:3px 4px;min-height:36px;grid-template-columns:minmax(82px,1.4fr) .86fr .86fr 1fr;font-size:13px}.slipHead{min-height:28px;font-size:12px}.slipLine time{font-size:14px}.slipLine .footerName{gap:1px}.slipLine .footerName svg{width:26px;height:26px}.slipLine .good,.slipLine .badText{font-size:12px}.receipt .review{font-size:14px;padding:8px 10px;line-height:1.5}.receipt .linkBtn{font-size:13px;gap:3px;padding:4px}.receipt .linkBtn svg{width:15px}.receipt #actions{gap:7px}.receipt #ticketBody{justify-content:space-evenly}.bottomNote{margin-top:13px;font-size:13px;padding:0;line-height:1.45}.runState,.headTitle .count{font-size:13px}.runState b{font-size:15px}
+}
+@media(min-width:600px) and (max-width:764px){
+  .board{grid-template-columns:minmax(0,1fr) minmax(285px,46%)}.floor h2{font-size:15px}.clock time{font-size:16px}.notice p{font-size:13px}.chartHead #key{width:100%;order:3;font-size:12px}.chartHead #key span:last-child{margin-left:auto}.shop{min-width:0}.windows{gap:3px}.street{gap:7px;padding:9px}.district small{font-size:11px}.district b{font-size:13px}.shop>svg:first-child{width:100%}.shop>svg+svg{width:9px;height:9px}.district{min-width:84px}.axis span{font-size:10.5px}
+  .desk,.desk.many,.desk.five{padding:10px 10px 12px;gap:9px}.desk:before,.desk.five:before{margin:-10px -10px 0}.desk .ticket,.desk.five .ticket{gap:6px;padding-left:10px;padding-right:6px}.ticket .art,.many .ticket .art{width:18%}.desk.five .ticket .art{width:14%}.desk.five .ticket{gap:4px}.five .name{font-size:14px}.five .jobs{font-size:11.5px;gap:5px}.five .tag{font-size:10px}.five .support{min-width:32px}.five .move{width:30px}.many .move{width:30px}.desk .tools .minor{padding:0 6px}.slipLine,.slipHead{font-size:12px}.slipLine time{font-size:13px}.slipLine .footerName svg{width:22px;height:22px}.receipt .linkBtn{font-size:12px;padding:5px 3px}.receipt .review{font-size:13px}.bottomNote{font-size:12px}.five .ticket.fixed .art{width:17%}.fixed .runState{font-size:12px}.comparison,.compare{font-size:12px}.tag.arrival{font-size:10px}
+}
+@media(min-width:600px) and (max-height:664px){
+  :root{--gap:9px}.app{padding:6px 0 7px}.brandbar{margin-bottom:8px}.brand #logo{width:37px}.brand h1{font-size:24px}.board{min-height:min(464px,calc(100dvh - 86px))}.desk,.desk.many,.desk.five{gap:7px}.desk.five .ticket{min-height:62px;padding-block:3px}.five .ticketInfo{gap:1px}.five .move button{height:25px;min-height:25px}.five .move{gap:3px}.desk .mainBtn{height:41px;min-height:41px}.headSub,.five .headSub{font-size:12px;margin-top:2px}.five #ticketBody{gap:7px}.chart{padding:7px 10px 8px}.chartNote:not([hidden]){margin-top:5px}.lane{height:22px}.chartHead{margin-bottom:4px;row-gap:4px}.chartHead #key{font-size:11.5px}.floorHead{min-height:34px}.notice{min-height:56px;padding:5px 8px}.street{padding:7px 9px}.district b{margin-bottom:2px}.bottomNote{margin-top:10px;line-height:1.35;font-size:12px}.desk.receipt .slipLine{min-height:32px}.receipt .review{font-size:13px;line-height:1.44}.receipt .review strong{margin-bottom:2px}.receipt .slipLine .footerName svg{height:23px}.desk.receipt #ticketBody{gap:7px}.desk.receipt #actions{gap:6px}.desk.receipt .summary{gap:3px}.compare{padding:0}.comparison{line-height:1.4}
+}
+@media(max-width:599px){
+  .dispatch{order:4}.street{padding:8px 10px;gap:8px}.district b{font-size:14px}.district small{font-size:11px}.windows{gap:4px}.shop{flex:1;max-width:44px}.bottomNote{line-height:1.45}.app{max-width:464px}.app .brandbar{margin-bottom:9px}.desk{scroll-margin-bottom:14px}.ticket .move button{position:relative}.desk #actions{position:relative}.desk:has(.dragging){z-index:1}.mainBtn{isolation:isolate}.desk .ticket:not(.fixed) .art{touch-action:none}.ticket .art:after{content:"";position:absolute;inset:-4px;pointer-events:none}
+  .app[data-orders="5"] .ticket,.app[data-orders="4"] .ticket{min-height:68px;padding-block:4px}.desk.many .move button{height:27px}.desk.many #ticketBody{gap:8px}.desk.many .ticketInfo{gap:2px}.app[data-mode="run"] .fixed{min-height:55px;padding-block:3px}.fixed .art{max-width:42px}.fixed .jobs{font-size:11px}.fixed .ticketInfo{gap:1px}
+  .receipt .sideLinks .linkBtn{gap:3px;padding:5px 3px}.notice{padding-block:6px}.app .receipt .review{line-height:1.5}.street>svg{display:none}.chart{padding:10px 12px 13px}.chartHead{margin-bottom:5px}.chartHead #key{font-size:12px}
+}
+@media(max-width:599px) and (max-height:765px){
+  .app{padding-top:6px}.board{gap:10px}.notice{min-height:48px}.notice p{font-size:13px}.notice #cat{width:36px}.floorHead{min-height:34px}.desk,.desk.many,.desk.five{gap:8px}.desk .mainBtn{height:44px;min-height:44px}.headSub{font-size:12px}.desk .ticket{min-height:67px;padding-block:4px}.desk .move button{height:27px}.desk .ticketInfo{gap:2px}.app[data-orders="5"] .drawing{max-height:108px}.app[data-orders="5"] .drawing svg{height:108px}.app[data-orders="5"] .drawing svg svg{height:auto}.app[data-orders="5"] .ticket{padding-block:2px;min-height:60px}.desk.five .move button{height:25px}.desk.five .move{gap:3px}.desk.five .ticketInfo{gap:1px}.desk.five #ticketBody{gap:7px}.desk.five .headTitle h2{font-size:16px}.desk.five .name{font-size:14px}
+}
+@media(max-width:365px){.desk .receipt .linkBtn{gap:2px}.sideLinks .linkBtn svg{width:14px}.sideLinks .linkBtn:first-child svg{display:none}.receipt .slipLine .footerName svg:not(:first-child){width:10px}.five .support{font-size:11px}.jobs{gap:4px}.five .jobs{gap:4px}.replayBtn{padding:4px 2px}.chart .axis span{font-size:10px}}
+.ticket.moving{animation:flashOrder .35s ease-out}
+@keyframes flashOrder{from{background:#ffe189;box-shadow:0 2px #b68636,inset 0 0 0 2px #edad2d}}
+@media(min-width:600px) and (max-height:664px){
+  .app{padding-bottom:4px}.board{min-height:min(464px,calc(100dvh - 86px))}.bottomNote{margin-top:9px;line-height:1.3}
+  .chartHead{display:grid;grid-template-columns:auto 1fr auto;gap:5px;align-items:center}.chartHead #key{order:initial;width:auto;justify-content:flex-end}.chartHead #key span:last-child{margin:0}.chartHead h3{font-size:14px}.chartHead h3 svg{display:none}
+  .chart:has(.chartNote:not([hidden])) .chartHead #key .keyItem{display:none}.lane{height:24px}.chartHead .detailBtn{font-size:12px}
+  .notice{min-height:58px}.notice p{font-size:13px}.desk.five .ticket{min-height:62px}.desk .headSub{line-height:1.35}.street{padding-block:6px}.app[data-orders="5"] .notice p{line-height:1.35}
+  .app[data-orders="5"] .chartNote{font-size:12px}.app[data-orders="5"] .chartNote b{font-size:12px}
+  .app[data-orders="5"] .desk #ticketBody{gap:6px}.app[data-orders="5"] .desk.five:not(.receipt) .ticket{min-height:61px}
+  .app[data-orders="5"] .desk.five:not(.receipt) .move button{height:25px}
+  .app[data-orders="5"] .desk.five:not(.receipt) .ticket .ticketInfo{line-height:1.15}
+  .app[data-orders="5"] .desk.five:not(.receipt) .ticket .name{font-size:14px}
+  .app .chartNote b{white-space:nowrap}.app .chartHead .keyItem{font-size:11px}
+}
+@media(min-width:600px) and (max-width:765px) and (max-height:664px){
+  .chartHead .detailBtn{padding-inline:5px}.chartHead #key{font-size:11px}.chartHead .detailBtn svg{display:none}.chartHead h3{font-size:14px}.keyItem{gap:2px}.chartHead #key:has(.keyItem) .keyItem{display:none}
+}
+@media(min-width:600px) and (max-height:550px){
+  .app .brandbar{margin-bottom:7px}.notice{min-height:52px}.app{padding-top:4px}.app .board{min-height:423px}.app .desk.five:not(.receipt) #ticketBody{gap:5px}.bottomNote{font-size:11.5px}
+}
+@media(min-width:941px) and (max-height:735px){
+  .bottomNote{margin-top:10px;font-size:13px}.app{padding-bottom:5px}.chartNote:not([hidden]){margin-top:5px}.app .street{padding-block:5px}
+}
+@media(max-width:599px){
+  .app[data-orders="5"] .desk.five:not(.receipt) #ticketBody{gap:7px}.app[data-orders="5"] .desk .ticket{padding-block:3px}
+  .app[data-orders="5"] .desk.five .tag{font-size:10px}.app[data-orders="5"] .desk .ticketInfo{gap:1px}.app[data-orders="5"] .desk .name{font-size:15px}
+}
+@media(max-width:599px) and (max-height:790px){
+  .app[data-orders="5"]{padding-top:5px}.app[data-orders="5"] .brandbar{margin-bottom:7px}.app[data-orders="5"] .brand #logo{width:35px}.app[data-orders="5"] .floorHead{min-height:32px}
+  .app[data-orders="5"] .drawing{max-height:101px}.app[data-orders="5"] .drawing>svg{height:101px}.app[data-orders="5"] .notice{padding:4px 7px;min-height:44px}.app[data-orders="5"] .notice p{line-height:1.34;font-size:13px}.app[data-orders="5"] .board{gap:8px}
+  .app[data-orders="5"] .desk.five:not(.receipt){gap:6px;padding:8px 10px 10px}.app[data-orders="5"] .desk.five:not(.receipt):before{margin:-8px -10px 0;height:4px}.app[data-orders="5"] #ticketHead:has(.resetBtn){display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center;gap:5px}.app[data-orders="5"] .headTitle:has(.resetBtn) h2{display:none}.app[data-orders="5"] .resetBtn{padding:3px 5px;font-size:12px;min-height:25px}.app[data-orders="5"] .headSub{font-size:12px;line-height:1.25;margin:0}.app[data-orders="5"] .headSub svg{display:none}.app[data-orders="5"] .desk .ticket{padding-block:2px;min-height:58px}.app[data-orders="5"] .desk.five:not(.receipt) #ticketBody{gap:6px}.app[data-orders="5"] .desk.five .name{font-size:14px}.app[data-orders="5"] .move button{height:24px}.app[data-orders="5"] .desk .move{gap:2px}.app[data-orders="5"] .desk .mainBtn{min-height:40px;height:40px}
+  .app[data-orders="5"] .fixed .jobs{display:none}.app[data-orders="5"] .desk.five .ticket.fixed{min-height:46px}.app[data-orders="5"] .ticket.fixed .art{max-width:36px}.app[data-orders="5"] .fixed .runState{font-size:12px}
+}
+@media(max-height:620px){
+  .dialogInside:has(.puzzle){padding:10px 13px 15px}.quizIntro h3{font-size:16px;line-height:1.4}.quizIntro>span{width:48px}.answer{padding:9px 3px}.dialogInside .quizNote{margin:7px 0}.finding{padding:8px 10px;margin-top:11px}.finding p{font-size:13px;line-height:1.45}.puzzle .mainBtn{margin-top:11px;height:40px;min-height:40px}.exampleJobs{padding-block:5px}.exampleJob svg{height:28px}.dialogInside .puzzle .tiny{margin-top:8px}
+}
+.scrub{display:flex;align-items:center;gap:10px;width:100%;font-weight:800;font-size:13px;line-height:1.3;color:var(--green)}
+.scrub input{min-width:0;flex:1;accent-color:var(--green);margin:0;cursor:pointer;touch-action:pan-y;height:20px}
+.ticket.selectedOrder{border-color:#1e6e61;box-shadow:0 2px #28665d,inset 0 0 0 2px var(--bg);background:var(--light)}
+.nowPlaying{display:flex;gap:4px 14px;flex-wrap:wrap;align-items:center}.nowPlaying span:last-child{margin-left:auto}.rivals button{transition:none}
+.app .ticket .due b{margin-right:2px}.app .ticket .due{white-space:nowrap}.app .desk .ticket .name{flex-wrap:nowrap}
+.app .desk.five .ticket .due{font-size:13px}.app .desk .ticket .tag.arrival{font-size:11px}
+@media(min-width:600px) and (max-width:940px){.desk:not(.many):not(.receipt) .art{width:23%;max-width:75px}.desk:not(.many) .ticket .ticketInfo{gap:6px}.desk:not(.many) .ticket .name{font-size:17px}}
+@media(min-width:600px) and (max-height:664px){.app .scrub input{height:17px}.app .desk .ticket .due{font-size:13px}.app .desk .ticket .name .arrival{font-size:10px}.desk:not(.receipt) .headSub{min-height:17px}.app .chart:has(#inspector:not([hidden])) .chartNote{display:none}.dialogInside:has(.puzzle){padding-bottom:11px}.puzzle .finding{padding-block:7px}.puzzle .finding p{line-height:1.35}.dialogInside .puzzle .mainBtn{margin-top:9px;min-height:39px}}
+@media(max-width:480px){
+  .nowPlaying{gap:2px 8px;line-height:1.4;font-size:12px}.nowPlaying span:last-child{margin-left:0}.duelTitle{display:grid;grid-template-columns:1fr auto;gap:2px 5px}.duelTitle small:empty{display:none}.duelTitle small:not(:empty){grid-area:2/1/3/3}.duelTitle span{grid-area:1/2}.app .desk .ticket .name .arrival{font-size:10px}
+  .transport{display:grid;grid-template-columns:1fr 1.9fr 1fr 2.1fr 1.3fr;gap:4px}.transport button,.transport button[data-seek="play"]{min-width:0;padding:4px 1px;font-size:12px}.transport button svg{width:17px;height:17px}
+  .dialogInside:has(#duel) .dlgHead{margin:0 0 5px;padding:0}.dialogInside:has(#duel){padding:11px 10px 13px}.rivals button{min-height:31px}.dialogInside #rivalRule{font-size:12px;margin:5px 0}.reel{height:21px}.contender{padding:6px 7px}#courts{gap:6px}.timelineControl{margin:3px 0}.dialogInside #verdict{font-size:13px;margin-top:7px;padding:7px 9px}.dialogInside #verdict strong{font-size:13px}
+}
+@media(max-width:365px){.app .desk .ticket .due{font-size:12px}.app .desk .ticket .name .arrival{font-size:9px;padding-inline:2px}.app .desk .ticket .name{gap:3px}.nowPlaying{font-size:11px;gap:3px 6px}.duelTitle{font-size:13px}.duelTitle span{font-size:11px}.transport{grid-template-columns:26px minmax(52px,1fr) 26px minmax(57px,1fr) 33px;gap:3px}.rivals{gap:4px}.dialogInside .reportActions .mainBtn{font-size:14px;gap:4px}.reportActions .minor{min-width:72px}.shiftScore strong{font-size:12px}.shiftScore h3{font-size:16px}.app .five .ticket .jobs{font-size:11px}}
+.tryBar{display:inline-flex;align-items:center;gap:4px;font-size:13px;color:#456861}.chartNote:has(.tryBar){justify-content:center}.tryBar svg{color:#996110}
+@media(min-width:941px){body{display:flex;min-height:100vh;min-height:100dvh;flex-direction:column;justify-content:safe center}.app{flex:none}.brandbar .subtitle{font-size:16px}.ticket .due{display:flex;gap:4px;align-items:baseline}.app .notice p{letter-spacing:.1px}.app .receipt .linkBtn{min-height:34px}.app .desk.five .ticket .due{font-size:14px}}
+@media(min-width:600px) and (max-width:940px){.tryBar{font-size:12px}.app .notice strong{white-space:nowrap}}
+@media(max-height:600px) and (min-width:600px){.chart:has(.tryBar) .chartHead{margin-bottom:5px}.chart:has(.tryBar) .chartNote{margin-top:6px}}
+@media(max-width:599px){.chartNote:has(.tryBar){text-align:center}.app .desk .ticket .due{letter-spacing:0}}
+@media(min-width:941px) and (min-height:786px) and (max-height:900px){
+  :root{--gap:14px}.app{padding:10px 0}.brandbar{margin-bottom:14px}#logo{width:56px}.notice{min-height:76px}.floorHead{min-height:53px}.chart{padding:11px 18px 13px}.street{padding-block:7px}.shop{max-width:49px}.bottomNote{margin-top:14px}
+}
+@media(min-width:941px) and (min-height:786px) and (max-height:840px){
+  .app{width:min(1076px,95vw)}.chart .lane{height:27px}.chart .chartHead{margin-bottom:7px}.floor .notice{min-height:64px;padding-block:6px}.app .notice #cat{width:54px}.chartNote:not([hidden]){margin-top:7px}.dispatch .shop{max-width:43px}
+}
+@media(prefers-reduced-motion:reduce){.app.cleared #truck,.ticket.moving{animation:none}}
+
+.letterBtn,.policies,.toyChoice,.callActions{display:flex;align-items:center;gap:10px}
+.letterBtn{font-size:15px;font-weight:850;background:#ffe09b;color:#543c1d;border:1px solid #daaa5c;padding:10px 12px;margin:12px 0;width:100%;border-radius:11px;box-shadow:0 2px #c29243}
+.letterBtn span{margin-left:auto;font-size:13px}
+.reportNote{color:var(--soft);font-size:13px;margin:11px auto;text-align:center}
+.dlgHead h2{display:flex;align-items:center;gap:8px}.dlgHead h2 svg{display:block;width:39px;height:36px;transform:rotate(-7deg)}
+@media(max-width:480px),(max-height:620px){.dlgHead h2 svg{width:32px;height:30px}.dlgHead h2{gap:5px}}
+@media(max-width:375px){.dlgHead h2 svg{display:none}.dialogInside .dlgHead h2{font-size:17px}.dialogInside .dlgHead{gap:4px}}
+.rewardLinks{display:flex;align-items:center;gap:14px;margin-top:5px}.review .rewardLinks .quizLink{margin:0;min-height:24px}.quizLink.callLink{color:#974620;border-color:#a86637}.experiment{display:flex;align-items:center;gap:8px;margin:5px 0 0;color:#14554c;font-weight:800;font-size:13px}.experiment input{accent-color:#146351;height:24px;margin:0;min-width:0;flex:1;cursor:pointer}.experiment output{font-variant-numeric:tabular-nums;min-width:46px;text-align:right}.experiment label{white-space:nowrap}.finding:has(.experiment){padding-top:10px}
+@media(max-height:620px) and (min-width:480px){.dialogInside .puzzle .finding{margin-top:9px;padding:7px 10px}.dialogInside .puzzle .finding p{margin-top:4px;font-size:13px;line-height:1.33}.experiment{margin:2px 0}.experiment input{height:20px}.dialogInside .puzzle .exampleJobs{margin-top:6px}.dialogInside .puzzle .exampleJob{line-height:1.35}.quizIntro h3{font-size:15px}.puzzle .answers button{padding:7px 2px}.app .desk.five.receipt .review{padding:6px 8px}.desk .rewardLinks{margin-top:2px}.desk .rewardLinks button{min-height:21px}}
+@media(max-width:359px){.experiment{font-size:12px;gap:5px}.dialogInside .finding{padding-inline:8px}.dialogInside .quizNote{font-size:12px}.exampleJob b{white-space:nowrap}.app .desk .ticket .due,.app .desk.five .ticket .due{font-size:12px}.app .desk .ticket .due b{font-size:13px}}
+.phone{background:var(--ink);border:2px solid #163f46;padding:12px 15px;border-radius:12px;color:#fff5d7}
+.phone b{font-size:14px;color:#ffdb74}.phone h3,.dialogInside .phone p{margin:5px 0 0;line-height:1.45;font-size:17px;font-weight:800}.phone strong{color:#ffdc7e}
+.dialogInside #call .brief{font-size:14px;line-height:1.55;color:var(--soft)}
+.policies button,.pickToy{flex:1;border:1.7px solid #386665;border-radius:11px;box-shadow:0 2px #315358;background:#fffdf2;font-size:15px;padding:10px 3px}
+.policies button[aria-pressed=true]{background:#74ddba;color:#10473e}.policies button svg{margin-left:5px}
+.dialogInside .goal{font-size:14px;font-weight:750;line-height:1.5;color:#0c5c4f;margin:9px 0}
+.pickToy{background:var(--paint);position:relative;padding:5px 2px 8px;display:grid;justify-items:center;gap:4px;line-height:1.3}
+.pickToy svg{width:56px;height:55px}.pickToy b{font-size:16px}.pickToy strong,.pickToy small{font-size:13px}.pickToy small{font-weight:600;color:#2e5352}.pickToy:disabled{opacity:1;box-shadow:none;border-style:dashed}.pickToy:disabled svg{opacity:.65}
+.pickToy span{position:absolute;top:-5px;left:-5px;border-radius:50%;width:25px;height:25px;background:var(--ink);color:white;display:grid;place-items:center;font-size:15px}
+.placed{text-align:center;font-weight:800;font-size:15px;background:#eee9d4;border-radius:10px;margin:13px 0;padding:10px 3px;color:#315557}
+.callActions .mainBtn{flex:1;margin:0;height:46px;font-size:17px}.callActions .minor{min-height:45px}.callReceipt .slip{margin-top:12px}.callReceipt .phone{padding-block:10px}.callReceipt .phone h3{font-size:18px}.callReceipt .finding{margin-top:10px}.callReceipt .finding p{line-height:1.5}
+@media(max-width:480px){
+  .dialogInside:has(#call){padding:12px 11px 16px}.phone,.callReceipt .phone{padding:9px 11px}.dialogInside .phone p,.callReceipt .phone h3{font-size:15px}
+  .policies,.toyChoice,.callActions{gap:6px}.policies button{font-size:14px}.pickToy svg{width:44px;height:44px}.pickToy b{font-size:14px}.pickToy strong,.pickToy small{font-size:12px}.placed{font-size:14px}.callActions .mainBtn{font-size:15px}.callActions .minor{padding:0 8px;font-size:13px}.letterBtn{font-size:14px;gap:6px;padding:10px 7px}.letterBtn span{font-size:12px}
+}
+@media(max-width:365px){.letterBtn>svg{display:none}.pickToy strong,.pickToy small{font-size:11px}.policies button,.placed{font-size:13px}.callActions .mainBtn{font-size:14px}.dialogInside:has(#duel),.dialogInside:has(.report),.dialogInside:has(.puzzle){padding-inline:9px}dialog:has(#duel),dialog:has(.report),dialog:has(#call),dialog:has(.puzzle){max-width:calc(100% - 12px);margin:auto}.shopCard{padding:6px}.dialogInside .report .shopLink{font-size:11px;gap:2px}.shopLink svg{width:12px;height:12px}}
+@media(max-height:620px){
+  dialog:has(#call),dialog:has(.puzzle){max-height:95dvh;width:min(530px,96vw)}.phone,.callReceipt .phone{padding:8px 12px}.dialogInside .phone p,.callReceipt .phone h3{font-size:16px;line-height:1.35;margin-top:3px}
+  .dialogInside #call .brief,.dialogInside #call .goal{margin:7px 0;font-size:13px;line-height:1.42}.pickToy svg{width:42px;height:42px}.pickToy b{font-size:14px}.pickToy strong,.pickToy small{font-size:12px}.pickToy{gap:2px}.policies button{padding-block:7px}.placed{margin:10px 0;padding-block:6px}.callActions .mainBtn,.callActions .minor{min-height:39px;height:39px}
+  .letterBtn{margin:8px 0;padding:7px 10px;font-size:14px}.reportNote{margin:7px 0;font-size:12px}.shopCard .shelf,.shopCard .shelf svg{height:37px;width:37px}.shopCard .shelf{height:40px}.reportActions{margin-top:8px}.report .shopCard{padding:5px 8px}.report .shopCard small{line-height:1.27}.report .shopCard b{font-size:14px}.report .shopLink{margin:0}.shiftScore{padding-block:5px}.dialogInside:has(.report){padding:10px 16px 14px}
+}
+</style>
+</head>
+<body>
+<main class="app" id="app">
+  <header class="brandbar">
+    <div class="brand"><div id="logo"></div><h1><span>猫爪</span>玩具厂</h1><span class="subtitle">先做哪一单？</span></div>
+    <nav aria-label="游戏菜单">
+      <button class="pill levels" data-act="levels"><i data-icon="grid"></i>关卡 <span id="wins">0/6</span></button>
+      <button id="sound" class="pill square" data-act="sound" aria-label="开启音效"></button>
+      <button class="pill square how" data-act="help" aria-label="查看玩法"><i data-icon="help"></i><span>玩法</span></button>
+    </nav>
+  </header>
+  <div class="board">
+    <div class="left">
+      <section class="floor panel" aria-label="玩具车间">
+        <div class="floorHead"><span class="levelno" id="levelNo"></span><h2 id="levelName"></h2><div class="clock"><i data-icon="clock"></i><time id="clock">15:00</time></div></div>
+        <div class="drawing" id="factory"></div>
+        <div class="notice"><div id="cat"></div><p id="message"></p></div>
+      </section>
+      <section class="chart panel" id="chart" aria-label="两台机器的时间表">
+        <div class="chartHead"><h3><i data-icon="timeline"></i><span id="chartTitle">排产预览</span></h3><div id="key"></div><button data-act="detail" class="detailBtn">工序明细<i data-icon="next"></i></button></div>
+        <div id="chartBody"></div>
+        <div id="chartNote" class="chartNote" hidden></div>
+        <div id="inspector" hidden></div>
+      </section>
+      <section id="dispatch" class="dispatch" aria-label="本关任务"></section>
+    </div>
+    <section class="desk panel" id="desk" aria-label="排单台">
+      <div id="ticketHead"></div>
+      <div id="ticketBody"></div>
+      <div id="actions"></div>
+    </section>
+  </div>
+  <div class="bottomNote" id="bottomNote"></div>
+  <div class="live" aria-live="polite" aria-atomic="true" id="live"></div>
+  <div id="confetti" aria-hidden="true"></div>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialogInside" id="dialogInside"></div></dialog>
+<noscript>请开启 JavaScript，在浏览器里运行这个游戏。</noscript>
+<script>/* 两台机器按同一队列生产。所有时长均为从当班开始起算的整分钟。 */
+const Workshop = (() => {
+  'use strict';
+  const toys = {
+    fox:     { name:'小狐狸', short:'狐', color:'#ff876b', light:'#ffe0d1', mold:'方' },
+    duck:    { name:'小黄鸭', short:'鸭', color:'#ffcf54', light:'#fff0b6', mold:'圆' },
+    penguin: { name:'小企鹅', short:'企鹅', color:'#71beee', light:'#d9edff', mold:'方' },
+    whale:   { name:'小鲸鱼', short:'鲸', color:'#8cdbc7', light:'#cef5e6', mold:'圆' },
+    bunny:   { name:'小白兔', short:'兔', color:'#caadf1', light:'#eee2ff', mold:'圆' },
+    pig:     { name:'小粉猪', short:'猪', color:'#f5a7bf', light:'#ffdfec', mold:'方' }
+  };
+  const makeJob = ([id, build, pack, due, ready=0]) => ({id, ...toys[id], build, pack, due, ready});
+  const clock = m => [15 + Math.floor(m / 60), Math.floor(m % 60)].map(n=>String(n).padStart(2,'0')).join(':');
+  const canHelp=(l,j)=>!!l.help&&!!j&&j.pack>5;
+  function run(level, order, helper=null) {
+    const jobs = Object.fromEntries(level.jobs.map(j=>[j.id,j]));
+    if (order.length !== level.jobs.length || new Set(order).size !== order.length || !order.every(id=>Object.hasOwn(jobs,id))) throw new Error('订单缺失或重复');
+    if (helper !== null && (!order.includes(helper) || !canHelp(level,jobs[helper]))) throw new Error('支援对象无效');
+    let a=0, b=0, mold=null, changes=0, materialWait=0, downtime=0;
+    const rows=order.map(id=>{
+      const job = jobs[id];
+      const setup = level.change && mold && mold!==job.mold ? level.change : 0;
+      if (setup) changes++;
+      const arrive = Math.max(job.ready, a);
+      const wait = arrive - a;
+      materialWait += wait;
+      const start = arrive + setup;
+      a = start + job.build;
+      mold = job.mold;
+      const length = id === helper ? Math.max(5, job.pack-level.help) : job.pack;
+      const earliest = Math.max(a, b);
+      const stop = level.stop;
+      const packStart = stop && earliest < stop[1] && earliest+length > stop[0] ? stop[1] : earliest;
+      const delayed = packStart - earliest;
+      const queued = earliest-a;
+      // 组装后的等待分成排队、检修前空档和实际停机三段，互不重复。
+      const gap = delayed ? Math.max(0,stop[0]-earliest) : 0;
+      const repair = delayed-gap;
+      downtime += repair;
+      b = packStart + length;
+      return {...job, setup, wait, arrive, start, built:a, length, earliest, queued, gap, repair, packStart, delayed, end:b, late:Math.max(0,b-job.due)};
+    });
+    const bad = rows.filter(r=>r.late);
+    return {rows, finish:b, passed:!bad.length, onTime:rows.length-bad.length,
+      late:bad.reduce((s,r)=>s+r.late,0), changes, materialWait, downtime, helper};
+  }
+  function permutations(ids) {
+    if (ids.length<=1) return [ids.slice()];
+    return ids.flatMap((id,i)=>permutations(ids.filter((_,n)=>n!==i)).map(tail=>[id,...tail]));
+  }
+  function plans(level) {
+    const ids=level.jobs.map(j=>j.id);
+    const helpers=[null,...level.jobs.filter(j=>canHelp(level,j)).map(j=>j.id)];
+    return permutations(ids).flatMap(order=>helpers.map(helper=>({order,...run(level,order,helper)})))
+      .sort((a,b)=> b.onTime-a.onTime || a.late-b.late || a.finish-b.finish || Number(!!a.helper)-Number(!!b.helper));
+  }
+  return {toys, makeJob, clock, canHelp, run, permutations, plans};
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = Workshop;
+
+const Shifts = (() => {
+  const levels = [
+    {
+      title:'急单就该排第一？', badge:'临时插单', concept:'上一箱打包时，下一箱就能组装',
+      story:'小狐狸要赶 15:40 的车。先做它，另外两箱也能准时发出吗？',
+      rule:'每单先组装再打包。打包上一单时，可以组装下一单。打包完就发货，压线也算准时。',
+      lesson:'小黄鸭打包的 25 分钟，刚好够组装小狐狸。两台机一起干，急单第二个做也赶得上。',
+      urgent:'fox',
+      jobs:[['fox',25,5,40],['duck',10,25,50],['penguin',15,10,70]]
+    },
+    {
+      title:'零件还在路上', badge:'等料开工', concept:'等配件时，先做零件齐全的订单',
+      story:'小鲸鱼的尾巴配件 15:25 才送到。怎样安排才能让组装机不用等？',
+      rule:'组装机按顺序开工。轮到缺料的订单时，必须等零件到齐，不能跳过。',
+      lesson:'小企鹅和小黄鸭合计要组装 25 分钟。两单做完，鲸鱼的尾巴正好到厂，一分钟都没白等。',
+      jobs:[['whale',10,20,65,25],['penguin',15,15,40],['fox',25,10,70],['duck',10,5,35]]
+    },
+    {
+      title:'换一次模，慢十分钟', badge:'换模成本', concept:'同模具的玩具连着做，少换一次模',
+      story:'组装机换一次模具要 10 分钟。看看哪些玩具能连着做。',
+      rule:'圆模和方模之间切换占用组装机 10 分钟。首单免换模，打包照常进行。',
+      lesson:'先连做两张圆模订单，再换方模。小鲸鱼组装快，先做它还能让打包机早点开工。',
+      change:10,
+      jobs:[['duck',15,10,35],['pig',10,10,60],['whale',5,20,35],['penguin',20,5,65]]
+    },
+    {
+      title:'检修前的最后一箱', badge:'设备检修', concept:'检修前剩的时间，要够打包一整箱',
+      story:'检修前要发出两箱，检修后还有两箱。四单都要准时。',
+      lesson:'先打包小企鹅，再打包小黄鸭，正好在 15:35 封完第二箱。检修时，组装机还能接着干。',
+      stop:[35,55],
+      jobs:[['fox',20,15,80],['duck',15,10,35],['bunny',15,20,95],['penguin',10,15,45]]
+    },
+    {
+      title:'只有一个帮手', badge:'打包支援', concept:'帮前一箱，后面的订单也能早发',
+      story:'我能帮一单打包，最多省 10 分钟。选好订单，点一下它的「支援」。',
+      rule:'只能支援一单，打包最多省 10 分钟，最少需 5 分钟。已是 5 分钟的订单不能再缩短。',
+      lesson:'提前完成前两单，后面的订单才能跟着受益。给最晚发货的订单帮忙，救不了前面的迟到。',
+      help:10,
+      jobs:[['bunny',10,20,30],['duck',15,25,70],['penguin',10,15,35],['whale',15,10,90],['pig',10,5,50]]
+    },
+    {
+      title:'赶上末班货车', badge:'最后一班', concept:'从发车时间倒推，给最后一箱留人',
+      story:'检修、换模和支援同时生效，五箱都要准时发出。',
+      lesson:'先组装小狐狸，让打包机早点开工。找出检修后最拥挤的时间段，把唯一一次支援留给那里。',
+      change:10, stop:[45,60], help:10,
+      jobs:[['whale',10,20,80],['pig',15,15,95],['penguin',20,10,40],['fox',10,20,50],['duck',15,10,95]]
+    }
+  ];
+  return levels.map(l=>{
+    if(l.stop){
+      const [from,to]=l.stop.map(Workshop.clock);
+      l.rule=`每箱必须连续打包。${from} 或更早打包完即可发货。来不及打包完的，最早从 ${to} 开始打包。`;
+      l.details=`只有打包机在 ${from} 至 ${to} 检修，组装照常。`+l.rule;
+      if(l.change){
+        l.details+=`首单免换模，换模占用组装机 ${l.change} 分钟。支援不能缩短换模或检修时间。`;
+        l.rule=`换模 ${l.change} 分钟，支援最多省 ${l.help} 分钟。${from} 或更早打包完可发货，否则整箱等到 ${to}。`;
+      }
+    }
+    return {...l,jobs:l.jobs.map(Workshop.makeJob)};
+  });
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = Shifts;
+
+/* 文字与动画共用时间表。提示只使用界面上可以执行的动作。 */
+const Coach=(()=>{
+  const {clock,plans,toys}=Workshop;
+  const cache=new WeakMap();
+  function winners(l){
+    if(!cache.has(l))cache.set(l,plans(l).filter(p=>p.passed));
+    return cache.get(l);
+  }
+  function stops(l,p){
+    if(!l.stop)return null;
+    const [start,end]=l.stop;
+    const before=p.rows.filter(r=>r.end<=start);
+    const held=p.rows.find(r=>r.delayed>0);
+    return {start,end,before,held};
+  }
+  function preview(l,p){
+    const s=stops(l,p);
+    if(s){
+      const list=s.before.map(r=>r.name).join('、');
+      const count=s.before.length;
+      const prefix=`截至 ${clock(s.start)} 能发 ${count} 箱${list?'（'+list+'）':''}。`;
+      if(l.help){
+        const j=p.rows.find(r=>r.id===p.helper);
+        return prefix+(j?`${j.name}打包已省 ${j.pack-j.length} 分钟。`:'可帮一箱打包，最多省 10 分钟。');
+      }
+      if(count<2)return prefix+'检修前怎样才能发出两箱？';
+      return prefix+'再看看后两单的交期。';
+    }
+    if(l.jobs.some(r=>r.ready)){
+      const r=p.rows.find(r=>r.ready);
+      return `${r.name}的尾巴 ${clock(r.ready)} 到厂。`+(r.wait?`队伍不能跳单，组装机要等 ${r.wait} 分钟。`:'轮到它时已到料，组装机不用等。');
+    }
+    if(l.change)return `圆模和方模切换一次用 ${l.change} 分钟。现在要换 ${p.changes} 次，共用 ${p.changes*l.change} 分钟。`;
+    if(l.help&&p.helper){const r=p.rows.find(j=>j.id===p.helper);return `${r.name}打包从 ${r.pack} 分钟减到 ${r.length} 分钟。点「已帮」可取消，点另一单可转移。`;}
+    if(l.urgent&&p.rows[0].id!==l.urgent)return `${toys[l.urgent].name}排在第 ${p.rows.findIndex(r=>r.id===l.urgent)+1} 位。能赶上 ${clock(p.rows.find(r=>r.id===l.urgent).due)} 的交期吗？`;
+    return l.story;
+  }
+  function stage(l,p,t){
+    const a=p.rows.find(r=>r.start<=t&&t<r.built), b=p.rows.find(r=>r.packStart<=t&&t<r.end);
+    const missing=p.rows.find(r=>t>=r.arrive-r.wait&&t<r.arrive);
+    const setup=p.rows.find(r=>t>=r.arrive&&t<r.start);
+    const stopped=!!l.stop&&t>=l.stop[0]&&t<l.stop[1];
+    const held=p.rows.find(r=>t>=r.earliest&&t<r.packStart);
+    const sent=p.rows.filter(r=>r.end<=t), last=sent.at(-1);
+    const notice=last&&t-last.end<4?`${last.name} ${clock(last.end)} 发出，${last.late?'晚了 '+last.late+' 分钟':last.end===last.due?'刚好准时':'提前 '+(last.due-last.end)+' 分钟'}。`:'';
+    const left=a?`${a.name}正在组装。`:setup?`组装机正在换模，${clock(setup.start)} 完成。`:missing?`组装机在等${missing.name}的零件。`:'组装已全部完成。';
+    let message;
+    if(stopped)message=`${notice}打包机检修中，${clock(l.stop[1])} 恢复。${notice?'':left}`;
+    else if(held)message=`距检修还有 ${l.stop[0]-t} 分钟，${held.name}要连续打包 ${held.length} 分钟，需等到 ${clock(held.packStart)}。`;
+    else if(notice)message=notice+(b?`现在打包${b.name}。`:t>=p.finish?'本轮已结束。':left);
+    else if(missing)message=`${missing.name}的零件 ${clock(missing.ready)} 到厂，组装机还要等 ${missing.ready-t} 分钟。`;
+    else if(setup)message=left+(b?`打包机正在装${b.name}。`:'打包机在等下一箱。');
+    else if(a&&b)message=`组装机在做${a.name}，打包机在装${b.name}。两台机器同时开工！`;
+    else if(b)message=`${b.name}正在打包，预计 ${clock(b.end)} 发出。`;
+    else if(a)message=left+'打包机在等它。';
+    else message='所有订单已发出。';
+    return {a,b,setup,missing,held,stopped,sent,last,message,mood:notice?(last.late?'oops':'yay'):held||missing?'oops':'smile'};
+  }
+  // 用倒推法计算每个界面状态离通关最少还需几次操作。每条边代表一次拖动或一次支援选择。
+  const routes=new WeakMap();
+  const key=(ids,helper)=>ids.join(',')+'|'+(helper||'');
+  function routeMap(l){
+    if(routes.has(l))return routes.get(l);
+    const states=plans(l),map=new Map(states.map(p=>[key(p.order,p.helper),p]));
+    const choices=[null,...l.jobs.filter(j=>Workshop.canHelp(l,j)).map(j=>j.id)];
+    const queue=states.filter(p=>p.passed);
+    for(const p of queue){p.distance=0;p.route=[];}
+    for(const p of queue){
+      function offer(q,action){
+        const d=p.distance+1;
+        if(q.distance!==undefined&&q.distance<d)return;
+        const worse=p.onTime<q.onTime;
+        const cost=[Number(worse)+p.dips,-p.onTime,p.late,p.finish,action.type==='assist'?1:0,action.to??0];
+        if(q.distance===d){
+          const i=cost.findIndex((v,i)=>v!==q.cost[i]);
+          if(i<0||cost[i]>=q.cost[i])return;
+        }else queue.push(q);
+        q.distance=d;q.dips=cost[0];q.cost=cost;
+        q.route=[{...action,onTime:p.onTime},...p.route];
+      }
+      if(!p.distance)p.dips=0;
+      for(let to=0;to<p.order.length;to++)for(let from=0;from<p.order.length;from++){
+        if(from===to)continue;
+        const ids=p.order.slice(),id=ids.splice(to,1)[0];ids.splice(from,0,id);
+        offer(map.get(key(ids,p.helper)),{type:'move',id,from,to});
+      }
+      for(const h of choices)if(h!==p.helper)offer(map.get(key(p.order,h)),{type:'assist',id:p.helper});
+    }
+    routes.set(l,map);return map;
+  }
+  function describeStep(step){
+    if(step.type==='assist')return step.id?`点${toys[step.id].name}的「支援」`:'取消支援';
+    return `把${toys[step.id].name}从第 ${step.from+1} 位移到第 ${step.to+1} 位`;
+  }
+  function hint(l,p){
+    if(p.passed)return null;
+    const state=routeMap(l).get(key(p.rows.map(r=>r.id),p.helper));
+    if(!state?.route.length)throw Error('关卡没有可执行的通关方案');
+    const {route,distance}=state;
+    const intro=distance===1&&route[0].type==='assist'?'顺序已对。':'';
+    const tail=distance===1?'这样就能全部准时。':`倒回后按提示调完 ${distance} 步再开工。`;
+    return {...route[0],steps:route,distance,text:intro+describeStep(route[0])+'。'+tail};
+  }
+  function follow(guidance,id,position){
+    if(!guidance)return null;
+    const step=guidance.steps[0];
+    if(step.id!==id||((position===null)!==(step.type==='assist')))return null;
+    if(step.type==='move'&&position!==step.to){
+      if(Math.abs(position-step.to)>=Math.abs(step.from-step.to))return null;
+      return {...guidance,steps:[{...step,from:position},...guidance.steps.slice(1)]};
+    }
+    return guidance.steps.length>1?{...guidance,steps:guidance.steps.slice(1)}:null;
+  }
+  function waitBreakdown(l,p,r){
+    const from=r.built,to=r.packStart;
+    const overlap=(a,b)=>Math.max(0,Math.min(b,to)-Math.max(a,from));
+    const repair=l.stop?overlap(...l.stop):0;
+    const queued=p.rows.reduce((sum,j)=>sum+overlap(j.packStart,j.end),0);
+    return {queued,repair,gap:to-from-queued-repair};
+  }
+  function explain(l,p){
+    if(p.passed){
+      if(l.help){const r=p.rows.find(r=>r.id===p.helper);
+        if(r)return `${r.name}打包从 ${r.pack} 分钟减到 ${r.length} 分钟。`+(l.stop?`它 ${clock(r.built)} 才组装完，刚好赶上 ${clock(r.end)} 的末班车。`:'前两箱共省了 10 分钟，小企鹅正好 15:35 发出。');
+      }
+      return l.lesson;
+    }
+    const first=p.rows.find(r=>r.late), step=hint(l,p);
+    if(step.type==='assist'&&step.distance===1)return `顺序已经对了。${first.name}晚了 ${first.late} 分钟。保持顺序，只需${p.helper?'转移':'使用'}打包支援。`;
+    const s=stops(l,p);
+    if(s){
+      const urgent=p.rows.filter(r=>r.due<s.end+r.length);
+      const missed=urgent.filter(r=>!s.before.some(j=>j.id===r.id));
+      if(missed.length){
+        const r=s.held;
+        const focus=missed.reduce((a,b)=>a.due<=b.due?a:b);
+        const need=`${focus.name}交期 ${clock(focus.due)}，最迟要在 ${clock(Math.min(s.start,focus.due))} 发出。`;
+        if(!r)return need;
+        if(r.earliest>=s.start)return `${r.name} ${clock(r.earliest)} 轮到打包时正逢检修。`+need;
+        return `${clock(r.earliest)} 轮到${r.name}，停机前只剩 ${s.start-r.earliest} 分钟，打包要 ${r.length} 分钟。`+need;
+      }
+      if(!l.help)return `前两箱都赶上了。${first.name}要在 ${clock(first.due)} 或更早发出，检修后先打包哪一箱？`;
+    }
+    if(l.urgent&&p.rows[0].id===l.urgent)return `首单组装花了 ${p.rows[0].build} 分钟，打包机一直在等。试试让组装快的订单先上。`;
+    if(p.materialWait)return `组装机等料 ${p.materialWait} 分钟。先做材料齐全的订单，等配件到厂再组装小鲸鱼。`;
+    if(l.change&&p.changes>Math.max(...winners(l).map(q=>q.changes)))return `换模 ${p.changes} 次共用 ${p.changes*l.change} 分钟。减少换模次数，同时留意每单交期。`;
+    if(first.built>=first.due)return `${first.name}到 ${clock(first.built)} 才组装好，已到交期，还要打包 ${first.length} 分钟。`;
+    if(first.packStart>first.built)return `${first.name}在 ${clock(first.built)} 组装完，等了 ${first.packStart-first.built} 分钟才开始打包。看看前一箱何时发出。`;
+    return `${first.name}最迟要在 ${clock(first.due-first.length)} 开始打包，这次 ${clock(first.packStart)} 才开始。`;
+  }
+  function compare(l,p,q){
+    const idle=r=>r.finish-r.rows.reduce((sum,j)=>sum+j.length,0)-(l.stop?Math.max(0,Math.min(r.finish,l.stop[1])-l.stop[0]):0);
+    const rows=p.rows.map(r=>{const was=q.rows.find(j=>j.id===r.id);return {r,was,delta:was.end-r.end}});
+    const gain=rows.filter(o=>o.was.late&&!o.r.late).map(o=>o.r.name);
+    const loss=rows.filter(o=>!o.was.late&&o.r.late).map(o=>o.r.name);
+    const diff=idle(q)-idle(p);
+    const summary=(gain.length?gain.join('、')+'从迟到变成准时。':'')+(loss.length?loss.join('、')+'这次错过了交期。':'')||'每单是否准时都与上轮相同。';
+    return {rows,diff,summary};
+  }
+  return {stops,preview,stage,hint,follow,describeStep,waitBreakdown,explain,compare};
+})();
+if(typeof module!=='undefined'&&module.exports)module.exports=Coach;
+
+const Replay = (()=>{
+  const benchCache=new WeakMap();
+  const orderOf=plan=>plan.rows.map(row=>row.id);
+  const same=(left,right)=>left.helper===right.helper&&left.rows.every((row,index)=>row.id===right.rows[index].id);
+  function rivals(level,plan,previous){
+    if(!benchCache.has(level))benchCache.set(level,new Map());
+    const cache=benchCache.get(level);
+    if(!cache.has(plan.helper)){
+      const sorted=field=>level.jobs.slice().sort((left,right)=>left[field]-right[field]).map(job=>job.id);
+      const compare=order=>Workshop.run(level,order,plan.helper);
+      const earliest=Workshop.permutations(level.jobs.map(job=>job.id)).map(compare)
+        .sort((left,right)=>left.finish-right.finish||right.onTime-left.onTime||left.late-right.late)[0];
+      cache.set(plan.helper,[
+        {name:'交期优先',rule:'交期越早越靠前，同一交期按原顺序。',plan:compare(sorted('due'))},
+        {name:'最早收工',rule:'先选收工最早的排法，若并列，优先保住更多订单。',plan:earliest},
+        {name:'短单优先',rule:'按组装时间从短到长排列。',plan:compare(sorted('build'))}
+      ]);
+    }
+    const [urgent,fast,short]=cache.get(plan.helper);
+    const choices=[urgent,fast];
+    if(choices.every(option=>same(plan,option.plan)))choices.push(short);
+    if(plan.helper)choices.push({name:'取消支援',rule:'保持本轮顺序，让打包机独自完成所有订单。',plan:Workshop.run(level,orderOf(plan))});
+    if(previous&&!same(plan,previous))choices.push({name:'上轮排法',rule:'回看上轮实际采用的顺序和支援。',plan:previous});
+    return choices.map(choice=>({...choice,identical:same(plan,choice.plan)}));
+  }
+  function match(level,player,opponent){
+    const finish=Math.max(player.finish,opponent.finish);
+    const moments=new Set([0,finish,...(level.stop||[])]);
+    for(const plan of [player,opponent]){
+      for(const row of plan.rows){
+        for(const time of [row.arrive,row.start,row.built,row.packStart,row.end,row.due])if(time<=finish)moments.add(time);
+      }
+    }
+    const changes=player.rows.map(row=>({row,other:opponent.rows.find(job=>job.id===row.id)}));
+    const turning=changes.filter(({row,other})=>!!row.late!==!!other.late).sort((left,right)=>left.row.due-right.row.due)[0];
+    const shifted=changes.filter(({row,other})=>row.end!==other.end)
+      .sort((left,right)=>Math.abs(right.row.end-right.other.end)-Math.abs(left.row.end-left.other.end))[0];
+    const focus=turning||shifted;
+    const pivot=turning?turning.row.due:shifted?Math.min(shifted.row.end,shifted.other.end):finish;
+    let insight='两条线每箱的发货时间都相同。';
+    if(same(player,opponent))insight='你的顺序和支援与这套排法一致。切换另一种排法试试。';
+    else if(focus){
+      const {row,other}=focus;
+      const when=job=>Workshop.clock(job.end)+(job.late?' 发，晚 '+job.late+' 分钟':job.end===job.due?' 压线发出':' 提前发出');
+      insight=`${row.name}要赶 ${Workshop.clock(row.due)} 的车。你 ${when(row)}，对方 ${when(other)}。`;
+    }
+    const gap=player.onTime-opponent.onTime;
+    const delta=opponent.finish-player.finish;
+    const result=(gap?'你'+(gap>0?'多':'少')+' '+Math.abs(gap)+' 单准时':'准时单数相同')+'，'+(delta?(gap?'':'你')+(delta>0?'早':'晚')+' '+Math.abs(delta)+' 分钟收工':'同时收工')+'。';
+    return {player,opponent,finish,pivot,focus:focus?.row.id,insight,result,moments:[...moments].sort((left,right)=>left-right)};
+  }
+  function snapshot(level,plan,time){
+    const state=Coach.stage(level,plan,Math.min(time,plan.finish));
+    const build=state.a?.name||(state.missing?'等料':state.setup?'换模':'已完成');
+    const pack=state.b?.name||(time>=plan.finish?'已发完':state.stopped?'检修':state.held?'等检修结束':'等来件');
+    const late=plan.rows.filter(row=>row.late&&time>=row.due).length;
+    return {build,pack,late,sent:state.sent.length};
+  }
+  return {rivals,match,snapshot};
+})();
+if(typeof module!=='undefined'&&module.exports)module.exports=Replay;
+
+const Showcase=(()=>{
+  const shops=[
+    {id:'fox',name:'风车小铺',reply:'风车小铺来信「狐狸压线赶上了！小黄鸭还早走了 15 分钟。」',
+     question:'小狐狸想改签更早一班车。三箱都准时的前提下，它最早能赶上哪一班？',
+     field:'狐狸发车',times:[30,35,40],best:'min',clock:true,
+     change:(level,value)=>{level.jobs.find(job=>job.id==='fox').due=value;},
+     reason:'狐狸排第一，最快 15:30 能走，但黄鸭就迟到了。让黄鸭先打包，狐狸最早能在 15:40 走，三箱全保住。'},
+    {id:'whale',name:'海风书店',reply:'海风书店来信「鲸鱼尾巴装上啦！今晚的海底故事会，可以开场了。」',
+     question:'尾巴配件的车堵在路上。配件最晚几点到厂，四箱还能全部准时发出？',
+     field:'配件到厂',times:[20,25,30],best:'max',clock:true,
+     change:(level,value)=>{level.jobs.find(job=>job.id==='whale').ready=value;},
+     reason:'前两单组装刚好用完 25 分钟。配件晚到 5 分钟，最后的小狐狸就会错过 16:10 的车。'},
+    {id:'duck',name:'池塘商店',reply:'池塘商店来信「同模具的黄鸭和鲸鱼都赶上了。我们把它们摆在同一扇窗里。」',
+     question:'换模师傅想多留点时间校准。每次换模最多能用几分钟，还能让四箱都准时？',
+     field:'换模用时',times:[5,10,15],best:'max',
+     change:(level,value)=>{level.change=value;},
+     reason:'圆模两单先连着做，方模两单再连着做。只换一次模也只有 10 分钟余量，再多 5 分钟，小企鹅就晚了。'},
+    {id:'penguin',name:'雪花屋',reply:'雪花屋来信「小企鹅先出发，小黄鸭正好踩着检修铃声走。」',
+     question:'打包机仍在 15:35 停机检修。最晚几点复工，四箱还能全部准时发出？',
+     field:'打包机复工',times:[55,60,65],best:'max',clock:true,
+     change:(level,value)=>{level.stop[1]=value;},
+     reason:'检修前送走两箱，狐狸和白兔还要连续打包 35 分钟。从 16:35 往前算，16:00 复工恰好够用。'},
+    {id:'bunny',name:'月亮邮局',reply:'月亮邮局来信「你替前面的订单省了时间，排在后面的信使也赶上车了。」',
+     question:'帮手只能帮一箱，打包至少要 5 分钟。他至少得能省几分钟，五箱才有机会都准时？',
+     field:'支援上限',times:[5,10,15],best:'min',
+     change:(level,value)=>{level.help=value;},
+     reason:'白兔要赶 15:30 的车，企鹅要赶 15:35 的车。第一箱最早 15:10 组装好，两箱共有 25 分钟可打包，比原本所需的 35 分钟少 10 分钟。'},
+    {id:'pig',name:'星光剧场',reply:'星光剧场来信「16:35，最后一箱上了车。小粉猪今晚能登台啦！」',
+     question:'打包机要提前停机，仍在 16:00 恢复。最早几点允许停机，五箱还能都准时？',
+     field:'打包机停机',times:[35,40,45],best:'min',clock:true,
+     change:(level,value)=>{level.stop[0]=value;},
+     reason:'狐狸和企鹅要在检修前发出。帮手留给末班车上的小粉猪，前两箱恰好在 15:40 发完，这一刻就能停机。'}
+  ];
+  const scenarios=new Map(),trials=new Map();
+  function explore(index,value){
+    const shop=shops[index],source=Shifts[index];
+    if(!shop||!Number.isInteger(value)||value<shop.times[0]||value>shop.times.at(-1))throw new RangeError('超出本关实验范围');
+    const key=index+'-'+value;
+    if(!trials.has(key)){
+      const level={...source,jobs:source.jobs.map(job=>({...job})),stop:source.stop?.slice()};
+      shop.change(level,value);
+      const plans=Workshop.plans(level);
+      trials.set(key,{value,label:shop.clock?Workshop.clock(value):value+' 分钟',best:plans[0],count:plans.filter(plan=>plan.passed).length,total:plans.length});
+    }
+    return trials.get(key);
+  }
+  function investigate(index){
+    if(scenarios.has(index))return scenarios.get(index);
+    const shop=shops[index];
+    const options=shop.times.map(value=>explore(index,value));
+    const feasible=options.filter(choice=>choice.count);
+    const answer=shop.best==='min'?feasible[0]:feasible.at(-1);
+    const result={shop,options,answer};
+    scenarios.set(index,result);
+    return result;
+  }
+  function summary(best,seals){
+    const windows=shops.map((shop,index)=>{
+      const score=best[index]||0;
+      const stamped=score>0&&seals[index]===true;
+      return {...shop,index,score,stamped,tip:score?Shifts[index].concept:'等待第一批玩具'};
+    });
+    return {windows,complete:windows.every(item=>item.score),lit:windows.filter(item=>item.score).length,
+      boxes:windows.reduce((sum,item)=>sum+(item.score?Shifts[item.index].jobs.length:0),0),
+      score:windows.reduce((sum,item)=>sum+item.score,0),stamps:windows.filter(item=>item.stamped).length};
+  }
+  return {shops,explore,investigate,summary};
+})();
+if(typeof module!=='undefined'&&module.exports)module.exports=Showcase;
+
+/* 原创矢量玩具、工厂和操作图标。图形直接参与游戏状态显示。 */
+const Art = (()=>{
+  const ink='#163f46', milk='#fff9e7';
+  const attrs=`stroke="${ink}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"`;
+  const svg=(box,body,cls='')=>`<svg class="${cls}" viewBox="${box}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+  const glyphs={
+    up:'<path d="m6 15 6-6 6 6"/>', down:'<path d="m6 9 6 6 6-6"/>',
+    left:'<path d="m14 6-6 6 6 6"/>',next:'<path d="M4 12h16m-6-6 6 6-6 6"/>',
+    play:'<path fill="currentColor" d="M6 4v16l14-8z"/>', pause:'<path stroke-width="4" d="M8 5v14M16 5v14"/>',
+    skip:'<path fill="currentColor" d="M4 5v14l11-7z"/><path d="M19 5v14"/>',
+    check:'<path d="m4 12 5 5L20 6"/>', close:'<path d="m5 5 14 14M5 19 19 5"/>',
+    reset:'<path d="M3 5v6h6M4 10a8.6 8.6 0 1 1 1.7 8"/>',
+    back:'<path d="M3 5v6h6M4 10a8.6 8.6 0 1 1 1.7 8M12 8v5l3 2"/>',
+    help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3.1 3.1 0 1 1 5 2.4Q12 13 12 14m0 3h.01"/>',
+    sound:'<path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q7 7 0 14"/>',
+    mute:'<path d="M3 9h4l5-5v16l-5-5H3zM16 10l5 5m0-5-5 5"/>',
+    grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+    clock:'<circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/>',
+    bolt:'<path fill="currentColor" d="m14 2-11 12h7l-1 8 12-13h-8z"/>',
+    box:'<path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M8 5l9 5v4"/>',
+    tool:'<path d="M20 4l-4 4-3-1-1-3 2-2a6 6 0 0 0-7 8l-5 6a3 3 0 0 0 4 4l6-6a6.5 6.5 0 0 0 8-10Z"/>',
+    star:'<path fill="currentColor" d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>',
+    hint:'<path d="M9 17c0-3-4-3-4-8a7 7 0 1 1 14 0c0 5-4 5-4 8zM10 21h4M9 9l3 3 3-3M12 12v5"/>',
+    drag:'<path stroke-width="3.5" d="M9 5h.01M9 12h.01M9 19h.01M15 5h.01M15 12h.01M15 19h.01"/>',
+    list:'<rect x="4" y="4" width="16" height="18" rx="2.5"/><rect fill="var(--tab,#fff8df)" x="8" y="2" width="8" height="5" rx="1.5"/><path d="M8 12h8M8 17h5"/>',
+    save:'<path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/>',
+    flag:'<path d="M4 22V3c6-4 10 4 16 0v11c-6 4-10-4-16 0"/>',
+    medal:'<circle cx="12" cy="9" r="7"/><path d="M7 14 5 22l7-3 7 3-2-8M10 9l1 1 3-3"/>',
+    timeline:'<path d="M3 3v18h19M7 8h7m-3 5h9M7 17h4"/>'
+  };
+  const icon=(key,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">${glyphs[key]}</svg>`;
+  function cat(mood='smile') {
+    return `<g ${attrs}>
+      <path fill="#f79835" d="M19 40Q4 5 14 9Q24 11 34 24M79 38Q95 4 85 10Q71 17 65 26"/>
+      <path fill="#ffba51" d="M15 43Q12 21 48 20Q84 20 84 44Q98 83 52 86Q3 86 15 43Z"/>
+      <path fill="#fff5d9" stroke="none" d="M20 69Q21 54 39 56Q49 53 58 56Q80 54 80 69Q75 84 50 84Q26 84 20 69"/>
+      <path d="m15 52 7 3m-8 4 7 2m63-9-7 3m8 4-7 2" stroke="#b65b28"/>
+      <g fill="#fa8863" stroke="none"><ellipse cx="25" cy="65" rx="5" ry="3"/><ellipse cx="75" cy="65" rx="5" ry="3"/></g>
+      <g fill="${ink}" stroke="none"><path d="M45 60Q50 58 55 60L50 65Z"/>${mood==='yay'?'<path d="M28 56q5-10 11 0M61 56q6-10 11 0" fill="none" stroke="#163f46"/>':'<ellipse cx="33" cy="53" rx="3.5" ry="5.8"/><ellipse cx="67" cy="53" rx="3.5" ry="5.8"/>'}</g>
+      ${mood==='oops'?'<ellipse cx="50" cy="71" rx="4" ry="3" fill="#c9563f"/>':'<path d="M41 66q4 6 9-2q5 8 9 2" fill="none" stroke-width="2.6"/>'}
+      <path fill="#ffca38" d="M16 34C17 0 81-5 83 34Z"/><path d="M25 25q3-9 12-11" fill="none" stroke="#fff2a1" stroke-width="4"/>
+      <path d="M43 20V8q7-4 14 0v12" fill="#ffda55"/><path fill="#ffce3d" d="M15 29Q50 23 85 29Q95 31 91 39Q50 34 9 39Q5 31 15 29Z"/>
+      <path d="M9 68 2 66m8 8-6 2m87-8 7-2m-8 8 6 2" fill="none" stroke-width="2.8"/>
+      </g>`;
+  }
+  const toys = {
+    fox:`<path d="M42 87C9 95 1 65 13 47C17 62 34 55 43 71Z" fill="#fa7837"/>
+      <path d="M13 47Q5 59 11 74Q14 68 22 68L20 62 27 59Q16 58 13 47Z" fill="#fff6dc" stroke-width="2.5"/>
+      <path d="M36 56Q28 69 32 82Q33 90 57 90Q79 90 80 82Q81 69 71 55Z" fill="#fa793d"/>
+      <path d="M44 61Q41 87 55 88Q70 87 67 61" fill="#fff6e1" stroke="none"/>
+      <path d="M32 79Q18 90 36 91Q46 91 45 84M74 79Q90 90 74 91Q64 91 64 84" fill="#b84e33"/>
+      <path d="M22 34Q16 18 22 7Q33 8 44 21Q54 18 65 21Q76 8 86 7Q92 19 87 36Q93 42 93 49Q81 65 54 66Q27 64 16 49Q16 41 22 34Z" fill="#fb803c"/>
+      <path d="M27 17Q24 24 27 30L36 24ZM81 17L72 24 81 30Q84 23 81 17Z" fill="#b74b36" stroke="none"/>
+      <path d="M19 47Q32 40 46 53Q54 58 63 53Q76 40 90 47Q84 60 55 64Q29 61 19 47Z" fill="#fff9e5" stroke="none"/>
+      <g fill="${ink}" stroke="none"><ellipse cx="37" cy="42" rx="3.6" ry="4.6"/><ellipse cx="72" cy="42" rx="3.6" ry="4.6"/><path d="M48 49Q54 46 61 49Q56 59 53 55Z"/></g>
+      <path d="M49 56q5 6 11 0" stroke-width="2.5" fill="none"/>
+      <path d="M29 50h5m41 0h5" stroke="#ff9e81" stroke-width="4.3"/>`,
+    duck:`<path d="M27 51Q7 45 9 52Q9 85 42 86Q81 89 82 66Q81 57 74 51C102 12 36 0 34 36Q33 45 39 51Z" fill="#ffcd31"/>
+      <path d="M23 66Q57 90 78 63C85 84 36 94 23 66" fill="#f29b24" stroke="none"/>
+      <path d="M77 37Q94 33 95 42Q92 52 74 48Q68 42 77 37Z" fill="#ff793c"/>
+      <path d="M26 55Q33 74 53 67Q59 58 46 54Q36 58 26 55Z" fill="#ffde5c"/>
+      <circle cx="65" cy="33" r="3" fill="${ink}"/><path d="M60 43h5" stroke="#ef8340" stroke-width="6"/>
+      <path stroke="#fff8b9" stroke-width="5" d="M44 30q2-5 8-6"/>`,
+    penguin:`<g fill="#ffa733"><ellipse cx="33" cy="85" rx="16" ry="7" transform="rotate(-8 33 85)"/><ellipse cx="68" cy="85" rx="16" ry="7" transform="rotate(8 68 85)"/></g>
+      <path d="M21 51Q9 55 5 70Q7 79 23 67M77 52Q93 57 95 70Q93 78 78 68" fill="#448cc8"/>
+      <path d="M19 45Q19 20 43 15Q38 10 40 6Q49 6 56 13Q66 8 73 11L67 18Q85 26 82 53Q88 85 51 86Q12 85 19 45Z" fill="#448fcd"/>
+      <path d="M29 46C24 34 39 21 50 34C60 21 77 31 72 46Q80 57 76 70Q72 82 51 83Q30 82 25 71Q20 58 29 46Z" fill="#fffbec" stroke="none"/>
+      <path d="M36 40V44M65 40V44" stroke-width="6.3"/>
+      <path d="M43 48Q50 42 58 48Q52 58 43 48Z" fill="#ffad24" stroke-width="2.8"/>
+      <path d="M30 51h5m31 0h5" stroke="#f7a49f" stroke-width="4.3"/>
+      <path d="M25 58Q50 64 78 58L78 65Q53 72 25 65Z" fill="#6ed9f3" stroke-width="2.5"/>
+      <path d="M64 65l3 11 11-4-6-10Z" fill="#71d0ef" stroke-width="2.4"/>`,
+    whale:`<path d="M33 55Q47 31 69 38C96 43 102 78 71 84Q35 91 20 60C6 57 4 42 4 42Q16 39 22 48Q23 35 35 33Q39 46 33 55Z" fill="#4dc3bf"/>
+      <path d="M37 69Q70 81 91 64Q89 83 62 84Q45 81 37 69" fill="#fffde4" stroke="none"/>
+      <circle cx="73" cy="55" r="3" fill="${ink}"/>
+      <path d="M50 62q-13 4-4 14q9 3 13-8" fill="#50d3bd"/>
+      <path d="M60 29Q57 8 45 16M63 26Q70 8 76 17" fill="none" stroke="#3297b0" stroke-width="6"/><path stroke="#f28e77" d="M63 62h5" stroke-width="5"/>`,
+    bunny:`<ellipse cx="50" cy="75" rx="18" ry="15" fill="#aa8bdc"/>
+      <path fill="#fff8f1" d="M29 37Q11 12 22 6Q34 1 43 31h14Q67 0 79 6Q89 14 71 37Q94 69 51 70Q6 69 29 37Z"/>
+      <path d="M26 15l8 13m39-13-7 13" stroke="#ff9ba3" stroke-width="6"/>
+      <path d="M35 47v5m30-5v5" stroke-width="5"/><path d="M46 54q4 7 8 0" fill="none"/>
+      <path d="M27 56h5m37 0h5" stroke="#ff9b9f" stroke-width="4"/>
+      <ellipse cx="32" cy="84" rx="10" ry="6" fill="#fff7ea"/><ellipse cx="68" cy="84" rx="10" ry="6" fill="#fff7ea"/>`,
+    pig:`<path d="M75 67Q94 72 94 59C94 49 83 53 87 60Q91 65 97 59" fill="none" stroke-width="3.5"/>
+      <g fill="#de7795"><rect x="23" y="70" width="16" height="20" rx="6"/><rect x="61" y="70" width="16" height="20" rx="6"/></g>
+      <path d="M13 46Q15 18 49 18Q84 18 87 51Q92 83 50 83Q9 83 13 46Z" fill="#ffa7b6"/>
+      <path d="M18 42Q5 35 9 18Q11 9 31 20L36 26M82 42Q95 33 91 18Q89 9 69 20L64 26" fill="#ffa7b6"/>
+      <path d="M16 34L15 21Q21 21 27 27ZM84 34L85 21Q79 21 73 27Z" fill="#dc658a" stroke="none"/>
+      <path d="M15 56Q49 92 86 56Q88 81 50 81Q16 81 15 56Z" fill="#f68ba0" stroke="none"/>
+      <path d="M32 40v4m36-4v4" stroke-width="6.5"/>
+      <path d="M20 52h6m48 0h6" stroke="#eb6582" stroke-width="5"/>
+      <rect x="32" y="48" width="36" height="23" rx="11.5" fill="#ffced1"/>
+      <path d="M43 57v5m14-5v5" stroke-width="4.7"/>
+      <path d="M41 27Q47 24 52 25" fill="none" stroke="#ffe3e0" stroke-width="4"/>`
+  };
+  const toy=(id)=>`<g ${attrs}>${toys[id]}</g>`;
+  const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+  const stripe=(x,y,w,h,c='#ffcb43')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/><path d="${repeat(Math.floor(w/18),i=>`M${x+i*18} ${y+h}l8 -${h}h8l-8 ${h}Z`)}" fill="${ink}"/>`;
+  const parcel=(color)=>`<g ${attrs}><path d="M12 28l9-14h58l9 14v56H12Z" fill="${color}"/><path d="M12 28h76M42 28l2-14h12l2 14v18l-8-4-8 4Z" fill="#fff2bd"/><path d="M20 78h60" stroke="#132e39" opacity=".15" stroke-width="6"/><rect x="59" y="56" width="20" height="15" rx="3" fill="#fffcdf" stroke-width="2.5"/></g>`;
+  function scene(){
+    const text=(x,y,t,size=16,col=ink,weight=900)=>`<text x="${x}" y="${y}" text-anchor="middle" fill="${col}" stroke="none" font-size="${size}" font-weight="${weight}">${t}</text>`;
+    const rivet=(x,y)=>`<circle cx="${x}" cy="${y}" r="3.2" fill="#fffee4" stroke="${ink}" stroke-width="1.8"/>`;
+    const gate=(i,x,base,shade,top)=>`<g transform="translate(${x} 0)" class="station" id="station${i}">
+      <g stroke="${ink}" stroke-width="3.7" stroke-linejoin="round">
+        <rect x="-103" y="81" width="204" height="146" rx="13" fill="${shade}"/>
+        <rect x="-107" y="78" width="197" height="148" rx="11" fill="${base}"/>
+        <rect x="-77" y="98" width="151" height="118" rx="6" fill="#416668"/>
+        <path d="M-72 119H67v96H-72Z" fill="#5d8581" stroke="none"/>
+        <path d="M-73 155H70m-143 22H70m-143 20H70" fill="none" stroke="#537976" stroke-width="2.5"/>
+        <path d="M-67 123v90m128-90v90" stroke="#c4dfc9" stroke-width="5"/>
+        <g class="piston">
+          <path d="M-24 91h48v46h-48Z" fill="#bad0bd"/><path d="M-14 105v29M10 105v29" stroke="#f1ffde" stroke-width="5"/>
+          ${i===0?`<rect x="-48" y="126" width="96" height="16" rx="4" fill="#9ab4b1"/><path d="M-36 144h72v7h-72z" fill="#244b54"/>${stripe(-45,129,90,9)}`:
+             `<path d="M-44 142v-14h88v14" fill="#306366"/><path d="M-44 137v23l8 6m80-29v23l-8 6" stroke="#ffdc80" stroke-width="6" fill="none" stroke-linecap="round"/><rect x="-22" y="131" width="44" height="18" rx="4" fill="#e89354"/><path d="M-6 132H6v15H-6Z" fill="#ffeeb6" stroke-width="2"/>`}
+        </g>
+        <g transform="translate(-82 0)"><rect x="-8" y="28" width="20" height="28" rx="9" class="signal" fill="#ff7053"/><path d="M-3 36v5" stroke="white" stroke-linecap="round" stroke-width="3"/><rect x="-12" y="47" width="28" height="9" rx="2" fill="#415b5a"/></g>
+        <rect x="-114" y="56" width="224" height="54" rx="12" fill="${shade}"/>
+        <rect x="-115" y="53" width="211" height="53" rx="11" fill="${base}"/>
+        <path d="M-103 58H84" stroke="${top}" stroke-width="4" stroke-linecap="round"/>
+        <rect x="-76" y="65" width="139" height="30" rx="7" fill="#fff8d8" stroke-width="2.6"/>
+        <path d="M-40 65v30" stroke-width="2"/>
+        ${text(-58,86,'0'+(i+1),17)}${text(11,87,i?'打 包':'组 装',21)}
+        ${rivet(-98,80)}${rivet(79,80)}
+        <rect x="-100" y="122" width="16" height="44" rx="5" fill="#fdf4d4" stroke-width="2.5"/>
+        ${repeat(3,j=>`<circle cx="-92" cy="${132+j*12}" r="3.3" stroke-width="1.4" fill="${['#f57452','#ffcc50','#45baa0'][j]}"/>`)}
+        ${repeat(4,j=>`<path d="M-98 ${180+j*6}h13" stroke-linecap="round" stroke-width="2.4"/>`)}
+      </g>
+      <g id="work${i}"></g>
+      <g class="sparks" stroke="#ffda66" fill="none" stroke-width="4" stroke-linecap="round"><path d="M-40 165l-7-8M-48 176l-10-1M35 165l8-8M46 175l8-1"/></g>
+    </g>`;
+    return svg('0 0 760 306',`<defs>
+      <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#85c8c2"/><stop offset="1" stop-color="#bde6ca"/></linearGradient>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9adedf"/><stop offset="1" stop-color="#f9f5ce"/></linearGradient>
+      <pattern id="grate" width="36" height="21" patternUnits="userSpaceOnUse"><path d="M0 0H36V21H0Z" fill="none" stroke="#3c7d7b" stroke-opacity=".15" stroke-width="2"/></pattern>
+      <pattern id="belt" width="30" height="24" patternUnits="userSpaceOnUse"><circle cx="14" cy="12" r="9.2" fill="#a1bcb1" stroke="${ink}" stroke-width="2.8"/><circle cx="14" cy="12" r="3" fill="${ink}"/></pattern></defs>
+      <rect width="760" height="306" fill="url(#wall)"/><path d="M0 0H760V180H0Z" fill="url(#grate)"/>
+      <g stroke="#3d7776" stroke-width="3.2" stroke-linejoin="round">
+        <rect x="49" y="-15" width="647" height="168" rx="11" fill="#f4ebc5"/>
+        <rect x="57" y="-15" width="631" height="158" rx="7" fill="url(#sky)"/>
+        <path d="M58 79q0-18 17-16q6-28 32-21q7-5 15 0Q124 0 165 14q12 4 14 21q24-5 26 10h39v41M498 104q10-24 31-20q8-25 31-21q15-33 43-18q13 6 13 17q24-8 31 8q23-1 24 23" fill="#fff9da" stroke="none"/>
+        <path d="M59 142v-28h23V94h35v18h66V79h47v30l38-12v15l42-16v-33h15v46h16V78h15v35l38-15v12l35-15v17h35v-25h18v27h53l37-17v14l37-15v-23h13v33h42v36" fill="#85c4b6" stroke="none"/>
+        ${repeat(27,i=>`<path d="M${71+i*22} 122h9v10h-9Z" fill="#c5e7c7" stroke="none"/>`)}
+        <path d="M90 0H140L58 111V43ZM178 0h15L86 142H71ZM405 0h50L348 142H298ZM472 0h15L380 142h-15ZM653 0h22L569 142h-22Z" stroke="none" fill="#fff" opacity=".28"/>
+        ${repeat(6,i=>`<rect x="${144+i*90}" y="-10" width="6" height="153" fill="#f4ebc5" stroke-width="2"/>`)}
+        <rect x="56" y="53" width="633" height="6" fill="#f6ecc8" stroke-width="2.1"/>
+        <rect x="0" y="144" width="760" height="10" fill="#729e90"/>
+        <path d="M0 183H760V291H0Z" fill="#72aaa0"/>
+        <path d="M-10 92h20q19 0 19 20v63q0 18 19 18h57M729-8v95q0 17-17 17h-58q-18 0-18 15v66" stroke-width="16" fill="none"/>
+        <path d="M-10 92h20q19 0 19 20v63q0 18 19 18h57M729-8v95q0 17-17 17h-58q-18 0-18 15v66" stroke-width="10" stroke="#f7d989" fill="none"/>
+        <path d="M18 133h22v10H18ZM718 52h22v10h-22ZM676 93h9v22h-9Z" fill="#d4ecdd"/>
+      </g>
+      <g stroke="${ink}" stroke-width="3.2"><path d="M350-8v25M404-8v25"/><rect x="319" y="13" width="116" height="22" rx="8" fill="#346465"/><rect x="327" y="22" width="100" height="15" rx="7" fill="#ffed9e"/><path d="M330 29h93" stroke="#fffad9" stroke-width="5"/>
+        <path d="M300 37h154l28 133H261Z" fill="#fffdd7" opacity=".15" stroke="none"/>
+        <g transform="translate(318 108) scale(.87)"><circle r="29" fill="#244e50" opacity=".2" cy="3"/><circle r="27" fill="#fffbe0"/><circle r="22" fill="none" stroke="#c0cdb4" stroke-width="1.5"/>
+        ${repeat(12,i=>`<path transform="rotate(${i*30})" d="M0-22v4" stroke-width="2.3"/>`)}
+        <path id="hour" d="M0 0v-12" transform="rotate(90)" stroke-linecap="round" stroke-width="4.2"/><path id="minute" d="M0 0v-17" stroke="#eb5638" stroke-linecap="round"/><circle r="2.6" fill="${ink}"/></g>
+        <g fill="none" stroke="#3f817b" stroke-width="5.5" stroke-linecap="round"><path d="m313 165 10 9-10 9m17-18 10 9-10 9M586 165l10 9-10 9m17-18 10 9-10 9"/></g>
+        <path fill="#b5cbb5" d="M0 270h760v36H0Z"/><path stroke="#8bb2a6" d="m102 270-32 36m162-36-17 36m161-36v36m149-36 16 36m105-36 28 36M0 288h760" stroke-width="2"/>
+      </g>
+      ${gate(0,184,'#ffb432','#de7939','#ffe07b')}${gate(1,463,'#52c8a9','#249487','#9aeecb')}
+      <g stroke="${ink}" stroke-width="3.5" fill="#558387">
+        ${repeat(3,i=>`<path d="M${i*256+43} 233h18v45h-18Z"/><path fill="#315257" d="M${i*256+37} 273h30v9h-30Z"/>`)}
+        <rect x="-16" y="216" width="656" height="36" rx="14" fill="#35585a"/>
+        <path d="M-2 216H625" stroke="#d6ecda" stroke-width="5"/>
+        <rect class="rollers" x="-10" y="222" width="640" height="24" fill="url(#belt)" stroke="none"/>
+        <path d="M-8 251h638" stroke-width="4.4"/>
+      </g>
+      <g id="between"></g><g id="outgoing"></g>
+      <g transform="translate(611 0)" id="truck">
+        <ellipse cx="73" cy="280" rx="77" ry="8" fill="#3a696d" opacity=".32"/>
+        <g stroke="${ink}" stroke-width="3.5" stroke-linejoin="round">
+          <rect x="0" y="150" width="92" height="109" rx="8" fill="#fff5d3"/>
+          <path d="M1 158q0-8 8-8h74q9 0 9 8v9H1Z" fill="#ff8157"/>
+          <g stroke-width="4" stroke-linecap="round" fill="none"><path d="m16 186h18m-24 9h18m-11 9h14" stroke="#ed7646"/><path d="M40 184h31v24H40z" fill="#ffc758"/><path d="M55 185v9"/></g>
+          <path d="M0 229h89v15H0Z" fill="#ff875e" stroke-width="0"/>
+          <path d="M83 250v-63q0-8 8-8h21q8 0 11 9l12 32 8 7v31H83Z" fill="#f5754e"/>
+          <path d="M92 189h21l10 28H92Z" fill="#9adddd"/><path d="M99 191h10l-15 21v-10Z" fill="#fcffec" stroke="none"/>
+          <path d="M94 229h10" stroke-linecap="round"/><path d="M135 228h8v12h-8Z" fill="#fff2a3"/>
+          <rect x="-5" y="248" width="151" height="12" rx="5" fill="#4f7577"/>
+          ${[21,112].map(x=>`<circle cx="${x}" cy="262" r="17" fill="#284c52"/><circle cx="${x}" cy="262" r="8.3" fill="#d6e5d1"/>`).join('')}
+        </g>
+      </g>
+      <g stroke="${ink}" stroke-width="3" fill="#fffcdf">
+        <rect x="67" y="245" width="211" height="47" rx="10"/><rect x="346" y="245" width="211" height="47" rx="10"/>
+        ${rivet(80,268)}${rivet(265,268)}${rivet(359,268)}${rivet(544,268)}
+        <g font-size="19" font-weight="800" text-anchor="middle" fill="${ink}" stroke="none"><text id="status0" x="172" y="275">等待开工</text><text id="status1" x="452" y="275">等待开工</text></g>
+      </g>
+      <g ${attrs} transform="translate(-14 155) scale(.62)">${parcel('#e7b570')}</g>`,'factory');
+  }
+  return {svg,icon,cat,toy,scene,parcel,ink};
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports=Art;
+
+const Duel=(()=>{
+  const {icon,toy,svg}=Art;
+  const {clock}=Workshop;
+  const picture=id=>svg('0 0 100 100',toy(id));
+  function track(level,plan,round,title,side){
+    const segment=(from,to,label,content,style='',color='transparent')=>{
+      const description=label+' '+clock(from)+'–'+clock(to);
+      return `<span class="strip ${style}" title="${description}" aria-label="${description}" style="left:${100*from/round.finish}%;width:${100*(to-from)/round.finish}%;--fill:${color}">${content}</span>`;
+    };
+    const lane=packing=>{
+      const task=packing?'打包':'组装';
+      const stop=packing&&level.stop?segment(...level.stop,'停机检修','修','pause'):'';
+      const bars=plan.rows.map(row=>{
+        const from=packing?row.packStart:row.start, to=packing?row.end:row.built;
+        let before='';
+        if(!packing&&row.wait)before+=segment(row.arrive-row.wait,row.arrive,'等料','等','wait');
+        if(!packing&&row.setup)before+=segment(row.arrive,row.start,'换模','换','swap');
+        if(packing&&row.gap)before+=segment(row.earliest,row.earliest+row.gap,'等待检修','','wait');
+        const style=(row.id===round.focus?'focusJob ':'')+(packing&&row.late?'missed':'');
+        return before+segment(from,to,row.name+task,picture(row.id),style,row.color);
+      }).join('');
+      return `<div class="reel"><b>${task}</b>${stop}${bars}</div>`;
+    };
+    const help=level.help?(plan.helper?'支援'+Workshop.toys[plan.helper].name:'无支援'):'';
+    return `<section class="contender ${side}">
+      <div class="duelTitle"><strong>${title}</strong><small>${help}</small><span>${plan.onTime}/${plan.rows.length} 准时 · ${clock(plan.finish)} 收工</span></div>
+      <div class="reels">${lane(false)}${lane(true)}<div class="needle"></div></div>
+      <div class="nowPlaying"></div></section>`;
+  }
+  function show({level,plan,previous},openPanel){
+    const choices=Replay.rivals(level,plan,previous);
+    const initial=Math.max(0,choices.findIndex(choice=>!choice.identical));
+    const tabs=choices.map((choice,index)=>`<button data-rival="${index}">${choice.name}</button>`).join('');
+    const transport=(type,label,content)=>`<button data-seek="${type}" aria-label="${label}" title="${label}">${content}</button>`;
+    openPanel('双线回放',`<section id="duel">
+      <div class="rivals" role="group" aria-label="选择对手">${tabs}</div><p id="rivalRule"></p>
+      <div id="courts"></div>
+      <div class="timelineControl"><output id="duelClock" for="seekTime" aria-live="off"></output><input id="seekTime" type="range" min="0" step="1" aria-label="拖动回放时钟"></div>
+      <div class="transport">${transport('prev','上一时刻',icon('left'))}${transport('play','播放回放','播放')}
+      ${transport('next','下一时刻',icon('left'))}${transport('pivot','跳到关键时刻','关键时刻')}${transport('end','跳到收工','收工')}</div>
+      <div id="verdict"></div></section>`);
+    const root=document.getElementById('duel');
+    const element=selector=>root.querySelector(selector);
+    const seek=element('#seekTime');
+    const play=element('[data-seek="play"]');
+    const modal=root.closest('dialog');
+    const abort=new AbortController();
+    const options={signal:abort.signal};
+    let round,animation=null,minute,tracks;
+    function draw(time){
+      minute=Math.max(0,Math.min(round.finish,Math.floor(time)));
+      seek.value=minute;
+      seek.setAttribute('aria-valuetext',clock(minute));
+      element('#duelClock').textContent=clock(minute);
+      root.style.setProperty('--needle',100*minute/round.finish+'%');
+      for(const line of tracks){
+        const state=Replay.snapshot(level,line.plan,minute);
+        line.status.innerHTML=`<span>组装 · ${state.build}</span><span>打包 · ${state.pack}</span><span>已发 ${state.sent} 箱</span>`;
+      }
+      element('[data-seek="prev"]').disabled=minute===0;
+      element('[data-seek="next"]').disabled=minute===round.finish;
+    }
+    function pause(){
+      if(animation!==null)cancelAnimationFrame(animation);
+      animation=null;
+      const label=minute===round.finish?'重播':minute===0?'播放':'从头播放';
+      play.textContent=label;
+      play.title=label;
+      play.setAttribute('aria-label',label==='重播'?'重新播放':label);
+    }
+    function start(){
+      if(animation!==null){stopAt(minute);return;}
+      if(minute===round.finish||play.textContent==='从头播放')draw(0);
+      const began=performance.now(),startMinute=minute;
+      play.textContent='暂停';play.title='暂停';play.setAttribute('aria-label','暂停回放');
+      function advance(now){
+        if(!root.isConnected||!modal.open){dispose();return;}
+        const time=startMinute+(now-began)*round.finish/10000;
+        if(Math.floor(time)!==minute)draw(time);
+        if(minute>=round.finish){pause();return;}
+        animation=requestAnimationFrame(advance);
+      }
+      animation=requestAnimationFrame(advance);
+    }
+    function stopAt(time,fromStart=false){
+      draw(time);pause();
+      if(!fromStart&&minute>0&&minute<round.finish){play.textContent='继续';play.title='继续';play.setAttribute('aria-label','继续回放');}
+    }
+    function select(index){
+      const choice=choices[index];
+      round=Replay.match(level,plan,choice.plan);
+      root.querySelectorAll('[data-rival]').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.rival)===index)));
+      element('#rivalRule').textContent=choice.rule+(level.help&&choice.plan.helper===plan.helper?' 双方支援相同。':'');
+      element('#courts').innerHTML=track(level,plan,round,'你的排法','mine')+track(level,choice.plan,round,choice.name,'theirs');
+      tracks=[{plan,status:element('.mine .nowPlaying')},{plan:choice.plan,status:element('.theirs .nowPlaying')}];
+      seek.max=round.finish;
+      element('[data-seek="pivot"]').textContent='看 '+clock(round.pivot);
+      element('#verdict').innerHTML=`<strong>${round.result}</strong>${round.insight}`;
+      stopAt(round.pivot,true);
+    }
+    function dispose(){pause();abort.abort();}
+    root.addEventListener('click',event=>{
+      const button=event.target.closest('button');
+      if(!button)return;
+      if(button.hasAttribute('data-rival')){select(+button.dataset.rival);return;}
+      switch(button.dataset.seek){
+        case 'play':start();break;
+        case 'prev':stopAt(round.moments.filter(time=>time<minute).at(-1)??0);break;
+        case 'next':stopAt(round.moments.find(time=>time>minute)??round.finish);break;
+        case 'pivot':stopAt(round.pivot);break;
+        case 'end':stopAt(round.finish);break;
+      }
+    },options);
+    seek.addEventListener('input',()=>stopAt(Number(seek.value)),options);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden&&animation!==null)stopAt(minute);},options);
+    modal.addEventListener('close',dispose,options);
+    select(initial);
+  }
+  return {show};
+})();
+
+const LastCall=(()=>{
+  const choices=[
+    {title:'保住急单',goal:'狐狸必须准时，在此前提下让总迟到最少。',
+      ending:'开场的狐狸',story:'小狐狸赶上了开幕表演。小黄鸭晚了 10 分钟，店员把它的合影挪到了第二场。'},
+    {title:'总迟到最少',goal:'把三箱各自晚的分钟数加起来，让这个数最小。',
+      ending:'迟到五分钟',story:'小黄鸭和小企鹅都按时发走了。小狐狸晚了 5 分钟，赶上了谢幕时的合影。'}
+  ];
+  const makeLevel=()=>{
+    const original=Shifts[0];
+    return {jobs:original.jobs.map(job=>job.id===original.urgent?{...job,due:job.due-5}:{...job}),urgent:original.urgent};
+  };
+  function assess(order,policy){
+    const level=makeLevel();
+    const result=Workshop.run(level,order);
+    const meets=plan=>policy===1||!plan.rows.find(row=>row.id===level.urgent).late;
+    const possible=Workshop.plans(level).filter(meets);
+    const best=Math.min(...possible.map(plan=>plan.late));
+    const kept=meets(result);
+    const accepted=kept&&result.late===best;
+    const title=accepted?choices[policy].ending:kept?'还能再省点时间':'急单没赶上车';
+    const feedback=!kept?'你答应先保住狐狸。它要组装 25 分钟、打包 5 分钟，15:35 发车，留给它等的时间只有 5 分钟。':
+      result.late>best?`还可以少等 ${result.late-best} 分钟。${policy===0?'狐狸后面，谁的车更早开？':'打包时间长的那箱，能不能先上？'}`:choices[policy].story;
+    return {result,best,accepted,feedback,title};
+  }
+  function show({openPanel,record,unlocked}){
+    const level=makeLevel();
+    let selected=unlocked[0]&&!unlocked[1]?1:0, order=[];
+    const face=id=>Art.svg('0 0 100 100',Art.toy(id));
+    const icon=Art.icon;
+    const toy=id=>level.jobs.find(job=>job.id===id);
+    openPanel('番外 · 改签来电','<section id="call"></section>');
+    const root=document.getElementById('call');
+    function render(){
+      const chosen=choices[selected];
+      const tabs=choices.map((choice,index)=>`<button data-policy="${index}" aria-pressed="${selected===index}">${choice.title}${unlocked[index]?icon('check',15):''}</button>`).join('');
+      const toys=level.jobs.map(job=>{
+        const rank=order.indexOf(job.id)+1;
+        return `<button class="pickToy" data-pick="${job.id}" style="--paint:${job.light}" aria-label="选择${job.name}" ${rank?'disabled':''}>
+          ${rank?'<span>'+rank+'</span>':''}${face(job.id)}<b>${job.name}</b><strong>最晚 ${Workshop.clock(job.due)}</strong><small>组装 ${job.build} 分<br>打包 ${job.pack} 分</small></button>`;
+      }).join('');
+      const line=level.jobs.map((job,index)=>order[index]?toy(order[index]).name:'第 '+(index+1)+' 箱').join(' → ');
+      root.innerHTML=`<div class="phone"><b>风车小铺　·　14:59</b><p>“狐狸的车从 15:40 改到了 <strong>15:35</strong>，还保得住吗？”</p></div>
+        <p class="brief">15:00 开工，六种顺序都有人迟到。你要先守住哪个承诺？</p>
+        <div class="policies">${tabs}</div><p class="goal">${chosen.goal}</p>
+        <div class="toyChoice">${toys}</div><div class="placed" aria-live="polite">${line}</div>
+        <div class="callActions"><button data-step="undo" class="minor" ${order.length?'':'disabled'}>撤回</button><button data-step="send" class="mainBtn" ${order.length===3?'':'disabled'}>${order.length===3?'按承诺发货':'点选第 '+(order.length+1)+' 箱'}</button></div>`;
+    }
+    function reveal(){
+      if(order.length!==3)return;
+      const {result,accepted,feedback,title}=assess(order,selected);
+      const chosen=choices[selected];
+      if(accepted){unlocked[selected]=true;record();}
+      const rows=result.rows.map(row=>`<div class="slipLine"><div class="footerName">${face(row.id)}${row.name}</div><time>${Workshop.clock(row.due)}</time><time>${Workshop.clock(row.end)}</time><span class="${row.late?'badText':'good'}">${row.late?'晚 '+row.late+' 分':'准时'}</span></div>`).join('');
+      const both=unlocked.every(Boolean);
+      const next=accepted?choices[1-selected]:chosen;
+      root.innerHTML=`<div class="callReceipt"><div class="phone"><b>目标 · ${chosen.title}　${result.onTime}/3 单准时</b><h3>${title} · 合计晚 ${result.late} 分钟</h3></div>
+        <div class="slip"><div class="slipHead"><span>订单</span><span>最晚</span><span>发出</span><span>结果</span></div>${rows}</div>
+        <div class="finding ${accepted?'solved':''}"><h4>${accepted?'承诺兑现 · 收到回信':'再排一次'}</h4><p>${feedback}</p></div>
+        <p class="brief">${both&&accepted?'两封回信都收到了。保住狐狸，黄鸭就晚 10 分钟。让狐狸晚 5 分钟，三箱合计能少晚 5 分钟。':accepted?'同一批玩具，换个承诺会发生什么？':'番外可以反复尝试，不影响六关成绩。'}</p>
+        <div class="callActions"><button data-act="total" class="minor">回玩具街</button><button data-step="again" class="mainBtn" data-next="${accepted?1-selected:selected}">${accepted?'试试'+next.title:'重新排单'}</button></div></div>`;
+      root.querySelector('[data-step="again"]').focus({preventScroll:true});
+    }
+    root.addEventListener('click',event=>{
+      const button=event.target.closest('button');
+      if(!button||button.disabled||button.dataset.act)return;
+      if(button.dataset.step==='send'){reveal();return;}
+      if(button.hasAttribute('data-policy'))selected=Number(button.dataset.policy);
+      else if(button.dataset.step==='again'){selected=Number(button.dataset.next);order=[];}
+      else if(button.dataset.step==='undo')order.pop();
+      else if(button.dataset.pick&&!order.includes(button.dataset.pick))order.push(button.dataset.pick);
+      render();
+      const focus=button.hasAttribute('data-policy')?root.querySelector('[aria-pressed="true"]'):root.querySelector('.pickToy:enabled, [data-step="send"]:enabled');
+      focus?.focus({preventScroll:true});
+    });
+    render();
+  }
+  return {assess,show,makeLevel};
+})();
+if(typeof module!=='undefined'&&module.exports)module.exports=LastCall;
+
+(() => {
+'use strict';
+const byId=id=>document.getElementById(id), {clock,run,canHelp}=Workshop, {icon,svg,cat,toy,parcel}=Art;
+const fullKey='paw-shift-v1';
+const view = {mode:'plan',index:0,level:null,order:[],helper:null,plan:null,previous:null,elapsed:0,speed:1,tries:0,hinted:false};
+let saved={best:Array(Shifts.length).fill(null),seals:Array(Shifts.length).fill(false),letters:[false,false],sound:false}, storageOK=true;
+try {
+  const data=JSON.parse(localStorage.getItem(fullKey)||'null');
+  if(data&&Array.isArray(data.best) && data.best.length===Shifts.length){
+    saved.best=data.best.map(n=>Number.isInteger(n) && n>=1 && n<=3 ? n : null);
+    saved.sound=data.sound===true;
+    if(Array.isArray(data.seals))saved.seals=saved.best.map((score,index)=>!!score&&data.seals[index]===true);
+    if(saved.best[0]&&Array.isArray(data.letters))saved.letters=saved.letters.map((value,index)=>data.letters[index]===true);
+  }
+} catch {storageOK=false;}
+const persist=()=>{try{localStorage.setItem(fullKey,JSON.stringify(saved))}catch{storageOK=false}};
+const wins=()=>saved.best.filter(Boolean).length;
+const stars=()=>saved.best.reduce((s,i)=>s+(i||0),0);
+const reduceMotion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+const compact=()=>matchMedia('(max-width: 940px)').matches;
+const narrow=()=>matchMedia('(max-width: 599px)').matches;
+const num=n=>String(n).padStart(2,'0');
+const front=name=>svg('0 0 100 92',cat(name));
+const product=id=>svg('0 0 100 100',toy(id));
+const records=()=>Showcase.summary(saved.best,saved.seals);
+// 战报沿用订单卡里的动物图形，不加载外部素材。
+const sticker=new Map();
+for(const [name,markup] of [['boss',cat('yay')],...Object.keys(Workshop.toys).map(id=>[id,toy(id)])]){
+  const img=new Image();
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 100 100">${markup}</svg>`);
+  sticker.set(name,img);
+}
+const status=msg=>{byId('live').textContent=msg.replace(/([？！])。/g,'$1')};
+const outfit=(id,txt,cls='',name='',data='')=>`<button type="button" class="${cls}" data-act="${id}" ${name?`aria-label="${name}" title="${name}"`:''} ${data}>${txt}</button>`;
+const badge=n=>`<span class="trophy" aria-label="${n} 颗星">${[1,2,3].map(i=>`<span class="${i>n?'empty':''}">${icon('star',19)}</span>`).join('')}</span>`;
+let animation, lastFrame=0,lastTick=-1,drag=null,audio=null,autoPaused=false;
+function sounds(f=420,d=.06){
+  if(!saved.sound)return;
+  try{
+    audio=audio||new(window.AudioContext||window.webkitAudioContext)();
+    if(audio.state==='suspended')audio.resume().catch(()=>{});
+    const tone=audio.createOscillator(), gain=audio.createGain(), t=audio.currentTime;
+    tone.type='sine';tone.frequency.value=f;tone.frequency.exponentialRampToValueAtTime(f*1.24,t+d);
+    gain.gain.setValueAtTime(.055,t);gain.gain.exponentialRampToValueAtTime(.0001,t+d);
+    tone.connect(gain).connect(audio.destination);tone.start(t);tone.stop(t+d);
+  } catch {saved.sound=false;updateTop()}
+}
+function updateTop(){
+  byId('wins').textContent=`${wins()}/${Shifts.length}`;
+  const name=saved.sound?'关闭音效':'开启音效', btn=byId('sound');
+  btn.title=name;btn.setAttribute('aria-label',name);btn.setAttribute('aria-pressed',String(saved.sound));btn.innerHTML=icon(saved.sound?'sound':'mute',21);
+}
+function speak(msg,mood='smile'){
+  if(byId('cat').dataset.mood!==mood){byId('cat').innerHTML=front(mood);byId('cat').dataset.mood=mood;}
+  if(byId('message').innerHTML!==msg)byId('message').innerHTML=msg;
+}
+function emphasize(text){return text.replace(/(\d\d:\d\d|\d+ 分钟|\d+ 箱)/g,'<strong>$1</strong>')}
+function story(){
+  const {level:l,plan:p,pending}=view;
+  if(pending){
+    const {distance,steps}=pending;
+    const progress=distance>1?`第 ${distance-steps.length+1}/${distance} 步`:'上轮提示';
+    speak(progress+' · '+Coach.describeStep(steps[0])+'。'+(steps.length===1?'调整后再开工。':'先别开工，还有下一步。'));
+    return;
+  }
+  speak(emphasize(Coach.preview(l,p)));
+}
+function cancelPlay(){cancelAnimationFrame(animation);lastTick=-1;autoPaused=false;}
+function changeLevel(n){
+  if(!Number.isInteger(n)||!Shifts[n])return;
+  cancelPlay();
+  const l=Shifts[n];
+  Object.assign(view,{index:n,level:l,order:l.jobs.map(j=>j.id),helper:null,mode:'plan',elapsed:0,tries:0,previous:null,hinted:false,pending:null});
+  byId('levelNo').textContent=`第 ${num(n+1)} 关`;
+  byId('levelName').textContent=l.title;
+  byId('bottomNote').innerHTML=icon('flag',15)+emphasize(l.rule);
+  byId('app').dataset.orders=l.jobs.length;
+  planScreen();
+  if(scrollY>8)window.scrollTo({top:0,behavior:'instant'});
+  status(`第 ${n+1} 关，${l.title}。${l.story}`);
+}
+function dispatch(){
+  const summary=records();
+  const shop=summary.windows[view.index];
+  const street=summary.windows.map(item=>{
+    const active=item.index===view.index;
+    const label=item.name+(item.score?'已点亮':'待点亮')+(item.stamped?'，已盖章':'');
+    return `<span class="shop ${item.score?'lit':''} ${active?'current':''}" style="--paint:${Workshop.toys[item.id].color}" title="${label}">
+      ${product(item.id)}${item.stamped?icon('star',12):''}</span>`;
+  }).join('');
+  const caption=view.mode==='receipt'&&view.plan.passed?shop.name+'已点亮':shop.name+'的订单';
+  byId('dispatch').innerHTML=outfit('total',`<span class="district"><b>玩具街 ${summary.lit}/6</b><small>${caption}</small></span><span class="windows">${street}</span>${icon('next',16)}`,'street','查看玩具街与下班报告');
+  byId('app').dataset.mode=view.mode;
+  byId('app').classList.toggle('cleared',view.mode==='receipt'&&view.plan.passed);
+}
+function chart(){
+  const {plan:p, level:l, mode}=view, ready=mode==='plan';
+  const max=Math.max(p.finish,...p.rows.map(x=>x.due),l.stop?.[1]||0);
+  const gap=Math.max(20,Math.ceil(max/20)*5), end=gap*4;
+  const ticks=Array.from({length:Math.round(end/gap)+1},(_,i)=>Math.round(i*gap));
+  const grid=`<div class="gridlines">${ticks.slice(1,-1).map(n=>`<i style="left:${n*100/end}%"></i>`).join('')}</div>`;
+  const segment=(start,finish,label,style='',attr='',col='#d3e1cf',info='')=>{
+    const full=`${info||label}　${clock(start)} – ${clock(finish)}`;
+    return `<div class="bar ${style}" style="left:${100*start/end}%;width:${100*(finish-start)/end}%;--job:${col}" title="${full}" aria-label="${full}" ${attr}>${label}</div>`;
+  };
+  updateChartNote();
+  const lane=k=>{
+    const label=k?'打包':'组装';
+    const bars=p.rows.map(r=>{
+      const a=k?r.packStart:r.start, b=k?r.end:r.built;
+      const fraction=(b-a)/end;
+      const short=fraction<(compact()?.205:.115), tiny=fraction<(compact()?.053:.03);
+      const text=tiny?'':short?product(r.id):r.name;
+      const tag=k&&(r.late&&mode==='receipt')?'bad':'';
+      const delay=!k&&r.wait?segment(r.arrive-r.wait,r.arrive,compact()?'等':'等料','blocked','','','等零件到厂'):k&&r.gap?segment(r.earliest,r.earliest+r.gap,compact()?'':'等','blocked','','','剩余时间不足，等待检修结束'):'';
+      const prep=!k && r.setup ? segment(r.arrive,r.start,compact()?'':'换','swap','','','换模') : '';
+      const labelText=r.name+' '+label+((k&&p.helper===r.id)?'（已支援）':'');
+      return delay+prep+segment(a,b,text,tag,`data-toy="${r.id}" data-start="${a}" data-finish="${b}"`,r.color,labelText);
+    }).join('');
+    return `<div class="lane"><span class="timelineLabel">${label}</span>${grid}${k&&l.stop?segment(...l.stop,compact()?'修':'检修','pause','','','停机检修'):''}${bars}</div>`;
+  };
+  byId('chartTitle').textContent=ready?'排产预览':mode==='receipt'?'本轮记录':'生产进度';
+  byId('key').innerHTML=(l.change?'<span class="keyItem"><i class="swapKey"></i>换模</span>':'')+(l.stop?'<span class="keyItem"><i class="stopKey"></i>检修</span>':'')+`<span>${mode==='receipt'?'收工':'预计收工'} <b>${clock(p.finish)}</b></span>`;
+  byId('chartBody').innerHTML=`<div class="axis-wrap"><div class="axis">${ticks.map(n=>`<span style="left:${n*100/end}%">${clock(n)}</span>`).join('')}</div>${lane(0)}${lane(1)}${ready||mode==='receipt'?'':`<div class="headLine" id="cursor" data-end="${end}"></div>`}</div>`;
+  byId('inspector').hidden=true;
+  byId('chartBody').querySelectorAll('[data-toy]').forEach(bar=>{
+    bar.setAttribute('role','button');bar.tabIndex=0;
+    bar.setAttribute('aria-pressed','false');
+  });
+  if(!l.stop&&ready){
+    const note=byId('chartNote');
+    note.hidden=false;
+    note.innerHTML='<span class="tryBar">'+icon('hint',15)+' 点色块，看看这箱何时能发出</span>';
+  }
+}
+function inspectBar(bar){
+  const row=view.plan.rows.find(job=>job.id===bar.dataset.toy);
+  if(!row)return;
+  if(view.mode==='run')toggle();
+  const label=byId('inspector');
+  const hide=bar.getAttribute('aria-pressed')==='true';
+  if(!view.level.stop)byId('chartNote').hidden=!hide||view.mode!=='plan';
+  byId('chartBody').querySelectorAll('[data-toy]').forEach(part=>part.setAttribute('aria-pressed',String(!hide&&part.dataset.toy===row.id)));
+  byId('ticketBody').querySelectorAll('.ticket').forEach(ticket=>ticket.classList.toggle('selectedOrder',!hide&&ticket.dataset.job===row.id));
+  label.hidden=hide;
+  if(hide){label.textContent='';return;}
+  const {queued,gap,repair}=Coach.waitBreakdown(view.level,view.plan,row);
+  const steps=[queued?'排队 '+queued+' 分':'',gap?'检修前空等 '+gap+' 分':'',repair?'检修 '+repair+' 分':''].filter(Boolean);
+  label.innerHTML=`<b>${row.name}</b> ${clock(row.built)} 组装好 · ${steps.join('、')||'直接打包'} · ${clock(row.end)} ${view.mode==='receipt'?'发出':'预计发出'}`;
+  status(label.textContent);
+}
+function updateChartNote(){
+  const {plan:p,level:l}=view, note=byId('chartNote');
+  const s=Coach.stops(l,p);
+  note.hidden=!s;
+  if(!s){note.innerHTML='';return}
+  const r=s.held;
+  const why= !r?'检修期间组装照常。':r.gap?
+    r.name+'打包要 '+r.length+' 分钟，停机前只剩 '+r.gap+' 分钟。':
+    r.name+' '+clock(r.earliest)+' 轮到打包，需等到 '+clock(r.packStart)+'。';
+  note.innerHTML='<b>'+clock(s.start)+'–'+clock(s.end)+' 打包机检修</b><span>'+why+'</span>';
+}
+function detailsPanel(){
+  const {level:l,plan:p,mode}=view;
+  const html=p.rows.map((r,i)=>{
+    const waits=[];
+    if(r.wait)waits.push('等料 '+r.wait+' 分钟，'+clock(r.arrive)+' 到料');
+    if(r.setup)waits.push(clock(r.arrive)+'–'+clock(r.start)+' 换成'+r.mold+'模');
+    const {queued,gap,repair}=Coach.waitBreakdown(l,p,r);
+    if(queued)waits.push('打包机忙，排队 '+queued+' 分钟');
+    if(gap)waits.push('停机前空档 '+gap+' 分钟，不够装完下一整箱');
+    if(repair)waits.push('检修等待 '+repair+' 分钟');
+    if(r.id===p.helper)waits.push('支援节省 '+(r.pack-r.length)+' 分钟');
+    const finished=mode==='receipt'||view.elapsed>=r.end;
+    const statusText=finished?(r.late?'晚 '+r.late+' 分钟':'准时'):'预计发出';
+    const statusClass=finished&&r.late?'badText':finished?'good':'';
+    return '<section class="jobDetail"><h3>'+product(r.id)+r.name+'<span class="detailDue">交期 '+clock(r.due)+'</span><span class="detailEnd '+statusClass+'">'+clock(r.end)+' '+statusText+'</span></h3>'+
+     '<div class="jobTimes"><span>组装 <time>'+clock(r.start)+'–'+clock(r.built)+'</time></span><span>打包 <time>'+clock(r.packStart)+'–'+clock(r.end)+'</time></span></div>'+
+     (waits.length?'<p>'+waits.join('。')+'。</p>':'')+'</section>';
+  }).join('');
+  const note=l.stop?'打包机 '+l.stop.map(clock).join('–')+' 检修。组装照常，每箱打包不能中断。':'两台机器按同一队列开工。每单组装完成，且打包机空闲时才能开始打包。';
+  openPanel('工序明细','<div class="guideRule">'+note+'</div><div class="jobList">'+html+'</div>'+outfit('close',mode==='run'?'继续生产':'返回','mainBtn'));
+}
+function titleBlock(title,sub,tail=''){
+  return `<div class="headTitle"><h2>${icon('list',23)}${title}</h2>${tail}</div><div class="headSub">${sub}</div>`;
+}
+function makeTickets(interactive){
+  const {level:l,plan:p}=view;
+  byId('ticketBody').innerHTML=p.rows.map((r,i)=>{
+    const j=r.id, hot=j===l.urgent, helped=j===p.helper;
+    const tag=(hot?`<span class="tag urgent">${icon('bolt',11)}急单</span>`:'')+(r.ready?`<span class="tag arrival">${clock(r.ready)} 到料</span>`:'')+(l.change?`<span class="tag mold">${r.mold}模</span>`:'');
+    const aid=interactive&&l.help?(canHelp(l,r)?outfit('assist',icon('bolt',15)+(helped?'已帮':'支援'),'support',(helped?'取消支援':'支援')+r.name,`data-id="${j}" aria-pressed="${helped}"`):'<span class="support shortest" title="打包已是最短的 5 分钟，无需支援">已最短</span>'):'';
+    const buttons=interactive?`${aid}<div class="move">${outfit('up',icon('up'),'','上移'+r.name,`data-id="${j}" ${i===0?'disabled':''}`)}${outfit('down',icon('down'),'','下移'+r.name,`data-id="${j}" ${i===p.rows.length-1?'disabled':''}`)}</div>`:
+      `<span id="progress-${j}" class="runState">排队中</span><span aria-hidden="true" class="track"><i style="transform:scaleX(0)" id="track-${j}"></i></span>`;
+    return `<div class="ticket ${hot?'hot':''} ${interactive?'':'fixed'} ${helped?'assisted':''}" data-job="${j}" style="--bg:${r.color};--light:${r.light}" role="listitem">
+      <span class="ticketId">${i+1}</span><div class="art">${product(j)}</div><div class="ticketInfo">
+        <div class="name">${r.name}${tag}</div>
+        <div class="due">最晚 <b>${clock(r.due)}</b>发出</div>
+        <div class="jobs"><span>组装 ${r.build} 分</span><span>打包 ${helped?`<b>${r.length} 分</b>`:r.pack+' 分'}</span></div>
+      </div>${buttons}</div>`;
+  }).join('');
+  byId('ticketBody').setAttribute('role','list');
+}
+function planScreen(){
+  const {level:l,order}=view;
+  byId('confetti').innerHTML='';view.mode='plan';view.elapsed=0;view.plan=run(l,order,view.helper);
+  byId('desk').className='desk panel'+(order.length>=4?' many':'')+(order.length===5?' five':'');
+  const guide=view.pending?Coach.describeStep(view.pending.steps[0]):'拖动玩具或点箭头，让每箱准时发出';
+  byId('ticketHead').innerHTML=titleBlock('生产队列',icon(view.pending?'hint':'drag',15)+guide,outfit('reset',icon('reset',15)+'重置','resetBtn','恢复本关初始排法'));
+  byId('desk').classList.toggle('guided',!!view.pending);
+  makeTickets(true);
+  byId('actions').innerHTML=outfit('run',icon('play',21)+'按这个顺序开工','mainBtn');
+  byId('factory').className='drawing';
+  byId('clock').textContent='15:00';
+  chart();showMachines(0,'plan');story();dispatch();
+  if(view.pending){const row=byId('ticketBody').querySelector('[data-job="'+view.pending.steps[0].id+'"]');row?.classList.add('hintedRow');}
+}
+function moveItem(id,to,method){
+  const from=view.order.indexOf(id);
+  if(view.mode!=='plan'||from<0||from===to||to<0||to>=view.order.length)return;
+  view.order.splice(from,1);view.order.splice(to,0,id);
+  view.pending=Coach.follow(view.pending,id,to);
+  planScreen();
+  const row=byId('ticketBody').querySelector(`[data-job="${id}"]`);
+  if(!reduceMotion())row.classList.add('moving');
+  if(method){const nextButton=row.querySelector(`[data-act="${method}"]:enabled`)||row.querySelector('.move button:enabled');nextButton?.focus({preventScroll:true})}
+  sounds(360+to*45);status(`${Workshop.toys[id].name}移到第 ${to+1} 位，预计 ${clock(view.plan.finish)} 收工。`);
+}
+function showMachines(t,mode,state=Coach.stage(view.level,view.plan,t)){
+  const {rows,finish}=view.plan, ready=mode==='plan', over=mode==='receipt';
+  const {a:actionA,b:actionB,missing:waitM,setup:isSetup,stopped,held}=state;
+  const toDraw=(job,x,y,s,boxed=false)=>`<g transform="translate(${x} ${y}) scale(${s})">${boxed?parcel(job.color):toy(job.id)}</g>`;
+  const display=(i,job,text)=>{
+    const node=byId('work'+i),indicator=byId('station'+i);
+    const show=ready ? (i===0?rows[0]:null):over?null:job;
+    const visual=show?show.id:ready?'demo':over?'over':'idle';
+    if(node.dataset.job!==visual){
+      node.dataset.job=visual;
+      node.innerHTML=show?toDraw(show,-32,152,.64):ready&&i===1?toDraw({color:'#e7b570'},-32,160,.63,true):'';
+    }
+    indicator.setAttribute('class','station '+(ready||over?'':job?'active':'waiting'));
+    byId('status'+i).textContent=text;
+  };
+  display(0,actionA,ready?'首单 · '+rows[0].name:over||t>=rows.at(-1).built?'组装完成':actionA?`${actionA.name} · 余 ${Math.ceil(actionA.built-t)} 分`:waitM?'等零件到厂':isSetup?'正在换模':'待机');
+  display(1,actionB,ready?'准备打包':over?'全部发出':stopped?'停机检修':actionB?`${actionB.name} · 余 ${Math.ceil(actionB.end-t)} 分`:held?'等待检修结束':'等待来件');
+  const queue=ready?[]:rows.filter(r=>r.built<=t&&t<r.packStart);
+  const between=byId('between'), key=queue.map(j=>j.id).join(',');
+  if(between.dataset.queue!==key){
+    between.dataset.queue=key;
+    between.innerHTML=queue.map((j,i)=>toDraw(j,306+(i%2)*32,182-Math.floor(i/2)*32,.33)).join('');
+  }
+  const last=state.last;
+  const key2=last && (t-last.end<3&&!over)?last.id:'';
+  if(byId('outgoing').dataset.id!==key2){
+    byId('outgoing').dataset.id=key2;
+    byId('outgoing').innerHTML=key2?toDraw(last,569,178,.42,true):'';
+  }
+  byId('minute').setAttribute('transform',`rotate(${t*6})`);byId('hour').setAttribute('transform',`rotate(${90+t/2})`);
+}
+function runningActions(){
+  const stopped=view.mode==='paused';
+  const subtitle=byId('ticketHead').querySelector('.headSub');
+  if(stopped&&!subtitle.querySelector('input')){
+    subtitle.innerHTML=`<label class="scrub">拖动时钟 <input type="range" id="scrubTime" aria-label="拖动生产时钟" aria-valuetext="${clock(view.elapsed)}" value="${Math.floor(view.elapsed)}" min="0" max="${view.plan.finish-1}" step="1"></label>`;
+  }else if(!stopped){
+    subtitle.textContent='暂停后可拖动时钟，查看两台机器。';
+  }
+  byId('actions').innerHTML=`<div class="tools">${outfit('toggle',icon(stopped?'play':'pause',18)+(stopped?'继续':'暂停'),'minor')}${outfit('speed',view.speed+' 倍速','minor','切换播放速度')}${outfit('finish','看结果'+icon('skip',17),'mainBtn')}</div>`;
+  byId('factory').className='drawing rolling'+(stopped?' paused':'');
+}
+function start(){
+  if(view.mode!=='plan')return;
+  cancelPlay();view.mode='run';view.elapsed=0;view.pending=null;view.tries++;
+  view.plan=run(view.level,view.order,view.helper);if(narrow()&&scrollY>8)window.scrollTo({top:0,behavior:'instant'});
+  byId('desk').classList.remove('guided');
+  byId('ticketHead').innerHTML=titleBlock('发货进度','','<span class="count" id="shipped"></span>');
+  makeTickets(false);chart();runningActions();dispatch();sounds(510,.11);
+  lastFrame=performance.now();drawTick(0);
+  animation=requestAnimationFrame(frame);
+  status('开工，生产过程中可以暂停、加速或直接看结果。');
+}
+function drawTick(t){
+  const {plan:p,level:l}=view;byId('clock').textContent=clock(t);
+  const state=Coach.stage(l,p,t);
+  showMachines(t,'run',state);
+  const shipped=state.sent.length;
+  byId('shipped').textContent=`已发 ${shipped}/${p.rows.length}`;
+  p.rows.forEach((r,i)=>{
+    const label=byId('progress-'+r.id), track=byId('track-'+r.id);
+    let text='等待中', cls='',pct=0;
+    if(t>=r.end){cls=r.late?'bad':'good';text=`<b>${clock(r.end)}</b>${r.late?'晚 '+r.late+' 分':'准时发出'}`;pct=1;}
+    else if(t>=r.packStart){cls='busy';text='打包中';pct=.5+.5*(t-r.packStart)/r.length;}
+    else if(t>=r.built){text=state.held===r?(state.stopped?'等复工':'等检修结束'):'排队打包';pct=.5;}
+    else if(t>=r.start){cls='busy';text='组装中';pct=.5*(t-r.start)/r.build;}
+    else if(t>=r.arrive&&r.setup){text='换模中';}
+    else if(t<r.ready){text='等零件';}
+    label.className='runState '+cls;
+    if(label.innerHTML!==text)label.innerHTML=text;
+    track.style.transform=`scaleX(${pct})`;
+  });
+  speak(emphasize(state.message),state.mood);
+  if(view.mode==='run'&&state.last&&state.last.end===t&&lastTick!==t)sounds(state.last.late?180:730,.12);
+  document.querySelectorAll('.bar[data-start]').forEach(el=>{
+    el.classList.toggle('workNow',+el.dataset.start<=t&&+el.dataset.finish>t);
+    el.classList.toggle('done',+el.dataset.finish<=t);
+  });lastTick=t;
+}
+function clearSelection(){
+  byId('inspector').hidden=true;
+  if(!view.level.stop)byId('chartNote').hidden=view.mode!=='plan';
+  byId('chartBody').querySelectorAll('[aria-pressed="true"]').forEach(part=>part.setAttribute('aria-pressed','false'));
+  byId('ticketBody').querySelector('.selectedOrder')?.classList.remove('selectedOrder');
+}
+function positionCursor(){
+  const cursor=byId('cursor');
+  if(cursor)cursor.style.left=(view.elapsed*100/Number(cursor.dataset.end))+'%';
+}
+byId('ticketHead').addEventListener('input',event=>{
+  if(view.mode!=='paused'||event.target.id!=='scrubTime')return;
+  clearSelection();
+  view.elapsed=Number(event.target.value);
+  event.target.setAttribute('aria-valuetext',clock(view.elapsed));
+  drawTick(view.elapsed);positionCursor();
+});
+function frame(now){
+  if(view.mode!=='run')return;
+  const duration=Math.min(11800,view.plan.finish*109);
+  view.elapsed+=Math.max(0,Math.min(160,now-lastFrame))*view.plan.finish*view.speed/duration;
+  lastFrame=now;
+  if(view.elapsed>=view.plan.finish){finish();return;}
+  const t=Math.floor(view.elapsed);
+  if(t!==lastTick)drawTick(t);
+  positionCursor();
+  animation=requestAnimationFrame(frame);
+}
+function toggle(){
+  if(view.mode==='run'){cancelAnimationFrame(animation);view.mode='paused';}
+  else if(view.mode==='paused'){clearSelection();view.mode='run';lastFrame=performance.now();animation=requestAnimationFrame(frame)}
+  else return;
+  runningActions();
+}
+function compareRounds(){
+  const {plan:p,previous:q}=view;
+  if(!q||view.mode!=='receipt')return;
+  const line=r=>r.rows.map(j=>j.name+(r.helper===j.id?'⚡':'')).join(' → ');
+  const {rows:changes,diff,summary}=Coach.compare(view.level,p,q);
+  const rows=changes.map(({was,r,delta:d})=>{
+    const what=d===0?'不变':(d>0?'提前':'推后')+Math.abs(d)+'分';
+    return '<div class="slipLine"><div class="footerName">'+product(r.id)+r.name+'</div><time class="'+(was.late?'badText':'')+'">'+clock(was.end)+'</time><time class="'+(r.late?'badText':'')+'">'+clock(r.end)+'</time><span class="'+(d>0?'good':'')+'">'+what+'</span></div>';
+  }).join('');
+  const text=diff?`打包机比上轮${diff>0?'少':'多'}等了 ${Math.abs(diff)} 分钟。`:'这两轮打包机的等待时间一样。';
+  openPanel('两轮发货对比',`<div class="rounds"><p><b>上轮</b>　${line(q)}</p><p><b>本轮</b>　${line(p)}</p></div><div class="slip"><div class="slipHead"><span>订单</span><span>上轮</span><span>本轮</span><span>发货变化</span></div>${rows}</div><p>${summary}${text}${view.level.stop?'检修时段不计入等待。':''}</p><div class="guideRule">发货变化是和上轮比。红色时间才表示超过交期。${view.level.help?'闪电标记表示该单获得了支援。':''}</div>${outfit('close','回到本轮','mainBtn')}`);
+}
+function improvement(p,prev){
+  if(!prev)return '';
+  const gain=prev.finish-p.finish, diff=p.onTime-prev.onTime;
+  return `<p class="comparison">比上轮${diff?`${diff>0?'多':'少'} ${Math.abs(diff)} 单准时`:'准时单数相同'}，${gain?`${gain>0?'早':'晚'}收工 ${Math.abs(gain)} 分钟`:'收工时间相同'}。<button class="compare" data-act="compare">两轮对比</button></p>`;
+}
+function nudge(){
+  if(view.mode!=='receipt'||view.plan.passed)return;
+  const step=Coach.hint(view.level,view.plan);
+  if(!step)return;
+  view.hinted=true;
+  view.pending=step;
+  byId('review').innerHTML='<strong>猫厂长的提示 · 本次过关得 1 星</strong>'+step.text;
+  status(byId('review').textContent);
+}
+function finish(){
+  if(!['run','paused'].includes(view.mode))return;
+  cancelPlay();view.mode='receipt';
+  const {plan:p,level:l,previous,tries,index}=view, last=index===Shifts.length-1, count=p.rows.length;
+  const firstWin=!saved.best[index];
+  const review=Coach.explain(l,p);
+  const earned=p.passed?(view.hinted?1:tries===1?3:2):0;
+  if(earned){saved.best[index]=Math.max(saved.best[index]||0,earned);persist();updateTop();}
+  byId('factory').className='drawing';
+  showMachines(p.finish,'receipt');chart();byId('clock').textContent=clock(p.finish);
+  const bad=p.rows.filter(j=>j.late);
+  const line=p.passed?(firstWin&&wins()===Shifts.length?'六关全通！玩具店的六扇橱窗都亮起来了。':Showcase.shops[index].reply):
+    `${bad[0].name}交期 <strong>${clock(bad[0].due)}</strong>，实际 ${clock(bad[0].end)} 发出，晚了 ${bad[0].late} 分钟。`;
+  speak(line,p.passed?'yay':'oops');
+  const headline=p.passed?'全部准时！':`${bad.length} 单迟到了`;
+  byId('desk').className='desk panel receipt'+(count>=5?' five many':'');
+  byId('ticketHead').innerHTML=`<div class="summary"><div class="recTitle"><h2>${headline}</h2>${earned?badge(earned):'<span class="stamp badText">再试一次</span>'}</div><div class="recMetrics">${p.onTime} / ${count} 单准时　·　${clock(p.finish)} 收工</div>${improvement(p,previous)}</div>`;
+  byId('ticketBody').removeAttribute('role');
+  byId('ticketBody').innerHTML=`<div class="slip"><div class="slipHead"><span>订单</span><span>交期</span><span>发出</span><span>结果</span></div>${p.rows.map(r=>`<div class="slipLine"><div class="footerName">${product(r.id)}${r.name}${p.helper===r.id?icon('bolt',12):''}</div><time>${clock(r.due)}</time><time>${clock(r.end)}</time><span class="${r.late?'badText':'good'}">${r.late?'晚 '+r.late+' 分':(r.due===r.end?'压线':'准时')}</span></div>`).join('')}</div>
+     <div id="review" class="review ${p.passed?'':'hint'}"><strong>${p.passed?'这一招为什么管用？':'哪里卡住了？'}</strong>${review}</div>`;
+  if(p.passed){
+    const extraCall=index===0?outfit('call',icon('box',16)+'改签来电','quizLink callLink'):'';
+    byId('review').innerHTML+='<div class="rewardLinks">'+outfit('quiz',icon('medal',16)+(saved.seals[index]?'重看加试':'加试盖章'),'quizLink','','data-n="'+index+'"')+extraCall+'</div>';
+  }
+  const retry=outfit('retry',icon('back',18)+'倒回重排',p.passed?'linkBtn':'mainBtn');
+  const extra=p.passed?outfit('share',icon('save',17)+'保存战报','linkBtn'):outfit('hint',icon('hint',16)+'提示下一步','linkBtn');
+  view.showFinal=last||(firstWin&&wins()===Shifts.length);
+  const action=p.passed?outfit('next',(view.showFinal?'下班报告':'下一关')+icon('next',20),'mainBtn safe'):retry;
+  const replay=outfit('duel',icon('timeline',17)+'双线回放','linkBtn replayBtn');
+  byId('actions').innerHTML=`<div class="sideLinks">${p.passed?retry:outfit('levels',icon('grid',16)+'关卡','linkBtn')}${replay}${extra}</div>${action}`;
+  dispatch();
+  if(narrow()&&byId('actions').getBoundingClientRect().bottom>window.innerHeight-14)byId('desk').scrollIntoView({block:'end',behavior:'instant'});
+  status(`${headline}。${p.onTime} 单准时，${clock(p.finish)} 收工。${review}`);
+  if(p.passed){celebrate();sounds(850,.23)}else sounds(170,.22);
+}
+function celebrate(){
+  if(reduceMotion())return;
+  const colors=['#fba741','#38c5a2','#f67255','#6fb5ed','#ffdc4f'];
+  const box=byId('confetti');box.innerHTML=Array.from({length:37},(_,i)=>`<i style="left:${Math.random()*100}%;background:${colors[i%5]};--dx:${Math.floor(Math.random()*170-85)}px;--turn:${(i%2?1:-1)*(400+i*29)}deg;animation-delay:${Math.random()*.45}s;animation-duration:${1.2+Math.random()*.85}s"></i>`).join('');
+  setTimeout(()=>{box.innerHTML=''},2600);
+}
+const modal=byId('modal');
+function openPanel(title,body){
+  if(view.mode==='run'){toggle();autoPaused=true;}
+  byId('dialogInside').innerHTML=`<div class="dlgHead"><h2 id="dialogTitle">${front('smile')}${title}</h2>${outfit('close',icon('close',19),'close','关闭')}</div>${body}`;
+  if(!modal.open)modal.showModal();
+  modal.scrollTop=0;
+  modal.querySelector('.close')?.focus({preventScroll:true});
+}
+function closePanel(){
+  if(modal.open)modal.close();
+  if(autoPaused&&view.mode==='paused'){autoPaused=false;toggle()}
+}
+modal.addEventListener('cancel',ev=>{ev.preventDefault();closePanel()});
+modal.addEventListener('click',ev=>{if(ev.target===modal){const box=modal.getBoundingClientRect();if(ev.clientX<box.left||ev.clientX>box.right||ev.clientY<box.top||ev.clientY>box.bottom)closePanel()}});
+function levelPanel(){
+  openPanel('车间挑战',`${outfit('total',icon('medal',18)+'玩具街 · 下班报告　'+records().stamps+'/6 章','reportLink')}<div class="levelList">${Shifts.map((l,i)=>outfit('level',`<span class="no ${saved.best[i]?'won':''}">${num(i+1)}</span><div class="desc">${l.title}<small>${l.badge} · ${l.jobs.length} 张订单</small></div>${saved.best[i]?badge(saved.best[i]):icon('next',19)}`,'levelLink '+(i===view.index?'current':''),'进入第 '+(i+1)+' 关 '+l.title,`data-n="${i}"`)).join('')}</div><p class="tiny">已通关 ${wins()} / 6　·　星星 ${stars()} / 18<br>选关会从该关的第一轮重新开始。${storageOK?'':'当前环境仅在本次打开期间保存成绩。'}</p>`);
+}
+function helpPanel(){
+  const l=view.level;
+  const helped=view.plan.rows.find(r=>r.id===view.helper);
+  const example=helped
+    ? `本轮帮${helped.name}打包，${helped.pack} 分钟缩到 ${helped.length} 分钟。`
+    : '例如，原需 15 分钟或 10 分钟，支援后都只需 5 分钟。';
+  const aid=`<section class="aidGuide"><h3>${icon('bolt',17)}打包支援 · 第 5、6 关</h3>
+    <p>开工前点订单旁的「支援」，派帮手给这一单打包。每轮只能帮一单，最多省 10 分钟，打包最少要 5 分钟。</p>
+    <p class="aidExample">${example}标有「已最短」的订单不能再缩短。</p>
+    <p>点另一单的「支援」可转移，点「已帮」可取消。支援只缩短打包时间，不扣星。</p></section>`;
+  const basics=`<ol>
+    <li><b>排顺序。</b>拖动玩具或点箭头。两台机器从上到下按同一顺序生产。</li>
+    <li><b>看时间。</b>15:00 开工。每单先组装再打包。每台机器一次做一单，两台机器可以同时做不同的订单。例如，一边打包小黄鸭，一边组装小狐狸。</li>
+    <li><b>看结果。</b>打包完即发货，所有订单提前或准点发出就过关。暂停后可以拖动时钟，也可以加速或点「看结果」。「工序明细」列出每箱的时间。</li>
+    <li><b>倒回重排。</b>保留上轮顺序和支援选择。点「重置」会恢复初始顺序并取消支援。</li>
+  </ol>`;
+  const reminder=l.help&&!l.stop?'':`<div class="guideRule"><b>本关提醒</b><br>${l.details||l.rule}</div>`;
+  openPanel('怎么当好调度员？',`${l.help?aid+reminder+basics:basics+reminder+aid}
+    <p><b>看懂时间表。</b>点任意玩具色块可同时标出两道工序，生产中会自动暂停。「双线回放」可拖动同一只时钟，对照你的排法和其他排法。比较时先看准时单数，再看收工时间。</p>
+    <p><b>点亮玩具街。</b>每过一关就亮一扇橱窗。通关后可参加「加试盖章」，答对后还能逐分钟改条件，看哪些排法行得通。加试可以重答，不影响星级。点玩具街能补做加试、保存下班报告。</p>
+    <p><b>接听改签来电。</b>第一关通过后，点玩具街里的「番外」。选一个承诺，按顺序点选三箱玩具。两封回信对应两种取舍，不计入主线星级。</p>
+    <p>首轮过关得 3 星，重试后过关得 2 星。点过「提示下一步」后，本次挑战过关得 1 星。重新选关可再挑战 3 星，每关保留最高成绩。</p>
+    <p class="tiny">虚构场景，游戏无需登录。${storageOK?'进度保存在当前浏览器。':'当前环境只在这次打开期间保留进度。'}</p>${outfit('close','明白了','mainBtn')}`);
+}
+function quizPanel(index,fromTotal){
+  if(!saved.best[index])return;
+  const {shop,options}=Showcase.investigate(index);
+  const answers=options.map(option=>outfit('answer',option.label,'answer','','data-n="'+index+'" data-value="'+option.value+'" aria-pressed="false"')).join('');
+  openPanel('厂长加试 · 第 '+num(index+1)+' 关',`<div class="puzzle">
+    <div class="quizIntro"><span style="background:${Workshop.toys[shop.id].light}">${product(shop.id)}</span>
+      <div><b>${shop.name} · ${shop.field}</b><h3>${shop.question}</h3></div></div>
+    <p class="quizNote">只改这一项，允许重排订单${Shifts[index].help?'并重新分配支援':''}。</p>
+    <div class="answers">${answers}</div><div id="proof" aria-live="polite"><p class="tiny">${saved.seals[index]?'已盖章，还可以试试其他选项。':'选一个时间，看看所有排法里有几种能过关。'}</p></div>
+    ${outfit(fromTotal?'total':'close',fromTotal?'返回下班报告':'回到车间','mainBtn')}</div>`);
+}
+function answerQuiz(index,value){
+  if(!saved.best[index])return;
+  const {shop,options,answer}=Showcase.investigate(index);
+  const choice=options.find(option=>option.value===value);
+  if(!choice)return;
+  const correct=answer===choice;
+  const first=!saved.seals[index];
+  if(correct&&first){
+    saved.seals[index]=true;persist();dispatch();sounds(780,.14);
+    const link=byId('desk').querySelector('.quizLink');
+    if(link&&view.index===index)link.innerHTML=icon('medal',16)+'重看加试';
+  }
+  const title=correct?(first?'答对了，盖一枚猫爪章！':'答对了，这就是极限。'):
+    choice.count?'能做到，还能再试一步。':'这个条件下，没人能全赶上。';
+  const text=correct?shop.reason:choice.count?
+    (shop.best==='min'?'再试试更小的值。':'再试试更大的值。'):'看看最接近的排法，再换一个选项。';
+  modal.querySelectorAll('.answer').forEach(button=>{
+    const picked=Number(button.dataset.value)===value;
+    button.setAttribute('aria-pressed',String(picked));button.classList.toggle('correct',picked&&correct);
+  });
+  const experiment=correct?`<div class="experiment">
+    <label for="minuteTest">试调 1 分钟</label>
+    <input type="range" id="minuteTest" min="${shop.times[0]}" max="${shop.times.at(-1)}" data-n="${index}" step="1" value="${value}" aria-valuetext="${choice.label}">
+    <output for="minuteTest" id="minuteLabel">${choice.label}</output></div>`:'';
+  byId('proof').innerHTML=`<div class="finding ${correct?'solved':''}"><h4>${title}</h4>${experiment}<div id="evidence"></div><p id="conclusion">${text}</p></div>`;
+  showEvidence(shop,choice);
+}
+function showEvidence(shop,choice){
+  const rowList=choice.best.rows.map(job=>`<div class="exampleJob ${job.late?'badText':''}">${product(job.id)}<b>${job.name}${job.id===choice.best.helper?'*':''}</b><time>${clock(job.end)}</time><small>${job.late?'晚 '+job.late+' 分':job.due===job.end?'压线':'准时'}</small></div>`).join('');
+  byId('evidence').innerHTML=`<p>${shop.field} ${choice.label}，${choice.total} 种排法中有 <b class="${choice.count?'good':'badText'}">${choice.count}</b> 种能全部准时。</p>
+    <div class="exampleJobs">${rowList}</div>${choice.best.helper?'<small>* 获得打包支援</small>':''}`;
+}
+modal.addEventListener('input',event=>{
+  const control=event.target;
+  if(control.id!=='minuteTest')return;
+  const index=Number(control.dataset.n);
+  const {shop,answer}=Showcase.investigate(index);
+  const scenario=Showcase.explore(index,Number(control.value));
+  control.setAttribute('aria-valuetext',scenario.label);
+  byId('minuteLabel').textContent=scenario.label;
+  showEvidence(shop,scenario);
+  const missed=scenario.best.rows.filter(job=>job.late);
+  byId('conclusion').textContent=scenario===answer?shop.reason:scenario.count?
+    `还有余地。往${shop.best==='min'?'左':'右'}调到 ${answer.label}，再多调 1 分钟就来不及了。`:
+    `最接近的排法也会让${missed.map(job=>job.name+'晚 '+job.late+' 分钟').join('、')}。调回 ${answer.label} 试试。`;
+});
+function totalPanel(){
+  const summary=records();
+  const heading=summary.stamps===Shifts.length?'猫爪金牌厂长':summary.complete?'六扇橱窗，全亮了！':'点亮玩具街';
+  const ending=summary.complete?'最后一箱玩具赶上末班车。天黑了，玩具街的灯一盏盏亮了起来。':'每关准时送出所有玩具，就点亮一家店。亮灯后，点店铺可以挑战加试。';
+  const shops=summary.windows.map(item=>{
+    const level=Shifts[item.index],caption=item.score?item.stamped?'已盖章 · 再试':'去加试':'去闯关';
+    return outfit(item.score?'quiz':'level',`<span class="shelf" style="--paint:${Workshop.toys[item.id].light}">${product(item.id)}</span>
+       <b>${num(item.index+1)} ${item.name}</b><small>${item.tip}</small>
+       <span class="shopLink">${item.score?badge(item.score):level.badge}<span>${caption}</span></span>`,
+       'shopCard '+(item.score?'lit':'')+(item.stamped?' sealed':''),item.name+' '+caption,'data-n="'+item.index+'" data-from="total"');
+  }).join('');
+  openPanel('猫爪玩具厂 · 下班报告',`<section class="report">
+    <div class="shiftScore">${front(summary.complete?'yay':'smile')}<div><h3>${heading}</h3><strong>${summary.lit}/6 关　${summary.score}/18 星　${summary.stamps}/6 章</strong></div></div>
+    ${saved.best[0]?outfit('call',icon('box',18)+'番外 · 改签来电 <span>回信 '+saved.letters.filter(Boolean).length+'/2</span>'+icon('next',17),'letterBtn'):'<p>'+ending+'</p>'}
+    <div class="shopGrid">${shops}</div>
+    <div class="reportNote">${summary.complete?ending:'点亮的店铺可挑战加试，收集猫爪章。'}</div>
+    <div class="reportActions">${outfit('levels',icon('grid',18)+'选关','minor')}${outfit('share',icon('save',18)+'保存下班报告','mainBtn','','data-kind="total"')}</div>
+    ${storageOK?'':'<p class="tiny">当前环境仅在本次打开期间保留成绩。</p>'}</section>`);
+}
+function reportPaper(title){
+  const canvas=document.createElement('canvas');canvas.width=960;canvas.height=1240;
+  const g=canvas.getContext('2d');
+  const block=(x,y,w,h,c,r=0)=>{g.fillStyle=c;g.beginPath();if(g.roundRect)g.roundRect(x,y,w,h,r);else g.rect(x,y,w,h);g.fill()};
+  const type=(text,x,y,size=34,c='#163f46',weight=800,align='left')=>{g.fillStyle=c;g.textAlign=align;g.font=`${Math.min(900,Math.round(weight/100)*100)} ${size}px "Noto Sans SC","Microsoft YaHei",sans-serif`;g.fillText(text,x,y)};
+  block(0,0,960,1240,'#ffe4a0');for(let y=10;y<1240;y+=25)for(let x=10;x<960;x+=25)block(x,y,3,3,'#edc979');
+  block(49,50,862,1140,'#163f46',42);block(55,56,850,1119,'#fff9e7',36);block(86,87,788,162,'#163f46',28);
+  function draw(id,x,y,size){const img=sticker.get(id);if(img&&img.complete&&img.naturalWidth)g.drawImage(img,x,y,size,size);}
+  draw('boss',104,107,130);
+  type('猫爪玩具厂',250,190,67,'#ffcf48',950);type(title,832,182,32,'#fff8db',800,'right');
+  return {canvas,block,type,draw};
+}
+function makeReport(){
+  const {level:l,index,plan:p}=view;
+  const {canvas,block,type,draw}=reportPaper('出厂成绩单');
+  type(`第 ${num(index+1)} 关  /  ${l.title}`,106,327,40);
+  type(`${p.onTime} / ${p.rows.length} 单准时`,106,427,61,'#08765e',950);type(clock(p.finish)+' 收工',849,422,35,'#163f46',800,'right');
+  const y0=482;block(97,y0,766,64,'#d4ecdb',13);
+  for(const [i,t] of ['订单','约定交货','实际发出'].entries())type(t,[132,470,710][i],y0+44,30);
+  p.rows.forEach((r,i)=>{const y=604+i*79;block(109,y-43,59,59,r.light,13);draw(r.id,110,y-42,57);type((i+1)+'  '+r.name+(r.id===p.helper?' *':''),191,y,33);type(clock(r.due),481,y,34);type(clock(r.end),724,y,34,'#08765e');block(100,y+23,760,2,'#dbdfc8')});
+  if(p.helper)type('* 这一单获得了打包支援',109,986,24,'#426365',600);
+  if(p.rows.length<5){const y=555+p.rows.length*79+(p.rows.length===3?28:0);block(100,y,760,95,'#f7ecd1',20);type('猫厂长的留言',132,y+56,26,'#85602d');type(p.rows.length===3?'排第二的急单，也准时赶上啦！':'四箱准时发出，交给下一班！',832,y+57,30,'#214849',800,'right')}
+  type(`已过 ${wins()} / 6 关　·　收集 ${stars()} / 18 颗星`,480,1051,33,'#163f46',900,'center');
+  type('换你当一天厂长，你会先做哪一单？',480,1122,29,'#426365',620,'center');
+  return canvas.toDataURL('image/png');
+}
+function makeTotalReport(){
+  const summary=records();
+  const {canvas,block,type,draw}=reportPaper('下班报告');
+  type(summary.stamps===6?'猫爪金牌厂长':summary.complete?'六扇橱窗，全亮了！':'玩具街送货记',103,335,47,'#08765e',950);
+  type(`${summary.boxes} 箱准时出厂`,848,334,29,'#163f46',800,'right');
+  block(98,373,764,76,'#ffdf8d',16);
+  type(`${summary.lit} / 6 关　　${summary.score} / 18 星　　${summary.stamps} / 6 章`,480,425,34,'#163f46',900,'center');
+  summary.windows.forEach(item=>{
+    const top=475+item.index*97;
+    block(99,top,762,86,item.score?'#e3f1df':'#ede8d9',15);
+    block(112,top+9,68,68,item.score?Workshop.toys[item.id].light:'#e0dcca',15);
+    if(item.score)draw(item.id,116,top+12,61);
+    else type(num(item.index+1),146,top+54,29,'#59706b',900,'center');
+    type(item.name+' · '+Shifts[item.index].badge,196,top+34,26,'#176358',900);
+    type(item.tip,196,top+68,24,'#324e49',650);
+    type(item.score?item.score+' 星':'待点亮',832,top+(item.stamped?34:55),27,'#163f46',900,'right');
+    if(item.stamped)type('已盖章',832,top+67,22,'#b33d24',850,'right');
+  });
+  const letters=saved.letters.filter(Boolean).length;
+  const choice=letters===2?'两封回信 · 保住急单，还是让大家少等？':letters?saved.letters[0]?'我的选择 · 优先保住急单':'我的选择 · 让三箱合计少迟到':'急单就该排第一？换你来试试。';
+  type(choice,480,1121,31,'#163f46',850,'center');
+  return canvas.toDataURL('image/png');
+}
+function sharePanel(total=false){
+  const pic=total?makeTotalReport():makeReport();
+  const title=total?'下班报告':'本关战报';
+  const alt=total?'猫爪玩具厂六关下班报告':`第 ${view.index+1} 关发货成绩`;
+  const filename=total?'猫爪玩具厂-下班报告.png':`猫爪玩具厂-第${view.index+1}关.png`;
+  openPanel(title,`<img class="savePic" alt="${alt}" src="${pic}"><a class="download mainBtn" download="${filename}" href="${pic}">${icon('save',20)}保存图片</a><p class="tiny">也可以长按图片保存。报告只在本机生成。</p>${total?outfit('total','返回下班报告','linkBtn backReport'):''}`);
+}
+function assist(id){
+  if(view.mode!=='plan'||!canHelp(view.level,view.level.jobs.find(j=>j.id===id)))return;
+  view.helper=view.helper===id?null:id;
+  view.pending=Coach.follow(view.pending,view.helper,null);
+  planScreen();
+  const job=view.plan.rows.find(r=>r.id===id);
+  status(view.helper?'已支援'+job.name+'，打包节省 '+(job.pack-job.length)+' 分钟。':'已收回支援。');sounds(525);byId('ticketBody').querySelector(`[data-act="assist"][data-id="${id}"]`)?.focus({preventScroll:true});
+}
+document.addEventListener('click',evt=>{
+  const b=evt.target.closest('button[data-act]');if(!b||b.disabled)return;
+  const {act,id,n}=b.dataset;
+  switch(act){
+    case 'sound':saved.sound=!saved.sound;updateTop();sounds(560,.14);persist();break;
+    case 'help':helpPanel();break;
+    case 'levels':levelPanel();break;
+    case 'level':autoPaused=false;closePanel();changeLevel(+n);break;
+    case 'close':closePanel();break;
+    case 'up':case 'down':moveItem(id,view.order.indexOf(id)+(act==='up'?-1:1),evt.detail===0?act:null);break;
+    case 'assist':assist(id);break;
+    case 'reset':view.pending=null;view.order=view.level.jobs.map(j=>j.id);view.helper=null;planScreen();sounds(310);status('已恢复本关初始排法。');break;
+    case 'run':start();break;
+    case 'toggle':toggle();break;
+    case 'speed':view.speed=view.speed===1?2:view.speed===2?4:1;runningActions();break;
+    case 'finish':finish();break;
+    case 'compare':compareRounds();break;
+    case 'detail':detailsPanel();break;
+    case 'hint':nudge();break;
+    case 'retry':view.previous=view.plan;planScreen();sounds(320);status('已倒回开工前，保留上轮顺序。');if(compact())window.scrollTo({top:0,behavior:'instant'});break;
+    case 'next':if(view.showFinal)totalPanel();else changeLevel(view.index+1);break;
+    case 'total':totalPanel();break;
+    case 'call':if(saved.best[0])LastCall.show({openPanel,unlocked:saved.letters,record:()=>{persist();sounds(700,.15);}});break;
+    case 'quiz':quizPanel(+n,b.dataset.from==='total');break;
+    case 'answer':answerQuiz(+n,Number(b.dataset.value));break;
+    case 'duel':if(view.mode==='receipt')Duel.show(view,openPanel);break;
+    case 'share':sharePanel(b.dataset.kind==='total');break;
+  }
+});
+byId('chartBody').addEventListener('click',event=>{
+  const bar=event.target.closest('[data-toy]');
+  if(bar)inspectBar(bar);
+});
+byId('chartBody').addEventListener('keydown',event=>{
+  if(['Enter',' '].includes(event.key)&&event.target.matches('[data-toy]')){event.preventDefault();inspectBar(event.target);}
+});
+const holder=byId('ticketBody');
+holder.addEventListener('pointerdown',e=>{
+  const row=e.target.closest('[data-job]');
+  if(e.button!==0||!e.isPrimary||view.mode!=='plan'||!row||e.target.closest('button')||drag)return;
+  const rows=[...holder.querySelectorAll('.ticket')], idx=rows.indexOf(row);
+  const centers=rows.map(el=>{const r=el.getBoundingClientRect();return r.y+r.height/2});
+  drag={row,rows,idx,centers,start:e.clientY,id:e.pointerId,target:idx,started:false};
+  row.setPointerCapture(e.pointerId);
+});
+holder.addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  const d=drag,dy=e.clientY-d.start;
+  if(!d.started&&Math.abs(dy)<5)return;
+  d.started=true;d.row.classList.add('dragging');
+  const shift=Math.max(d.centers[0]-d.centers[d.idx]-12,Math.min(d.centers.at(-1)-d.centers[d.idx]+12,dy));
+  d.row.style.transform=`translateY(${shift}px) rotate(-1deg)`;
+  const y=d.centers[d.idx]+shift;
+  const goal=d.centers.reduce((best,v,i)=>Math.abs(v-y)<Math.abs(d.centers[best]-y)?i:best,0);
+  if(goal!==d.target){d.rows[d.target].classList.remove('dropAbove','dropBelow');d.target=goal;if(d.target!==d.idx)d.rows[d.target].classList.add(d.target<d.idx?'dropAbove':'dropBelow')}
+});
+function stopDrag(e,accepted){
+  if(!drag||e.pointerId!==drag.id)return;
+  const {row,rows,id,target,started}=drag;drag=null;
+  if(row.hasPointerCapture(id))row.releasePointerCapture(id);
+  row.style.transform='';row.classList.remove('dragging');rows[target].classList.remove('dropAbove','dropBelow');
+  if(accepted&&started)moveItem(row.dataset.job,target);
+}
+holder.addEventListener('pointerup',e=>stopDrag(e,true));
+for(const n of ['pointercancel','lostpointercapture'])holder.addEventListener(n,e=>stopDrag(e,false));
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&view.mode==='run')toggle()});
+window.addEventListener('resize',()=>{if(view.plan){clearSelection();chart();if(['run','paused'].includes(view.mode)){drawTick(Math.floor(view.elapsed));positionCursor()}}});
+byId('logo').innerHTML=front('smile');
+byId('factory').innerHTML=Art.scene();
+document.querySelectorAll('[data-icon]').forEach(i=>i.innerHTML=icon(i.dataset.icon));
+updateTop();changeLevel(0);
+})();
+</script>
+</body>
+</html>

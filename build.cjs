@@ -1,0 +1,10 @@
+const fs = require('node:fs'), path=require('node:path');
+const input=name=>fs.readFileSync(path.join(__dirname,'src',name),'utf8').replace(/^\uFEFF/,'').replace(/\r\n/g,'\n');
+const css = ['style.css','play.css','layout.css','call.css'].map(input).join('\n');
+const js=['schedule.js','levels.js','coach.js','replay.js','showcase.js','art.js','duel.js','call.js','game.js'].map(input).join('\n');
+const html=input('index.html').replace('/*GAME_STYLE*/',()=>css).replace('/*GAME_CODE*/',()=>js);
+if(js.includes('</script') || css.includes('</style') || html.includes('/*GAME_'))throw Error('内联脚本检查失败');
+new Function(js);
+fs.mkdirSync(path.join(__dirname,'dist'),{recursive:true});
+fs.writeFileSync(path.join(__dirname,'dist','index.html'),html);
+console.log('已生成 dist/index.html',Buffer.byteLength(html),'bytes');

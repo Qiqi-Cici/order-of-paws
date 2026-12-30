@@ -1,0 +1,21 @@
+猫爪玩具厂 · 最终审计
+生成时间：2026-12-30T08:45:36.8135550+08:00
+测试：maintenance, check, coach, theme, features
+项目名称长度：5
+一句话简介长度：16
+项目说明可见文字长度：1709
+截图：7 张，唯一图片 7 张，全部 2560×1728
+封面：1440×810
+演示：h264 1280×720，24.000000 秒，2480869 字节
+部署包：57879 字节
+部署包内页面 SHA-256：5A28AB6111719829B0463A4E71E40F3A463CC6670C6501D69B39626089BB7E40
+最新单文件 SHA-256：5A28AB6111719829B0463A4E71E40F3A463CC6670C6501D69B39626089BB7E40
+官方校验：deployment input validation passed
+ZIP 文件：
+- paw-toy-factory-20261230/_tmp/deploy-plan.json
+- paw-toy-factory-20261230/_tmp/frontend.deploy.json
+- paw-toy-factory-20261230/_tmp/settle.agent.json
+- paw-toy-factory-20261230/index.html
+- paw-toy-factory-20261230/_tmp/deploy.remediation.json
+- paw-toy-factory-20261230/_tmp/seo.intent.json
+失败项：

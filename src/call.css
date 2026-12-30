@@ -1,0 +1,31 @@
+.letterBtn,.policies,.toyChoice,.callActions{display:flex;align-items:center;gap:10px}
+.letterBtn{font-size:15px;font-weight:850;background:#ffe09b;color:#543c1d;border:1px solid #daaa5c;padding:10px 12px;margin:12px 0;width:100%;border-radius:11px;box-shadow:0 2px #c29243}
+.letterBtn span{margin-left:auto;font-size:13px}
+.reportNote{color:var(--soft);font-size:13px;margin:11px auto;text-align:center}
+.dlgHead h2{display:flex;align-items:center;gap:8px}.dlgHead h2 svg{display:block;width:39px;height:36px;transform:rotate(-7deg)}
+@media(max-width:480px),(max-height:620px){.dlgHead h2 svg{width:32px;height:30px}.dlgHead h2{gap:5px}}
+@media(max-width:375px){.dlgHead h2 svg{display:none}.dialogInside .dlgHead h2{font-size:17px}.dialogInside .dlgHead{gap:4px}}
+.rewardLinks{display:flex;align-items:center;gap:14px;margin-top:5px}.review .rewardLinks .quizLink{margin:0;min-height:24px}.quizLink.callLink{color:#974620;border-color:#a86637}.experiment{display:flex;align-items:center;gap:8px;margin:5px 0 0;color:#14554c;font-weight:800;font-size:13px}.experiment input{accent-color:#146351;height:24px;margin:0;min-width:0;flex:1;cursor:pointer}.experiment output{font-variant-numeric:tabular-nums;min-width:46px;text-align:right}.experiment label{white-space:nowrap}.finding:has(.experiment){padding-top:10px}
+@media(max-height:620px) and (min-width:480px){.dialogInside .puzzle .finding{margin-top:9px;padding:7px 10px}.dialogInside .puzzle .finding p{margin-top:4px;font-size:13px;line-height:1.33}.experiment{margin:2px 0}.experiment input{height:20px}.dialogInside .puzzle .exampleJobs{margin-top:6px}.dialogInside .puzzle .exampleJob{line-height:1.35}.quizIntro h3{font-size:15px}.puzzle .answers button{padding:7px 2px}.app .desk.five.receipt .review{padding:6px 8px}.desk .rewardLinks{margin-top:2px}.desk .rewardLinks button{min-height:21px}}
+@media(max-width:359px){.experiment{font-size:12px;gap:5px}.dialogInside .finding{padding-inline:8px}.dialogInside .quizNote{font-size:12px}.exampleJob b{white-space:nowrap}.app .desk .ticket .due,.app .desk.five .ticket .due{font-size:12px}.app .desk .ticket .due b{font-size:13px}}
+.phone{background:var(--ink);border:2px solid #163f46;padding:12px 15px;border-radius:12px;color:#fff5d7}
+.phone b{font-size:14px;color:#ffdb74}.phone h3,.dialogInside .phone p{margin:5px 0 0;line-height:1.45;font-size:17px;font-weight:800}.phone strong{color:#ffdc7e}
+.dialogInside #call .brief{font-size:14px;line-height:1.55;color:var(--soft)}
+.policies button,.pickToy{flex:1;border:1.7px solid #386665;border-radius:11px;box-shadow:0 2px #315358;background:#fffdf2;font-size:15px;padding:10px 3px}
+.policies button[aria-pressed=true]{background:#74ddba;color:#10473e}.policies button svg{margin-left:5px}
+.dialogInside .goal{font-size:14px;font-weight:750;line-height:1.5;color:#0c5c4f;margin:9px 0}
+.pickToy{background:var(--paint);position:relative;padding:5px 2px 8px;display:grid;justify-items:center;gap:4px;line-height:1.3}
+.pickToy svg{width:56px;height:55px}.pickToy b{font-size:16px}.pickToy strong,.pickToy small{font-size:13px}.pickToy small{font-weight:600;color:#2e5352}.pickToy:disabled{opacity:1;box-shadow:none;border-style:dashed}.pickToy:disabled svg{opacity:.65}
+.pickToy span{position:absolute;top:-5px;left:-5px;border-radius:50%;width:25px;height:25px;background:var(--ink);color:white;display:grid;place-items:center;font-size:15px}
+.placed{text-align:center;font-weight:800;font-size:15px;background:#eee9d4;border-radius:10px;margin:13px 0;padding:10px 3px;color:#315557}
+.callActions .mainBtn{flex:1;margin:0;height:46px;font-size:17px}.callActions .minor{min-height:45px}.callReceipt .slip{margin-top:12px}.callReceipt .phone{padding-block:10px}.callReceipt .phone h3{font-size:18px}.callReceipt .finding{margin-top:10px}.callReceipt .finding p{line-height:1.5}
+@media(max-width:480px){
+  .dialogInside:has(#call){padding:12px 11px 16px}.phone,.callReceipt .phone{padding:9px 11px}.dialogInside .phone p,.callReceipt .phone h3{font-size:15px}
+  .policies,.toyChoice,.callActions{gap:6px}.policies button{font-size:14px}.pickToy svg{width:44px;height:44px}.pickToy b{font-size:14px}.pickToy strong,.pickToy small{font-size:12px}.placed{font-size:14px}.callActions .mainBtn{font-size:15px}.callActions .minor{padding:0 8px;font-size:13px}.letterBtn{font-size:14px;gap:6px;padding:10px 7px}.letterBtn span{font-size:12px}
+}
+@media(max-width:365px){.letterBtn>svg{display:none}.pickToy strong,.pickToy small{font-size:11px}.policies button,.placed{font-size:13px}.callActions .mainBtn{font-size:14px}.dialogInside:has(#duel),.dialogInside:has(.report),.dialogInside:has(.puzzle){padding-inline:9px}dialog:has(#duel),dialog:has(.report),dialog:has(#call),dialog:has(.puzzle){max-width:calc(100% - 12px);margin:auto}.shopCard{padding:6px}.dialogInside .report .shopLink{font-size:11px;gap:2px}.shopLink svg{width:12px;height:12px}}
+@media(max-height:620px){
+  dialog:has(#call),dialog:has(.puzzle){max-height:95dvh;width:min(530px,96vw)}.phone,.callReceipt .phone{padding:8px 12px}.dialogInside .phone p,.callReceipt .phone h3{font-size:16px;line-height:1.35;margin-top:3px}
+  .dialogInside #call .brief,.dialogInside #call .goal{margin:7px 0;font-size:13px;line-height:1.42}.pickToy svg{width:42px;height:42px}.pickToy b{font-size:14px}.pickToy strong,.pickToy small{font-size:12px}.pickToy{gap:2px}.policies button{padding-block:7px}.placed{margin:10px 0;padding-block:6px}.callActions .mainBtn,.callActions .minor{min-height:39px;height:39px}
+  .letterBtn{margin:8px 0;padding:7px 10px;font-size:14px}.reportNote{margin:7px 0;font-size:12px}.shopCard .shelf,.shopCard .shelf svg{height:37px;width:37px}.shopCard .shelf{height:40px}.reportActions{margin-top:8px}.report .shopCard{padding:5px 8px}.report .shopCard small{line-height:1.27}.report .shopCard b{font-size:14px}.report .shopLink{margin:0}.shiftScore{padding-block:5px}.dialogInside:has(.report){padding:10px 16px 14px}
+}
